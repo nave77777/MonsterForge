@@ -15,6 +15,14 @@ const PARTS = [
   ['mf_fin_004', 'Lionfish Rays', 'סנפיר זהרון'],
   ['mf_mouth_020', 'Vertical Maw', 'לוע אנכי'],
   ['mf_special_047', 'Beanie Propeller', 'כובע מדחף'],
+  ['mf_head_041', 'Elephant Head', 'ראש פיל'],
+  ['mf_body_036', 'Walking Hut Body', 'גוף בקתה'],
+  ['mf_arm_032', 'Excavator Arm', 'זרוע מחפר'],
+  ['mf_wing_036', 'Stained Glass Wing', 'כנף ויטראז׳'],
+  ['mf_leg_050', 'Geta Sandal Leg', 'רגל בסנדל גטה'],
+  ['mf_special_082', 'Napping Cat', 'חתול מנמנם'],
+  ['mf_spike_032', 'Crayon Spikes', 'קוצי צבעי שעווה'],
+  ['mf_armor_052', 'Deep Diver Helmet', 'קסדת צולל'],
 ];
 
 const https = (u) => (/^https:\/\//.test(u) ? u : '');

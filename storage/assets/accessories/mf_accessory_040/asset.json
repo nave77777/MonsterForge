@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_040",
+  "name": "Slingshot",
+  "category": "accessories",
+  "description": "Forked branch with a rubber band and pebble.",
+  "tags": [
+    "accessories",
+    "slingshot",
+    "kid",
+    "toy",
+    "catapult",
+    "mf_accessory_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a5e38",
+  "stats": {
+    "triangles": 20636,
+    "vertices": 10318,
+    "bounds": [
+      0.248,
+      0.548,
+      0.281
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

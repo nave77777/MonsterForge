@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_014",
+  "name": "Handlebar Moustache Nose",
+  "category": "nose",
+  "description": "Round pink nose above a waxed, curling moustache.",
+  "tags": [
+    "nose",
+    "moustache",
+    "gentleman",
+    "funny",
+    "mf_nose_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e8a090",
+  "stats": {
+    "triangles": 20648,
+    "vertices": 10322,
+    "bounds": [
+      0.319,
+      0.113,
+      0.131
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

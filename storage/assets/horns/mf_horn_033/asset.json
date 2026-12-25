@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_033",
+  "name": "Castle Turret Horn",
+  "category": "horns",
+  "description": "Crenellated tower with a tiny lit window.",
+  "tags": [
+    "horns",
+    "castle",
+    "tower",
+    "chess",
+    "stone",
+    "mf_horn_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8a86",
+  "stats": {
+    "triangles": 20800,
+    "vertices": 10402,
+    "bounds": [
+      0.13,
+      0.415,
+      0.13
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

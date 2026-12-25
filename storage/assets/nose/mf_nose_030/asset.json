@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_030",
+  "name": "Doorknocker Nose",
+  "category": "nose",
+  "description": "Bronze lion ring you could knock with.",
+  "tags": [
+    "nose",
+    "door",
+    "knocker",
+    "bronze",
+    "ring",
+    "mf_nose_030"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a6a3a",
+  "stats": {
+    "triangles": 20564,
+    "vertices": 10282,
+    "bounds": [
+      0.17,
+      0.098,
+      0.209
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

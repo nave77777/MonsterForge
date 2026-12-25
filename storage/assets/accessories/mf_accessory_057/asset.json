@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_057",
+  "name": "Butterfly Net",
+  "category": "accessories",
+  "description": "Gauzy hoop with one escapee sitting on top.",
+  "tags": [
+    "accessories",
+    "net",
+    "butterfly",
+    "catch",
+    "bug",
+    "mf_accessory_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#b0824a",
+  "stats": {
+    "triangles": 20332,
+    "vertices": 10042,
+    "bounds": [
+      0.313,
+      1.045,
+      0.356
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

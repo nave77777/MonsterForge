@@ -16,7 +16,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 
 MODULES = ["sdf", "kit", "heads", "bodies", "limbs", "appendages", "misc", "catalog_heads", "catalog_bodies",
            "catalog_limbs", "catalog_wings_tails", "catalog_special", "catalog_armor", "catalog_accessories",
-           "organs", "catalog_v3a", "catalog_v3b", "catalog", "pipeline"]
+           "organs", "catalog_v3a", "catalog_v3b", "forms", *[f"catalog_v4{c}" for c in "abcdefgh"], "catalog_v4", "catalog", "pipeline"]
 
 
 def reload_all():

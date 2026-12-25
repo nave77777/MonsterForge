@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_044",
+  "name": "Serpent Arm",
+  "category": "arms",
+  "description": "The shoulder ends in a rearing cobra.",
+  "tags": [
+    "arms",
+    "snake",
+    "cobra",
+    "hood",
+    "poison",
+    "mf_arm_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0005,
+        -0.8341,
+        0.1199
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#8a6a2a",
+  "stats": {
+    "triangles": 20748,
+    "vertices": 10376,
+    "bounds": [
+      0.279,
+      1.016,
+      0.566
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

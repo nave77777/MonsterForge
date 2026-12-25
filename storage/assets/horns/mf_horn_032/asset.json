@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_032",
+  "name": "Pagoda Horn",
+  "category": "horns",
+  "description": "Five curled temple roofs stacked to a spire.",
+  "tags": [
+    "horns",
+    "pagoda",
+    "temple",
+    "tower",
+    "roof",
+    "mf_horn_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#a82a24",
+  "stats": {
+    "triangles": 20144,
+    "vertices": 10074,
+    "bounds": [
+      0.181,
+      0.412,
+      0.158
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

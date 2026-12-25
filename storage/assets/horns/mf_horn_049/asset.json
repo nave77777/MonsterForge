@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_049",
+  "name": "Whirlwind Horn",
+  "category": "horns",
+  "description": "Tiny tornado with leaves and a fence post inside.",
+  "tags": [
+    "horns",
+    "tornado",
+    "wind",
+    "storm",
+    "mf_horn_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#a8b8c0",
+  "stats": {
+    "triangles": 19684,
+    "vertices": 9806,
+    "bounds": [
+      0.21,
+      0.367,
+      0.208
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

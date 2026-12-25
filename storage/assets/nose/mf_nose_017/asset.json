@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_017",
+  "name": "Narwhal Lance",
+  "category": "nose",
+  "description": "Long spiral ivory tusk thrust from the nose.",
+  "tags": [
+    "nose",
+    "narwhal",
+    "tusk",
+    "spiral",
+    "sea",
+    "mf_nose_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e8dfc8",
+  "stats": {
+    "triangles": 20960,
+    "vertices": 10482,
+    "bounds": [
+      0.15,
+      0.66,
+      0.15
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_087",
+  "name": "Jack-o'-Lantern Eye",
+  "category": "eyes",
+  "description": "Jagged triangle cut through pumpkin rind, lit from within.",
+  "tags": [
+    "eyes",
+    "pumpkin",
+    "halloween",
+    "glow",
+    "mf_eyes_087"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e07a1e",
+  "stats": {
+    "triangles": 20836,
+    "vertices": 10420,
+    "bounds": [
+      0.252,
+      0.099,
+      0.278
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

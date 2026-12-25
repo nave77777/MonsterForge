@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_022",
+  "name": "Flying Fish Fin Wing",
+  "category": "wings",
+  "description": "Ray-ribbed sea wing with water beads.",
+  "tags": [
+    "wings",
+    "fish",
+    "sea",
+    "fin",
+    "glide",
+    "mf_wing_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#3a7ab0",
+  "stats": {
+    "triangles": 21140,
+    "vertices": 10572,
+    "bounds": [
+      1.07,
+      0.629,
+      0.088
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

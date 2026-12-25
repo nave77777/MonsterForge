@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_035",
+  "name": "Plunger Arm",
+  "category": "arms",
+  "description": "Pipe-fitter's arm with a big rubber cup.",
+  "tags": [
+    "arms",
+    "plunger",
+    "pipe",
+    "funny",
+    "bathroom",
+    "mf_arm_035"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0,
+        -0.9915,
+        0
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b0b8c0",
+  "stats": {
+    "triangles": 20584,
+    "vertices": 10294,
+    "bounds": [
+      0.3,
+      1.166,
+      0.3
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

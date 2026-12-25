@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_029",
+  "name": "Potion Bulb Nose",
+  "category": "nose",
+  "description": "Round glass flask bubbling with purple brew.",
+  "tags": [
+    "nose",
+    "potion",
+    "alchemy",
+    "glass",
+    "mf_nose_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#c8e0e4",
+  "stats": {
+    "triangles": 21044,
+    "vertices": 10520,
+    "bounds": [
+      0.11,
+      0.15,
+      0.186
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

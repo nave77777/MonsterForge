@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_044",
+  "name": "Tank Tread Leg",
+  "category": "legs",
+  "description": "Armoured strut on a clanking caterpillar track.",
+  "tags": [
+    "legs",
+    "tank",
+    "tread",
+    "vehicle",
+    "robot",
+    "mf_leg_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a6a4a",
+  "stats": {
+    "triangles": 20520,
+    "vertices": 10250,
+    "bounds": [
+      0.239,
+      1.04,
+      0.513
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

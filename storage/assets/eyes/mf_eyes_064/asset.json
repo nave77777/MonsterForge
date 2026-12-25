@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_064",
+  "name": "Weeping Eye",
+  "category": "eyes",
+  "description": "Fat tears spill over the lid and gather in a puddle.",
+  "tags": [
+    "eyes",
+    "crying",
+    "tears",
+    "sad",
+    "mf_eyes_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a9aa8",
+  "stats": {
+    "triangles": 20876,
+    "vertices": 10434,
+    "bounds": [
+      0.173,
+      0.131,
+      0.311
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_049",
+  "name": "Pretzel Ear",
+  "category": "ears",
+  "description": "Salted golden twist, baked fresh.",
+  "tags": [
+    "ears",
+    "pretzel",
+    "food",
+    "bakery",
+    "funny",
+    "mf_ear_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8602a",
+  "stats": {
+    "triangles": 20912,
+    "vertices": 10454,
+    "bounds": [
+      0.227,
+      0.214,
+      0.06
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

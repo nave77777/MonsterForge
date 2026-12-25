@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_082",
+  "name": "Billowing Hero Cape",
+  "category": "accessories",
+  "description": "Heavy cloak swept sideways by an unseen wind.",
+  "tags": [
+    "accessories",
+    "cape",
+    "hero",
+    "cloak",
+    "cloth",
+    "mf_accessory_082"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a81c24",
+  "stats": {
+    "triangles": 20808,
+    "vertices": 10404,
+    "bounds": [
+      0.776,
+      0.242,
+      1.001
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_028",
+  "name": "Cabbage Ear",
+  "category": "ears",
+  "description": "Overlapping curly leaves cup the sound.",
+  "tags": [
+    "ears",
+    "cabbage",
+    "vegetable",
+    "leaf",
+    "funny",
+    "mf_ear_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8ab85a",
+  "stats": {
+    "triangles": 20108,
+    "vertices": 10034,
+    "bounds": [
+      0.232,
+      0.284,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

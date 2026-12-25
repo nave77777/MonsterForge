@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_022",
+  "name": "Camel Snoot",
+  "category": "nose",
+  "description": "Soft split upper lip with slanted closing nostrils.",
+  "tags": [
+    "nose",
+    "camel",
+    "desert",
+    "muzzle",
+    "mf_nose_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8a06a",
+  "stats": {
+    "triangles": 19796,
+    "vertices": 9900,
+    "bounds": [
+      0.124,
+      0.127,
+      0.166
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_073",
+  "name": "Gearwork Eye",
+  "category": "eyes",
+  "description": "Meshed brass cogs turn around a glowing lens.",
+  "tags": [
+    "eyes",
+    "gear",
+    "cog",
+    "steampunk",
+    "clockwork",
+    "mf_eyes_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a07a3a",
+  "stats": {
+    "triangles": 19656,
+    "vertices": 9818,
+    "bounds": [
+      0.267,
+      0.109,
+      0.257
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

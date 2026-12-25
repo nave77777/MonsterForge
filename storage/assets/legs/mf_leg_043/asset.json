@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_043",
+  "name": "Bunny Slipper Leg",
+  "category": "legs",
+  "description": "Pyjama leg and a slipper with floppy ears.",
+  "tags": [
+    "legs",
+    "slipper",
+    "bunny",
+    "pyjama",
+    "cozy",
+    "mf_leg_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8ab0e0",
+  "stats": {
+    "triangles": 20576,
+    "vertices": 10286,
+    "bounds": [
+      0.383,
+      1.058,
+      0.409
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

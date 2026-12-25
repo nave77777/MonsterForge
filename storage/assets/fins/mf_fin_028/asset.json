@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_028",
+  "name": "Kelp Forest Crest",
+  "category": "fins",
+  "description": "Swaying ribbons of kelp with floating bladders.",
+  "tags": [
+    "fins",
+    "kelp",
+    "seaweed",
+    "ocean",
+    "plant",
+    "mf_fin_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#6a7a2a",
+  "stats": {
+    "triangles": 20416,
+    "vertices": 10210,
+    "bounds": [
+      0.1,
+      0.428,
+      0.587
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

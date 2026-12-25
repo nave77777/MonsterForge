@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_043",
+  "name": "Snake Pit Nose",
+  "category": "nose",
+  "description": "Heat-sensing pits above a flicking forked tongue.",
+  "tags": [
+    "nose",
+    "viper",
+    "snake",
+    "pit",
+    "mf_nose_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#8a7a3a",
+  "stats": {
+    "triangles": 20660,
+    "vertices": 10332,
+    "bounds": [
+      0.125,
+      0.24,
+      0.104
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

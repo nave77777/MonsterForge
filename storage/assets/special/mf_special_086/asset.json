@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_086",
+  "name": "Frog Prince",
+  "category": "special",
+  "description": "Smug frog on a lily pad, crown included.",
+  "tags": [
+    "special",
+    "frog",
+    "prince",
+    "crown",
+    "lily",
+    "mf_special_086"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#5ab03a",
+  "stats": {
+    "triangles": 19900,
+    "vertices": 9948,
+    "bounds": [
+      0.28,
+      0.199,
+      0.28
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

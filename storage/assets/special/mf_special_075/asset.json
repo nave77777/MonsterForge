@@ -1,0 +1,44 @@
+{
+  "id": "mf_special_075",
+  "name": "Potted Cactus",
+  "category": "special",
+  "description": "Cheerful cactus in a terracotta pot.",
+  "tags": [
+    "special",
+    "cactus",
+    "plant",
+    "pot",
+    "cute",
+    "desert",
+    "mf_special_075"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a9a4a",
+  "stats": {
+    "triangles": 19752,
+    "vertices": 9874,
+    "bounds": [
+      0.25,
+      0.339,
+      0.184
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

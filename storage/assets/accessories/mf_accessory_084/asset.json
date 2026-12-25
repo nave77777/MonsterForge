@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_084",
+  "name": "Explorer's Rucksack",
+  "category": "accessories",
+  "description": "Stuffed canvas pack with bedroll, mug and rope.",
+  "tags": [
+    "accessories",
+    "backpack",
+    "explorer",
+    "travel",
+    "camp",
+    "mf_accessory_084"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a7a4a",
+  "stats": {
+    "triangles": 21044,
+    "vertices": 10518,
+    "bounds": [
+      0.47,
+      0.246,
+      0.537
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

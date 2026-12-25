@@ -1,0 +1,42 @@
+{
+  "id": "mf_eyes_077",
+  "name": "Binocular Eyes",
+  "category": "eyes",
+  "description": "Leather-wrapped field glasses fused to the brow.",
+  "tags": [
+    "eyes",
+    "binoculars",
+    "scout",
+    "explorer",
+    "mf_eyes_077"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#3a3632",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10330,
+    "bounds": [
+      0.245,
+      0.205,
+      0.121
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

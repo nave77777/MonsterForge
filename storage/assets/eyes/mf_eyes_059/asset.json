@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_059",
+  "name": "Monocled Eye",
+  "category": "eyes",
+  "description": "A gold-rimmed monocle on a fine chain.",
+  "tags": [
+    "eyes",
+    "monocle",
+    "gentleman",
+    "gold",
+    "mf_eyes_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b08468",
+  "stats": {
+    "triangles": 21100,
+    "vertices": 10538,
+    "bounds": [
+      0.18,
+      0.132,
+      0.288
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

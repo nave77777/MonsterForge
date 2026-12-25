@@ -1,0 +1,44 @@
+{
+  "id": "mf_accessory_043",
+  "name": "Cast-Iron Skillet",
+  "category": "accessories",
+  "description": "Heavy frying pan, breakfast still sizzling.",
+  "tags": [
+    "accessories",
+    "pan",
+    "kitchen",
+    "cook",
+    "iron",
+    "food",
+    "mf_accessory_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2c30",
+  "stats": {
+    "triangles": 20672,
+    "vertices": 10332,
+    "bounds": [
+      0.384,
+      0.064,
+      0.781
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

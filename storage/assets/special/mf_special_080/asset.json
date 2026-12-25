@@ -1,0 +1,44 @@
+{
+  "id": "mf_special_080",
+  "name": "Starfish Hitchhiker",
+  "category": "special",
+  "description": "Smiling orange starfish holding on tight.",
+  "tags": [
+    "special",
+    "starfish",
+    "sea",
+    "cute",
+    "friend",
+    "mf_special_080"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "chest",
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0803a",
+  "stats": {
+    "triangles": 20988,
+    "vertices": 10496,
+    "bounds": [
+      0.313,
+      0.116,
+      0.299
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

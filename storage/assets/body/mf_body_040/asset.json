@@ -1,0 +1,248 @@
+{
+  "id": "mf_body_040",
+  "name": "Jellyfish Bell Body",
+  "category": "body",
+  "description": "Translucent dome trailing frilled oral arms.",
+  "tags": [
+    "body",
+    "jellyfish",
+    "bell",
+    "sea",
+    "glow",
+    "float",
+    "mf_body_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.46,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.36,
+        0.06,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.3
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.36,
+        0.06,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.3
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.14,
+        -0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.14,
+        -0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        -0.3,
+        -0.1
+      ],
+      "rotation": [
+        -0.25,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.24,
+        0.26,
+        -0.2
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.24,
+        0.26,
+        -0.2
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.1592,
+        -0.3771
+      ],
+      "rotation": [
+        -1.6329,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        0.1597,
+        0.3769
+      ],
+      "rotation": [
+        1.6153,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "collar",
+      "position": [
+        0,
+        0.45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "armor",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#9a7ae0",
+  "stats": {
+    "triangles": 18380,
+    "vertices": 9178,
+    "bounds": [
+      0.828,
+      1.186,
+      0.828
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

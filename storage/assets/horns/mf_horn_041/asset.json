@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_041",
+  "name": "Banana Horn",
+  "category": "horns",
+  "description": "Half-peeled banana in perfect horn shape.",
+  "tags": [
+    "horns",
+    "banana",
+    "fruit",
+    "food",
+    "funny",
+    "mf_horn_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f4d03a",
+  "stats": {
+    "triangles": 20900,
+    "vertices": 10452,
+    "bounds": [
+      0.211,
+      0.384,
+      0.208
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

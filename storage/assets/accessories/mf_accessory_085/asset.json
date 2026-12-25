@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_085",
+  "name": "Tapped Barrel",
+  "category": "accessories",
+  "description": "Oak cask worn as a pack, tap still dripping.",
+  "tags": [
+    "accessories",
+    "barrel",
+    "wood",
+    "tavern",
+    "drink",
+    "mf_accessory_085"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a5a2e",
+  "stats": {
+    "triangles": 20092,
+    "vertices": 10048,
+    "bounds": [
+      0.326,
+      0.372,
+      0.427
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

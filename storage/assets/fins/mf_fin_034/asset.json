@@ -1,0 +1,43 @@
+{
+  "id": "mf_fin_034",
+  "name": "Butterfly Crest",
+  "category": "fins",
+  "description": "A giant blue butterfly rests along the spine.",
+  "tags": [
+    "fins",
+    "butterfly",
+    "insect",
+    "pretty",
+    "mf_fin_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a6ad8",
+  "stats": {
+    "triangles": 20824,
+    "vertices": 10408,
+    "bounds": [
+      0.229,
+      0.289,
+      0.462
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

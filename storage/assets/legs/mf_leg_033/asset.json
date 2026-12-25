@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_033",
+  "name": "Duck Paddle",
+  "category": "legs",
+  "description": "Short orange leg on a wide triangular web.",
+  "tags": [
+    "legs",
+    "duck",
+    "web",
+    "swim",
+    "cute",
+    "mf_leg_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f0921e",
+  "stats": {
+    "triangles": 21076,
+    "vertices": 10540,
+    "bounds": [
+      0.345,
+      1.023,
+      0.487
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

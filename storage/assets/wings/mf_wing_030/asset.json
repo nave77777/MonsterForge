@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_030",
+  "name": "Junk Sail Wing",
+  "category": "wings",
+  "description": "Battened crimson sailcloth with rope rigging.",
+  "tags": [
+    "wings",
+    "sail",
+    "ship",
+    "boat",
+    "cloth",
+    "mf_wing_030"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8322a",
+  "stats": {
+    "triangles": 19244,
+    "vertices": 9552,
+    "bounds": [
+      1.096,
+      0.904,
+      0.069
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

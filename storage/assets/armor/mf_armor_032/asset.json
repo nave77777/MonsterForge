@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_032",
+  "name": "Legion Cuirass",
+  "category": "armor",
+  "description": "Overlapping steel hoops buckled down the middle.",
+  "tags": [
+    "armor",
+    "legion",
+    "roman",
+    "bands",
+    "soldier",
+    "mf_armor_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8b0b8",
+  "stats": {
+    "triangles": 20812,
+    "vertices": 10408,
+    "bounds": [
+      0.493,
+      0.307,
+      0.174
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

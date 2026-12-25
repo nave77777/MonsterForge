@@ -1,0 +1,44 @@
+{
+  "id": "mf_accessory_064",
+  "name": "Royal Crown",
+  "category": "accessories",
+  "description": "Jewelled gold crown with a velvet cap.",
+  "tags": [
+    "accessories",
+    "crown",
+    "king",
+    "queen",
+    "royal",
+    "gold",
+    "mf_accessory_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e0b03a",
+  "stats": {
+    "triangles": 19616,
+    "vertices": 9744,
+    "bounds": [
+      0.302,
+      0.275,
+      0.302
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_accessory_062",
+  "name": "Gentleman Top Hat",
+  "category": "accessories",
+  "description": "Tall silk hat with a playing card tucked in.",
+  "tags": [
+    "accessories",
+    "tophat",
+    "gentleman",
+    "magician",
+    "mf_accessory_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1c1a20",
+  "stats": {
+    "triangles": 20368,
+    "vertices": 10184,
+    "bounds": [
+      0.41,
+      0.259,
+      0.411
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

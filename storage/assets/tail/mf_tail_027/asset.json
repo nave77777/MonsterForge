@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_027",
+  "name": "Pig Corkscrew",
+  "category": "tail",
+  "description": "Pink springy twist that never straightens.",
+  "tags": [
+    "tail",
+    "pig",
+    "curly",
+    "cute",
+    "farm",
+    "mf_tail_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0053,
+        0.0044,
+        -0.4524
+      ],
+      "rotation": [
+        -0.6251,
+        0.437,
+        -1.2043
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0a0a0",
+  "stats": {
+    "triangles": 12292,
+    "vertices": 6148,
+    "bounds": [
+      0.238,
+      0.247,
+      0.521
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_038",
+  "name": "Hunter Crossbow",
+  "category": "accessories",
+  "description": "Cocked bow on a carved stock, bolt loaded.",
+  "tags": [
+    "accessories",
+    "crossbow",
+    "weapon",
+    "hunter",
+    "ranged",
+    "mf_accessory_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a4428",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10390,
+    "bounds": [
+      0.742,
+      0.239,
+      0.972
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

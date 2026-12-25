@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_045",
+  "name": "Reaching Hand Wing",
+  "category": "wings",
+  "description": "Membrane slung between giant thin fingers.",
+  "tags": [
+    "wings",
+    "hand",
+    "creepy",
+    "membrane",
+    "nightmare",
+    "mf_wing_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a4a62",
+  "stats": {
+    "triangles": 20536,
+    "vertices": 10256,
+    "bounds": [
+      1.296,
+      1.165,
+      0.14
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

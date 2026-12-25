@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_052",
+  "name": "Bubble-Eye Goldfish",
+  "category": "eyes",
+  "description": "Tiny eye perched on a huge wobbling fluid sac.",
+  "tags": [
+    "eyes",
+    "goldfish",
+    "bubble",
+    "fish",
+    "cute",
+    "mf_eyes_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f08a3a",
+  "stats": {
+    "triangles": 20988,
+    "vertices": 10496,
+    "bounds": [
+      0.21,
+      0.16,
+      0.234
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

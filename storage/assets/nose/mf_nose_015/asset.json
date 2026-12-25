@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_015",
+  "name": "Rhino Double Horn Nose",
+  "category": "nose",
+  "description": "Broad snout carrying one tall horn and one small.",
+  "tags": [
+    "nose",
+    "rhino",
+    "horn",
+    "beast",
+    "mf_nose_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a7672",
+  "stats": {
+    "triangles": 21040,
+    "vertices": 10522,
+    "bounds": [
+      0.17,
+      0.318,
+      0.223
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

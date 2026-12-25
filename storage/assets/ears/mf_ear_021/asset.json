@@ -1,0 +1,43 @@
+{
+  "id": "mf_ear_021",
+  "name": "Cauliflower Ear",
+  "category": "ears",
+  "description": "Lumpy wrestler's ear, swollen shut.",
+  "tags": [
+    "ears",
+    "wrestler",
+    "swollen",
+    "lumpy",
+    "mf_ear_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c89078",
+  "stats": {
+    "triangles": 20948,
+    "vertices": 10476,
+    "bounds": [
+      0.158,
+      0.209,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_023",
+  "name": "Silver Cutlery Spikes",
+  "category": "spikes",
+  "description": "Forks and knives stand ready for dinner.",
+  "tags": [
+    "spikes",
+    "fork",
+    "knife",
+    "kitchen",
+    "funny",
+    "mf_spike_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8ccd2",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10354,
+    "bounds": [
+      0.119,
+      0.321,
+      0.499
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_063",
+  "name": "Shiner",
+  "category": "eyes",
+  "description": "Puffy purple black eye with a crossed plaster.",
+  "tags": [
+    "eyes",
+    "bruise",
+    "swollen",
+    "fight",
+    "funny",
+    "mf_eyes_063"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8786a",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10396,
+    "bounds": [
+      0.183,
+      0.139,
+      0.198
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

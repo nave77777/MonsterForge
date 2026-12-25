@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_047",
+  "name": "Plush Toy Ear",
+  "category": "ears",
+  "description": "Stuffed felt ear with big stitches and a button.",
+  "tags": [
+    "ears",
+    "teddy",
+    "toy",
+    "stitched",
+    "cute",
+    "mf_ear_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d89a6a",
+  "stats": {
+    "triangles": 19732,
+    "vertices": 9868,
+    "bounds": [
+      0.18,
+      0.225,
+      0.107
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

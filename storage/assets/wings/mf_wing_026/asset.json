@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_026",
+  "name": "Maple Seed Wing",
+  "category": "wings",
+  "description": "Papery samara blade that spins as it falls.",
+  "tags": [
+    "wings",
+    "seed",
+    "maple",
+    "nature",
+    "spin",
+    "mf_wing_026"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8a05a",
+  "stats": {
+    "triangles": 21156,
+    "vertices": 10580,
+    "bounds": [
+      1.088,
+      0.392,
+      0.12
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

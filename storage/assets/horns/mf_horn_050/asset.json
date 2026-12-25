@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_050",
+  "name": "Telescope Horn",
+  "category": "horns",
+  "description": "Brass spyglass extends towards the stars.",
+  "tags": [
+    "horns",
+    "telescope",
+    "stars",
+    "pirate",
+    "mf_horn_050"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8903a",
+  "stats": {
+    "triangles": 20860,
+    "vertices": 10432,
+    "bounds": [
+      0.211,
+      0.373,
+      0.099
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

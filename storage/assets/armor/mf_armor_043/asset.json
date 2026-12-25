@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_043",
+  "name": "Coin Mail",
+  "category": "armor",
+  "description": "A fortune in stamped gold coins, sewn edge to edge.",
+  "tags": [
+    "armor",
+    "gold",
+    "coin",
+    "treasure",
+    "rich",
+    "mf_armor_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e0b03a",
+  "stats": {
+    "triangles": 18872,
+    "vertices": 9432,
+    "bounds": [
+      0.477,
+      0.285,
+      0.117
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

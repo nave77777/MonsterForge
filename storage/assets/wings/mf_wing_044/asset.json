@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_044",
+  "name": "Balloon Bunch Wing",
+  "category": "wings",
+  "description": "Party balloons tied on in place of feathers.",
+  "tags": [
+    "wings",
+    "balloon",
+    "party",
+    "float",
+    "cute",
+    "mf_wing_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#e83a4a",
+  "stats": {
+    "triangles": 20492,
+    "vertices": 10244,
+    "bounds": [
+      1.133,
+      0.649,
+      0.302
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

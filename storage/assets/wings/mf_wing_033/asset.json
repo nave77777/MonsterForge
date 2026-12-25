@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_033",
+  "name": "Biplane Wing",
+  "category": "wings",
+  "description": "Doubled doped-canvas wings braced with wire.",
+  "tags": [
+    "wings",
+    "biplane",
+    "aeroplane",
+    "pilot",
+    "retro",
+    "mf_wing_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8342a",
+  "stats": {
+    "triangles": 19148,
+    "vertices": 9568,
+    "bounds": [
+      1.054,
+      0.38,
+      0.325
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

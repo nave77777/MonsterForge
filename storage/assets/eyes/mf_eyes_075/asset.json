@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_075",
+  "name": "Pixel Eye",
+  "category": "eyes",
+  "description": "Blocky screen eye drawn in chunky squares.",
+  "tags": [
+    "eyes",
+    "pixel",
+    "robot",
+    "screen",
+    "retro",
+    "mf_eyes_075"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2d34",
+  "stats": {
+    "triangles": 17888,
+    "vertices": 8946,
+    "bounds": [
+      0.224,
+      0.088,
+      0.224
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

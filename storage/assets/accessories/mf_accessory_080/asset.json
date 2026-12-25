@@ -1,0 +1,44 @@
+{
+  "id": "mf_accessory_080",
+  "name": "Office Necktie",
+  "category": "accessories",
+  "description": "Loosened diagonal-striped tie and collar.",
+  "tags": [
+    "accessories",
+    "tie",
+    "office",
+    "work",
+    "suit",
+    "funny",
+    "mf_accessory_080"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a3a6a",
+  "stats": {
+    "triangles": 20728,
+    "vertices": 10366,
+    "bounds": [
+      0.337,
+      0.453,
+      0.413
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_044",
+  "name": "Fishing Rod",
+  "category": "accessories",
+  "description": "Bent rod with a wriggling catch on the line.",
+  "tags": [
+    "accessories",
+    "fishing",
+    "rod",
+    "fish",
+    "hook",
+    "mf_accessory_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#b08a52",
+  "stats": {
+    "triangles": 21268,
+    "vertices": 10632,
+    "bounds": [
+      0.112,
+      0.938,
+      0.752
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

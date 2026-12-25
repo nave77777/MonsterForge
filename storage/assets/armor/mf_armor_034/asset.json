@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_034",
+  "name": "Barrel Stave Vest",
+  "category": "armor",
+  "description": "Oak planks and iron hoops held up by braces.",
+  "tags": [
+    "armor",
+    "barrel",
+    "wood",
+    "funny",
+    "poor",
+    "mf_armor_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#9a6a3a",
+  "stats": {
+    "triangles": 15800,
+    "vertices": 7902,
+    "bounds": [
+      0.463,
+      0.379,
+      0.201
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

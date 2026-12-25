@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_088",
+  "name": "Rotary Telephone",
+  "category": "special",
+  "description": "Vintage dial phone that only rings at midnight.",
+  "tags": [
+    "special",
+    "telephone",
+    "phone",
+    "vintage",
+    "retro",
+    "mf_special_088"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#a81c20",
+  "stats": {
+    "triangles": 21176,
+    "vertices": 10584,
+    "bounds": [
+      0.306,
+      0.186,
+      0.24
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

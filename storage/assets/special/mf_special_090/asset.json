@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_090",
+  "name": "Hot-Air Balloon",
+  "category": "special",
+  "description": "Striped balloon tugging at a wicker basket.",
+  "tags": [
+    "special",
+    "balloon",
+    "hotair",
+    "fly",
+    "sky",
+    "mf_special_090"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e84a3a",
+  "stats": {
+    "triangles": 19748,
+    "vertices": 9874,
+    "bounds": [
+      0.259,
+      0.485,
+      0.259
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

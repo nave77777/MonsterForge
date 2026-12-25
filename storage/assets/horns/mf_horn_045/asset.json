@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_045",
+  "name": "Fishbone Horn",
+  "category": "horns",
+  "description": "Picked-clean fish skeleton balanced on its tail.",
+  "tags": [
+    "horns",
+    "fish",
+    "bone",
+    "skeleton",
+    "funny",
+    "mf_horn_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e8e0cc",
+  "stats": {
+    "triangles": 15722,
+    "vertices": 7851,
+    "bounds": [
+      0.163,
+      0.397,
+      0.089
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

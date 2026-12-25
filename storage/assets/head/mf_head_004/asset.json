@@ -34,8 +34,8 @@
       "accepts": [
         "eyes"
       ],
-      "mirror": "eye_r",
-      "upright": true
+      "upright": true,
+      "mirror": "eye_r"
     },
     {
       "name": "eye_r",
@@ -53,8 +53,8 @@
       "accepts": [
         "eyes"
       ],
-      "mirror": "eye_l",
-      "upright": true
+      "upright": true,
+      "mirror": "eye_l"
     },
     {
       "name": "crown",
@@ -143,8 +143,8 @@
         "horns",
         "spikes"
       ],
-      "mirror": "ear_r",
-      "upright": true
+      "upright": true,
+      "mirror": "ear_r"
     },
     {
       "name": "ear_r",
@@ -166,8 +166,8 @@
         "horns",
         "spikes"
       ],
-      "mirror": "ear_l",
-      "upright": true
+      "upright": true,
+      "mirror": "ear_l"
     },
     {
       "name": "nose",

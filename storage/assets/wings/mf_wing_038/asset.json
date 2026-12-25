@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_038",
+  "name": "Icicle Wing",
+  "category": "wings",
+  "description": "Frozen branch fringed with hanging icicles.",
+  "tags": [
+    "wings",
+    "ice",
+    "frost",
+    "winter",
+    "cold",
+    "mf_wing_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#b0e0f4",
+  "stats": {
+    "triangles": 20500,
+    "vertices": 10250,
+    "bounds": [
+      1.179,
+      0.748,
+      0.099
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

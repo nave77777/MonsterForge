@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_042",
+  "name": "Patchwork Quilt Wing",
+  "category": "wings",
+  "description": "Stuffed, mismatched and lovingly stitched.",
+  "tags": [
+    "wings",
+    "quilt",
+    "fabric",
+    "stitched",
+    "cozy",
+    "mf_wing_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e0b8a0",
+  "stats": {
+    "triangles": 19304,
+    "vertices": 9654,
+    "bounds": [
+      1.022,
+      0.778,
+      0.101
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

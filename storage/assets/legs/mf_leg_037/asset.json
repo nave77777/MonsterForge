@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_037",
+  "name": "Rooster Spur",
+  "category": "legs",
+  "description": "Scaly yellow shank with a wicked back spur.",
+  "tags": [
+    "legs",
+    "rooster",
+    "chicken",
+    "spur",
+    "farm",
+    "mf_leg_037"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#e0b03a",
+  "stats": {
+    "triangles": 20892,
+    "vertices": 10446,
+    "bounds": [
+      0.36,
+      1.051,
+      0.507
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_036",
+  "name": "Stingray Whip",
+  "category": "tail",
+  "description": "Flat wing-like base trailing a barbed lash.",
+  "tags": [
+    "tail",
+    "ray",
+    "stingray",
+    "poison",
+    "sea",
+    "mf_tail_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.001,
+        -0.0309,
+        -1.1614
+      ],
+      "rotation": [
+        -1.9028,
+        0.0054,
+        -0.0038
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a5a66",
+  "stats": {
+    "triangles": 20968,
+    "vertices": 10486,
+    "bounds": [
+      0.437,
+      0.204,
+      1.288
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

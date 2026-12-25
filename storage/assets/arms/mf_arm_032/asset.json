@@ -1,0 +1,61 @@
+{
+  "id": "mf_arm_032",
+  "name": "Excavator Arm",
+  "category": "arms",
+  "description": "Yellow boom with pistons and a toothed bucket.",
+  "tags": [
+    "arms",
+    "digger",
+    "construction",
+    "vehicle",
+    "mf_arm_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0011,
+        -0.9733,
+        0.0803
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8a81a",
+  "stats": {
+    "triangles": 20916,
+    "vertices": 10446,
+    "bounds": [
+      0.26,
+      1.164,
+      0.408
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

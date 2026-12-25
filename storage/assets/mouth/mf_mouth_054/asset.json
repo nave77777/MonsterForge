@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_054",
+  "name": "Moss Maw",
+  "category": "mouth",
+  "description": "Old log mouth with fungus lips and splinter teeth.",
+  "tags": [
+    "mouth",
+    "wood",
+    "log",
+    "moss",
+    "forest",
+    "mf_mouth_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a4330",
+  "stats": {
+    "triangles": 20000,
+    "vertices": 9996,
+    "bounds": [
+      0.336,
+      0.096,
+      0.245
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_033",
+  "name": "Swallow Fork",
+  "category": "tail",
+  "description": "Two long blue streamers cross in flight.",
+  "tags": [
+    "tail",
+    "swallow",
+    "bird",
+    "fork",
+    "feather",
+    "mf_tail_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.2905,
+        -0.0069,
+        -0.9601
+      ],
+      "rotation": [
+        -1.5005,
+        0.2981,
+        -0.3195
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1c3a6a",
+  "stats": {
+    "triangles": 21136,
+    "vertices": 10570,
+    "bounds": [
+      0.62,
+      0.11,
+      1.097
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

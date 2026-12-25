@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_049",
+  "name": "Retro Ray Gun",
+  "category": "accessories",
+  "description": "Finned space blaster with glowing coils.",
+  "tags": [
+    "accessories",
+    "raygun",
+    "space",
+    "retro",
+    "blaster",
+    "mf_accessory_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#d84a3a",
+  "stats": {
+    "triangles": 20640,
+    "vertices": 10320,
+    "bounds": [
+      0.128,
+      0.336,
+      0.512
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

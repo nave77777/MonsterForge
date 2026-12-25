@@ -1,0 +1,204 @@
+{
+  "id": "mf_head_045",
+  "name": "Bullfrog Head",
+  "category": "head",
+  "description": "Enormous mouth, bulging brows and a puffed throat.",
+  "tags": [
+    "head",
+    "frog",
+    "toad",
+    "amphibian",
+    "wide",
+    "mf_head_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0861,
+        0.3196,
+        0.051
+      ],
+      "rotation": [
+        1.3236,
+        -0.0748,
+        -0.6947
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0861,
+        0.3196,
+        0.051
+      ],
+      "rotation": [
+        1.3236,
+        0.0748,
+        0.6947
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0,
+        0.3195,
+        0.0099
+      ],
+      "rotation": [
+        0.0077,
+        0,
+        -0.0001
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0872,
+        0.3269,
+        0.0031
+      ],
+      "rotation": [
+        -0.207,
+        0.0327,
+        -0.3124
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0872,
+        0.3269,
+        0.0031
+      ],
+      "rotation": [
+        -0.207,
+        -0.0327,
+        0.3124
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.243,
+        0.1833
+      ],
+      "rotation": [
+        1.3636,
+        0.0003,
+        0.0022
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.1868,
+        0.1513
+      ],
+      "rotation": [
+        1.6366,
+        -0.0001,
+        -0.0001
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0,
+        0.3141,
+        -0.0496
+      ],
+      "rotation": [
+        -0.8253,
+        0.0003,
+        -0.0007
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#5a8a3a",
+  "stats": {
+    "triangles": 20732,
+    "vertices": 10368,
+    "bounds": [
+      0.39,
+      0.523,
+      0.345
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

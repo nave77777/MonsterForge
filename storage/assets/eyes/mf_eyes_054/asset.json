@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_054",
+  "name": "Moth Wing Eyespot",
+  "category": "eyes",
+  "description": "False eye of furry scales, fringed like a moth's wing.",
+  "tags": [
+    "eyes",
+    "moth",
+    "wing",
+    "eyespot",
+    "fur",
+    "mf_eyes_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8764a",
+  "stats": {
+    "triangles": 19152,
+    "vertices": 9570,
+    "bounds": [
+      0.295,
+      0.072,
+      0.261
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

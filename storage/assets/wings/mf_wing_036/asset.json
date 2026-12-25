@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_036",
+  "name": "Stained Glass Wing",
+  "category": "wings",
+  "description": "Leaded panes glow like a chapel window.",
+  "tags": [
+    "wings",
+    "glass",
+    "colour",
+    "chapel",
+    "gothic",
+    "mf_wing_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#26262a",
+  "stats": {
+    "triangles": 19988,
+    "vertices": 9996,
+    "bounds": [
+      1.142,
+      0.898,
+      0.098
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

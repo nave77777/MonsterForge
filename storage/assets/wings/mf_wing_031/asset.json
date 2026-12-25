@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_031",
+  "name": "Paper Plane Wing",
+  "category": "wings",
+  "description": "Crisp folded paper with ruled blue lines.",
+  "tags": [
+    "wings",
+    "paper",
+    "plane",
+    "school",
+    "origami",
+    "mf_wing_031"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f8f8f4",
+  "stats": {
+    "triangles": 20232,
+    "vertices": 10118,
+    "bounds": [
+      1.019,
+      0.733,
+      0.265
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

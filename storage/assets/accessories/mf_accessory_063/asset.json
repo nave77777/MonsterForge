@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_063",
+  "name": "Crooked Wizard Hat",
+  "category": "accessories",
+  "description": "Star-spangled cone that slumps to one side.",
+  "tags": [
+    "accessories",
+    "wizard",
+    "hat",
+    "magic",
+    "stars",
+    "mf_accessory_063"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a2a7a",
+  "stats": {
+    "triangles": 20728,
+    "vertices": 10366,
+    "bounds": [
+      0.499,
+      0.471,
+      0.499
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_040",
+  "name": "Firefly Lantern",
+  "category": "tail",
+  "description": "Segmented abdomen glowing yellow-green.",
+  "tags": [
+    "tail",
+    "firefly",
+    "glow",
+    "insect",
+    "light",
+    "mf_tail_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0001,
+        -0.2839,
+        -0.6288
+      ],
+      "rotation": [
+        -2.0854,
+        -0.0095,
+        0.0055
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#2a2420",
+  "stats": {
+    "triangles": 20524,
+    "vertices": 10266,
+    "bounds": [
+      0.288,
+      0.508,
+      0.749
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

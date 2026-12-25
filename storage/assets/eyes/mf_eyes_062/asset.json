@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_062",
+  "name": "Bandaged Eye",
+  "category": "eyes",
+  "description": "One eye peers out between layers of old wrapping.",
+  "tags": [
+    "eyes",
+    "mummy",
+    "bandage",
+    "undead",
+    "mf_eyes_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8cbb0",
+  "stats": {
+    "triangles": 20408,
+    "vertices": 10202,
+    "bounds": [
+      0.255,
+      0.126,
+      0.274
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

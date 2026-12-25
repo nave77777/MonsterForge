@@ -1,0 +1,44 @@
+{
+  "id": "mf_accessory_079",
+  "name": "Jingle Bell Collar",
+  "category": "accessories",
+  "description": "Red pet collar with one very loud bell.",
+  "tags": [
+    "accessories",
+    "bell",
+    "collar",
+    "cat",
+    "pet",
+    "cute",
+    "mf_accessory_079"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8202a",
+  "stats": {
+    "triangles": 22120,
+    "vertices": 11056,
+    "bounds": [
+      0.328,
+      0.133,
+      0.431
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

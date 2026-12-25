@@ -1,0 +1,42 @@
+{
+  "id": "mf_eyes_053",
+  "name": "Flounder Pair",
+  "category": "eyes",
+  "description": "Two mismatched eyes that migrated to the same side.",
+  "tags": [
+    "eyes",
+    "flatfish",
+    "flounder",
+    "pair",
+    "mf_eyes_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#8a7a52",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10424,
+    "bounds": [
+      0.262,
+      0.125,
+      0.151
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

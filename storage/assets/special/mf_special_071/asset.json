@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_071",
+  "name": "Triple Ice Cream",
+  "category": "special",
+  "description": "Three wobbling scoops slid off a dropped cone.",
+  "tags": [
+    "special",
+    "icecream",
+    "dessert",
+    "summer",
+    "sweet",
+    "mf_special_071"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f8c8d8",
+  "stats": {
+    "triangles": 20324,
+    "vertices": 10164,
+    "bounds": [
+      0.272,
+      0.533,
+      0.255
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_038",
+  "name": "Octopus Leg",
+  "category": "legs",
+  "description": "Tapering tentacle curled under with cup rows.",
+  "tags": [
+    "legs",
+    "octopus",
+    "tentacle",
+    "sucker",
+    "sea",
+    "mf_leg_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#8a3a6a",
+  "stats": {
+    "triangles": 20796,
+    "vertices": 10400,
+    "bounds": [
+      0.262,
+      1.025,
+      0.475
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

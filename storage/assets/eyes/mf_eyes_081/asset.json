@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_081",
+  "name": "Radar Screen Eye",
+  "category": "eyes",
+  "description": "Round green scope with a sweeping beam and blips.",
+  "tags": [
+    "eyes",
+    "radar",
+    "robot",
+    "screen",
+    "military",
+    "mf_eyes_081"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a504a",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10330,
+    "bounds": [
+      0.216,
+      0.085,
+      0.216
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

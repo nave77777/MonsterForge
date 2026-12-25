@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_056",
+  "name": "Colander Helmet",
+  "category": "armor",
+  "description": "Kitchen strainer with whisk antennas. Blocks mind rays.",
+  "tags": [
+    "armor",
+    "colander",
+    "kitchen",
+    "funny",
+    "conspiracy",
+    "mf_armor_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8c0c8",
+  "stats": {
+    "triangles": 20524,
+    "vertices": 10114,
+    "bounds": [
+      0.471,
+      0.374,
+      0.366
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

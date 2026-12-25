@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_025",
+  "name": "Ladybird Wing Case",
+  "category": "wings",
+  "description": "Domed red shell hinged over a gauzy wing.",
+  "tags": [
+    "wings",
+    "ladybug",
+    "beetle",
+    "shell",
+    "cute",
+    "mf_wing_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#c8221c",
+  "stats": {
+    "triangles": 21036,
+    "vertices": 10520,
+    "bounds": [
+      0.907,
+      0.605,
+      0.219
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

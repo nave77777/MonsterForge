@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_040",
+  "name": "Trilobite Shield Nose",
+  "category": "nose",
+  "description": "Fossil headshield with a segmented bridge.",
+  "tags": [
+    "nose",
+    "fossil",
+    "trilobite",
+    "ancient",
+    "shield",
+    "mf_nose_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7a6a52",
+  "stats": {
+    "triangles": 20944,
+    "vertices": 10474,
+    "bounds": [
+      0.214,
+      0.102,
+      0.141
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

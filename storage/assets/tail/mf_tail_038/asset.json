@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_038",
+  "name": "Earwig Pincers",
+  "category": "tail",
+  "description": "Jointed plates ending in crossed callipers.",
+  "tags": [
+    "tail",
+    "earwig",
+    "insect",
+    "pincer",
+    "mf_tail_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0026,
+        -0.0689,
+        -0.9669
+      ],
+      "rotation": [
+        -1.4404,
+        0.0043,
+        -0.0049
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#5a2a14",
+  "stats": {
+    "triangles": 20868,
+    "vertices": 10434,
+    "bounds": [
+      0.374,
+      0.24,
+      1.041
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

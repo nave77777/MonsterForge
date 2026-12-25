@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_057",
+  "name": "Ladybird Shutter Eye",
+  "category": "eyes",
+  "description": "Spotted wing cases swing open to show the eye beneath.",
+  "tags": [
+    "eyes",
+    "ladybug",
+    "beetle",
+    "insect",
+    "cute",
+    "mf_eyes_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#c8261e",
+  "stats": {
+    "triangles": 20636,
+    "vertices": 10324,
+    "bounds": [
+      0.281,
+      0.112,
+      0.272
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

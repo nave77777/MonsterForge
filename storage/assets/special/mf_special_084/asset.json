@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_084",
+  "name": "Pocket Ghost",
+  "category": "special",
+  "description": "Small sheet ghost, more shy than scary.",
+  "tags": [
+    "special",
+    "ghost",
+    "spooky",
+    "cute",
+    "spirit",
+    "mf_special_084"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#f0f4fa",
+  "stats": {
+    "triangles": 21084,
+    "vertices": 10544,
+    "bounds": [
+      0.283,
+      0.31,
+      0.192
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

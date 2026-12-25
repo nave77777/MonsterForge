@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_058",
+  "name": "Potato Eye",
+  "category": "eyes",
+  "description": "Knobbly tuber with a sprouting, sleepy eye.",
+  "tags": [
+    "eyes",
+    "potato",
+    "vegetable",
+    "funny",
+    "mf_eyes_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b08a52",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10410,
+    "bounds": [
+      0.25,
+      0.193,
+      0.156
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

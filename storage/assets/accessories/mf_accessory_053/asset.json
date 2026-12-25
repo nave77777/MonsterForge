@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_053",
+  "name": "Treasure Chest",
+  "category": "accessories",
+  "description": "Tiny chest overflowing with coins and jewels.",
+  "tags": [
+    "accessories",
+    "treasure",
+    "gold",
+    "chest",
+    "pirate",
+    "mf_accessory_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a4a24",
+  "stats": {
+    "triangles": 20140,
+    "vertices": 10046,
+    "bounds": [
+      0.326,
+      0.346,
+      0.265
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_023",
+  "name": "Manta Ray Wing",
+  "category": "wings",
+  "description": "Thick smooth sea wing, white beneath.",
+  "tags": [
+    "wings",
+    "manta",
+    "ray",
+    "sea",
+    "glide",
+    "mf_wing_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#22303e",
+  "stats": {
+    "triangles": 20948,
+    "vertices": 10470,
+    "bounds": [
+      1.181,
+      0.532,
+      0.217
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_034",
+  "name": "Lobster Mandibles",
+  "category": "mouth",
+  "description": "Six stacked jointed mouthparts, all in motion.",
+  "tags": [
+    "mouth",
+    "lobster",
+    "crab",
+    "crustacean",
+    "mf_mouth_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#b8432a",
+  "stats": {
+    "triangles": 20748,
+    "vertices": 10368,
+    "bounds": [
+      0.282,
+      0.221,
+      0.272
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

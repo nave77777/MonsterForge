@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_045",
+  "name": "Screw Forest",
+  "category": "spikes",
+  "description": "Wood screws driven the wrong way out.",
+  "tags": [
+    "spikes",
+    "screw",
+    "tool",
+    "metal",
+    "workshop",
+    "mf_spike_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b0a890",
+  "stats": {
+    "triangles": 20132,
+    "vertices": 10068,
+    "bounds": [
+      0.224,
+      0.212,
+      0.5
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

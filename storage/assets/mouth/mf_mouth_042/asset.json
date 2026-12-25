@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_042",
+  "name": "Coin Slot Mouth",
+  "category": "mouth",
+  "description": "Brass slot that swallows treasure and never gives change.",
+  "tags": [
+    "mouth",
+    "coin",
+    "machine",
+    "arcade",
+    "gold",
+    "mf_mouth_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b08a3a",
+  "stats": {
+    "triangles": 20932,
+    "vertices": 10466,
+    "bounds": [
+      0.2,
+      0.141,
+      0.15
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

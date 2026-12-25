@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_097",
+  "name": "Palm Eye",
+  "category": "eyes",
+  "description": "Severed hand holds up a palm with an eye in it.",
+  "tags": [
+    "eyes",
+    "hand",
+    "witch",
+    "horror",
+    "mf_eyes_097"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a87a68",
+  "stats": {
+    "triangles": 20784,
+    "vertices": 10394,
+    "bounds": [
+      0.233,
+      0.132,
+      0.42
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

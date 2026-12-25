@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_081",
+  "name": "Amulet of the Watcher",
+  "category": "accessories",
+  "description": "Silver chain with a living green eye.",
+  "tags": [
+    "accessories",
+    "amulet",
+    "necklace",
+    "eye",
+    "magic",
+    "mf_accessory_081"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8b0ba",
+  "stats": {
+    "triangles": 21084,
+    "vertices": 10454,
+    "bounds": [
+      0.328,
+      0.338,
+      0.385
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

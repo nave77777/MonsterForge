@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_061",
+  "name": "Skull Eye Patch",
+  "category": "eyes",
+  "description": "Stitched leather patch bearing a tiny white skull.",
+  "tags": [
+    "eyes",
+    "pirate",
+    "patch",
+    "leather",
+    "mf_eyes_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a2422",
+  "stats": {
+    "triangles": 20852,
+    "vertices": 10412,
+    "bounds": [
+      0.327,
+      0.123,
+      0.202
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

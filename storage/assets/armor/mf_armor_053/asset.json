@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_053",
+  "name": "Bucket Great Helm",
+  "category": "armor",
+  "description": "Flat-topped crusader steel with a cross-shaped slit.",
+  "tags": [
+    "armor",
+    "knight",
+    "great",
+    "helm",
+    "bucket",
+    "medieval",
+    "mf_armor_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#9aa2ac",
+  "stats": {
+    "triangles": 20712,
+    "vertices": 10336,
+    "bounds": [
+      0.375,
+      0.385,
+      0.391
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

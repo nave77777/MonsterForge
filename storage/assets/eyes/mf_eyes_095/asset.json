@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_095",
+  "name": "Frozen Eye",
+  "category": "eyes",
+  "description": "Preserved in a faceted block of ice, icicles and all.",
+  "tags": [
+    "eyes",
+    "ice",
+    "winter",
+    "crystal",
+    "mf_eyes_095"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#a8dcf0",
+  "stats": {
+    "triangles": 20932,
+    "vertices": 10470,
+    "bounds": [
+      0.199,
+      0.118,
+      0.313
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

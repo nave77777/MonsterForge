@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_067",
+  "name": "Dead Man's Coin",
+  "category": "eyes",
+  "description": "Tarnished gold coin resting on a closed lid.",
+  "tags": [
+    "eyes",
+    "coin",
+    "gold",
+    "undead",
+    "ferryman",
+    "mf_eyes_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a8a86",
+  "stats": {
+    "triangles": 20684,
+    "vertices": 10344,
+    "bounds": [
+      0.2,
+      0.116,
+      0.2
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

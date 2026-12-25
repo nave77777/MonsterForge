@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_052",
+  "name": "Suction Cup Leg",
+  "category": "legs",
+  "description": "Three stacked plungers climb smooth walls.",
+  "tags": [
+    "legs",
+    "suction",
+    "rubber",
+    "climb",
+    "robot",
+    "mf_leg_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#3a9ab0",
+  "stats": {
+    "triangles": 20408,
+    "vertices": 10174,
+    "bounds": [
+      0.401,
+      1.02,
+      0.401
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

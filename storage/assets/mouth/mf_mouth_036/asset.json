@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_036",
+  "name": "Goblin Shark Jaws",
+  "category": "mouth",
+  "description": "Jaws that shoot forward far beyond the lips.",
+  "tags": [
+    "mouth",
+    "shark",
+    "deepsea",
+    "protruding",
+    "mf_mouth_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#c89a94",
+  "stats": {
+    "triangles": 20904,
+    "vertices": 10436,
+    "bounds": [
+      0.274,
+      0.339,
+      0.194
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

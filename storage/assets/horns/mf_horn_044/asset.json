@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_044",
+  "name": "Neck Bolt Horn",
+  "category": "horns",
+  "description": "Hex bolt with threads and a spinning nut.",
+  "tags": [
+    "horns",
+    "bolt",
+    "screw",
+    "machine",
+    "laboratory",
+    "mf_horn_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a9098",
+  "stats": {
+    "triangles": 20800,
+    "vertices": 10402,
+    "bounds": [
+      0.13,
+      0.278,
+      0.119
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

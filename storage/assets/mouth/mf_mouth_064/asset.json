@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_064",
+  "name": "Broken Porcelain Mouth",
+  "category": "mouth",
+  "description": "Cracked doll lips with a missing shard.",
+  "tags": [
+    "mouth",
+    "doll",
+    "porcelain",
+    "creepy",
+    "crack",
+    "mf_mouth_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#f0e8e0",
+  "stats": {
+    "triangles": 21148,
+    "vertices": 10576,
+    "bounds": [
+      0.23,
+      0.091,
+      0.2
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

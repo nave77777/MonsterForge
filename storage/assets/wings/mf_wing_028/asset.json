@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_028",
+  "name": "Orchid Petal Wing",
+  "category": "wings",
+  "description": "Soft magenta petals freckled with gold.",
+  "tags": [
+    "wings",
+    "flower",
+    "petal",
+    "orchid",
+    "pretty",
+    "mf_wing_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d85ab0",
+  "stats": {
+    "triangles": 20568,
+    "vertices": 10278,
+    "bounds": [
+      0.904,
+      0.945,
+      0.168
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

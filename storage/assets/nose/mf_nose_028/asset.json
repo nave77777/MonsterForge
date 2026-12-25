@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_028",
+  "name": "Broken Boxer Nose",
+  "category": "nose",
+  "description": "Bent three times and patched with tape.",
+  "tags": [
+    "nose",
+    "boxer",
+    "broken",
+    "plaster",
+    "fight",
+    "mf_nose_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c08a70",
+  "stats": {
+    "triangles": 20900,
+    "vertices": 10448,
+    "bounds": [
+      0.14,
+      0.121,
+      0.183
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

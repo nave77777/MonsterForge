@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_047",
+  "name": "Claw-Held Orb",
+  "category": "horns",
+  "description": "Curved talons grip a glowing crystal ball.",
+  "tags": [
+    "horns",
+    "orb",
+    "magic",
+    "claw",
+    "crystal",
+    "mf_horn_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#2c2430",
+  "stats": {
+    "triangles": 20660,
+    "vertices": 10324,
+    "bounds": [
+      0.143,
+      0.361,
+      0.143
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

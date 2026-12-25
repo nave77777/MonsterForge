@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_031",
+  "name": "Rune Obelisk Horn",
+  "category": "horns",
+  "description": "Squared stone pillar with glowing carved runes.",
+  "tags": [
+    "horns",
+    "rune",
+    "stone",
+    "magic",
+    "obelisk",
+    "mf_horn_031"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a5e66",
+  "stats": {
+    "triangles": 21088,
+    "vertices": 10546,
+    "bounds": [
+      0.14,
+      0.381,
+      0.14
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

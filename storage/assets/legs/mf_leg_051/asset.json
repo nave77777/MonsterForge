@@ -1,0 +1,40 @@
+{
+  "id": "mf_leg_051",
+  "name": "Jester Shoe Leg",
+  "category": "legs",
+  "description": "Two-tone tights curl into a belled toe.",
+  "tags": [
+    "legs",
+    "jester",
+    "bell",
+    "carnival",
+    "mf_leg_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c82a4a",
+  "stats": {
+    "triangles": 20868,
+    "vertices": 10436,
+    "bounds": [
+      0.265,
+      1.045,
+      0.533
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

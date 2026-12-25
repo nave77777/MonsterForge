@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_039",
+  "name": "Storm Cloud Wing",
+  "category": "wings",
+  "description": "Billowing thunderhead crackling with bolts.",
+  "tags": [
+    "wings",
+    "cloud",
+    "storm",
+    "lightning",
+    "weather",
+    "mf_wing_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#6a7484",
+  "stats": {
+    "triangles": 20948,
+    "vertices": 10476,
+    "bounds": [
+      1.119,
+      0.923,
+      0.379
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

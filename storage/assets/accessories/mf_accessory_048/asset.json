@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_048",
+  "name": "Giant Lollipop",
+  "category": "accessories",
+  "description": "Swirled candy disc as big as a shield.",
+  "tags": [
+    "accessories",
+    "lollipop",
+    "candy",
+    "sweet",
+    "cute",
+    "mf_accessory_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f04a8a",
+  "stats": {
+    "triangles": 20396,
+    "vertices": 10200,
+    "bounds": [
+      0.418,
+      0.933,
+      0.096
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

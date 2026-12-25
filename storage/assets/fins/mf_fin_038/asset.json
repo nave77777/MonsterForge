@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_038",
+  "name": "Prayer Flag Line",
+  "category": "fins",
+  "description": "Bright cloth squares strung between two poles.",
+  "tags": [
+    "fins",
+    "flags",
+    "string",
+    "festival",
+    "wind",
+    "mf_fin_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a4a30",
+  "stats": {
+    "triangles": 21056,
+    "vertices": 10524,
+    "bounds": [
+      0.069,
+      0.377,
+      0.533
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

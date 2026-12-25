@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_071",
+  "name": "Pocket Watch Eye",
+  "category": "eyes",
+  "description": "The iris is a ticking clock face with ornate hands.",
+  "tags": [
+    "eyes",
+    "clock",
+    "time",
+    "steampunk",
+    "mf_eyes_071"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b08a3a",
+  "stats": {
+    "triangles": 20964,
+    "vertices": 10482,
+    "bounds": [
+      0.196,
+      0.072,
+      0.261
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

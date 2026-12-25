@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_037",
+  "name": "Wildfire Wing",
+  "category": "wings",
+  "description": "Roaring sheet of flame shaped like feathers.",
+  "tags": [
+    "wings",
+    "fire",
+    "flame",
+    "phoenix",
+    "hot",
+    "mf_wing_037"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#f0521a",
+  "stats": {
+    "triangles": 20832,
+    "vertices": 10418,
+    "bounds": [
+      1.253,
+      0.848,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_041",
+  "name": "Picket Skulls",
+  "category": "spikes",
+  "description": "Weathered fence with a skull on every other post.",
+  "tags": [
+    "spikes",
+    "fence",
+    "skull",
+    "swamp",
+    "warning",
+    "mf_spike_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a7a68",
+  "stats": {
+    "triangles": 20008,
+    "vertices": 9982,
+    "bounds": [
+      0.093,
+      0.304,
+      0.493
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

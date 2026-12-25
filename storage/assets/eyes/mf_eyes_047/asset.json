@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_047",
+  "name": "Mantis Shrimp Eye",
+  "category": "eyes",
+  "description": "Two-lobed oval eye split by a glittering midband.",
+  "tags": [
+    "eyes",
+    "shrimp",
+    "sea",
+    "compound",
+    "mf_eyes_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3aa08a",
+  "stats": {
+    "triangles": 20124,
+    "vertices": 10064,
+    "bounds": [
+      0.126,
+      0.212,
+      0.112
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_051",
+  "name": "Arena Crested Helm",
+  "category": "armor",
+  "description": "Gladiator's faceguard under a stiff red brush.",
+  "tags": [
+    "armor",
+    "gladiator",
+    "arena",
+    "crest",
+    "helmet",
+    "mf_armor_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b08a3a",
+  "stats": {
+    "triangles": 20404,
+    "vertices": 10174,
+    "bounds": [
+      0.438,
+      0.503,
+      0.504
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_045",
+  "name": "Circuit Board Fin",
+  "category": "fins",
+  "description": "Green board with gold traces and winking chips.",
+  "tags": [
+    "fins",
+    "circuit",
+    "computer",
+    "robot",
+    "chip",
+    "mf_fin_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#1a5a34",
+  "stats": {
+    "triangles": 21132,
+    "vertices": 10568,
+    "bounds": [
+      0.059,
+      0.27,
+      0.499
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

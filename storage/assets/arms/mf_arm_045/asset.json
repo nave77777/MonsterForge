@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_045",
+  "name": "Feathered Raptor Arm",
+  "category": "arms",
+  "description": "Banded plumes along a hooked three-claw arm.",
+  "tags": [
+    "arms",
+    "raptor",
+    "dinosaur",
+    "feather",
+    "bird",
+    "mf_arm_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0006,
+        -0.8107,
+        0.05
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a6a8a",
+  "stats": {
+    "triangles": 21172,
+    "vertices": 10580,
+    "bounds": [
+      0.189,
+      0.983,
+      0.535
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

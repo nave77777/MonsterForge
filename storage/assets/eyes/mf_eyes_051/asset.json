@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_051",
+  "name": "Eyelash Viper Eye",
+  "category": "eyes",
+  "description": "Raised spiky scales stand over a cold copper eye.",
+  "tags": [
+    "eyes",
+    "snake",
+    "viper",
+    "lash",
+    "mf_eyes_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#c9a83a",
+  "stats": {
+    "triangles": 20600,
+    "vertices": 10302,
+    "bounds": [
+      0.218,
+      0.144,
+      0.207
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

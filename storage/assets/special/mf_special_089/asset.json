@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_089",
+  "name": "Toy Steam Engine",
+  "category": "special",
+  "description": "Painted little locomotive on its own rails.",
+  "tags": [
+    "special",
+    "train",
+    "locomotive",
+    "toy",
+    "steam",
+    "mf_special_089"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a7a4a",
+  "stats": {
+    "triangles": 20968,
+    "vertices": 10456,
+    "bounds": [
+      0.17,
+      0.374,
+      0.342
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

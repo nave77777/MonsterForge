@@ -1,0 +1,43 @@
+{
+  "id": "mf_fin_030",
+  "name": "Skyline Crest",
+  "category": "fins",
+  "description": "Row of tiny towers with lights in the windows.",
+  "tags": [
+    "fins",
+    "city",
+    "building",
+    "night",
+    "mf_fin_030"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#3a4250",
+  "stats": {
+    "triangles": 16644,
+    "vertices": 8324,
+    "bounds": [
+      0.109,
+      0.445,
+      0.556
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

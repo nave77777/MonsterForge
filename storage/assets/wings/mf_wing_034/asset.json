@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_034",
+  "name": "Rotor Blade Wing",
+  "category": "wings",
+  "description": "Spinning helicopter hub on a stub pylon.",
+  "tags": [
+    "wings",
+    "helicopter",
+    "rotor",
+    "machine",
+    "fly",
+    "mf_wing_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a5058",
+  "stats": {
+    "triangles": 20400,
+    "vertices": 10202,
+    "bounds": [
+      1.113,
+      0.389,
+      1.054
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

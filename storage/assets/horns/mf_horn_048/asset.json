@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_048",
+  "name": "Torch Horn",
+  "category": "horns",
+  "description": "Iron basket of burning coals on a wrapped pole.",
+  "tags": [
+    "horns",
+    "torch",
+    "fire",
+    "light",
+    "dungeon",
+    "mf_horn_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4a50",
+  "stats": {
+    "triangles": 20464,
+    "vertices": 10218,
+    "bounds": [
+      0.124,
+      0.42,
+      0.124
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_029",
+  "name": "Skunk Plume",
+  "category": "tail",
+  "description": "Raised fan of fur with twin white stripes.",
+  "tags": [
+    "tail",
+    "skunk",
+    "stripe",
+    "smelly",
+    "mf_tail_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0047,
+        0.8939,
+        -0.3335
+      ],
+      "rotation": [
+        -0.1135,
+        -0.0064,
+        0.1132
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1c1a1c",
+  "stats": {
+    "triangles": 17188,
+    "vertices": 8596,
+    "bounds": [
+      0.436,
+      1.04,
+      0.559
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

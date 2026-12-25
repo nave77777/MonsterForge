@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_032",
+  "name": "Ostrich Sprinter",
+  "category": "legs",
+  "description": "Bulging thigh and a two-toed racing foot.",
+  "tags": [
+    "legs",
+    "ostrich",
+    "bird",
+    "run",
+    "fast",
+    "mf_leg_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8a08a",
+  "stats": {
+    "triangles": 20968,
+    "vertices": 10486,
+    "bounds": [
+      0.319,
+      1.063,
+      0.514
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

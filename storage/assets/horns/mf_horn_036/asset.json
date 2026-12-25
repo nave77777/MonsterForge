@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_036",
+  "name": "Pencil Horn",
+  "category": "horns",
+  "description": "Freshly sharpened yellow pencil, eraser first.",
+  "tags": [
+    "horns",
+    "pencil",
+    "school",
+    "draw",
+    "funny",
+    "mf_horn_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#f0b820",
+  "stats": {
+    "triangles": 21004,
+    "vertices": 10504,
+    "bounds": [
+      0.11,
+      0.378,
+      0.11
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

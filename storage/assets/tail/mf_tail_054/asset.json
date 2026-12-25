@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_054",
+  "name": "Slinky Coil",
+  "category": "tail",
+  "description": "Loose metal spring that walks down stairs.",
+  "tags": [
+    "tail",
+    "spring",
+    "coil",
+    "toy",
+    "metal",
+    "mf_tail_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0319,
+        0.0509,
+        -1.021
+      ],
+      "rotation": [
+        -1.8845,
+        -0.0943,
+        0.0686
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8b0ba",
+  "stats": {
+    "triangles": 12544,
+    "vertices": 6274,
+    "bounds": [
+      0.257,
+      0.608,
+      1.125
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

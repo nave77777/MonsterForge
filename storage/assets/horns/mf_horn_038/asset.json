@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_038",
+  "name": "Party Hat Horn",
+  "category": "horns",
+  "description": "Striped paper cone with a pompom on top.",
+  "tags": [
+    "horns",
+    "party",
+    "birthday",
+    "fun",
+    "mf_horn_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3ab0d8",
+  "stats": {
+    "triangles": 20736,
+    "vertices": 10370,
+    "bounds": [
+      0.165,
+      0.346,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

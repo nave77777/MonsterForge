@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_032",
+  "name": "Rainbow Arch",
+  "category": "fins",
+  "description": "Five glossy bands bridge two puffy clouds.",
+  "tags": [
+    "fins",
+    "rainbow",
+    "cloud",
+    "cute",
+    "happy",
+    "mf_fin_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f8fafc",
+  "stats": {
+    "triangles": 21676,
+    "vertices": 10838,
+    "bounds": [
+      0.139,
+      0.309,
+      0.586
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

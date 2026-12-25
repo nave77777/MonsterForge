@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_044",
+  "name": "Frozen Slab Plate",
+  "category": "armor",
+  "description": "Block of clear ice with a fern trapped inside.",
+  "tags": [
+    "armor",
+    "ice",
+    "frozen",
+    "winter",
+    "cold",
+    "mf_armor_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#a8dcf0",
+  "stats": {
+    "triangles": 20692,
+    "vertices": 10348,
+    "bounds": [
+      0.439,
+      0.309,
+      0.163
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_025",
+  "name": "Snot Dripper",
+  "category": "nose",
+  "description": "Red raw nose with a long green drip.",
+  "tags": [
+    "nose",
+    "snot",
+    "sick",
+    "gross",
+    "funny",
+    "mf_nose_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d88a78",
+  "stats": {
+    "triangles": 20920,
+    "vertices": 10462,
+    "bounds": [
+      0.119,
+      0.133,
+      0.259
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

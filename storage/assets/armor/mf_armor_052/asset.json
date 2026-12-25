@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_052",
+  "name": "Deep Diver Helmet",
+  "category": "armor",
+  "description": "Copper bell with barred windows and an air hose.",
+  "tags": [
+    "armor",
+    "diver",
+    "diving",
+    "copper",
+    "sea",
+    "vintage",
+    "mf_armor_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8703a",
+  "stats": {
+    "triangles": 20680,
+    "vertices": 10340,
+    "bounds": [
+      0.437,
+      0.39,
+      0.555
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

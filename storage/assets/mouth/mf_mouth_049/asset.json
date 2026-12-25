@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_049",
+  "name": "Braced Teeth",
+  "category": "mouth",
+  "description": "Crooked grin wired up with steel braces.",
+  "tags": [
+    "mouth",
+    "braces",
+    "teeth",
+    "funny",
+    "school",
+    "mf_mouth_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c08a70",
+  "stats": {
+    "triangles": 20804,
+    "vertices": 10358,
+    "bounds": [
+      0.363,
+      0.085,
+      0.21
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

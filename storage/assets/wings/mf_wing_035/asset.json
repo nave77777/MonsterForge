@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_035",
+  "name": "Hang Glider Wing",
+  "category": "wings",
+  "description": "Rainbow nylon pulled tight over tubes.",
+  "tags": [
+    "wings",
+    "glider",
+    "sport",
+    "rainbow",
+    "fly",
+    "mf_wing_035"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f04a3a",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10412,
+    "bounds": [
+      1.136,
+      0.736,
+      0.227
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

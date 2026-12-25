@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_028",
+  "name": "Horse Switch",
+  "category": "tail",
+  "description": "Long flowing hair falls from a short dock.",
+  "tags": [
+    "tail",
+    "horse",
+    "hair",
+    "flowing",
+    "pony",
+    "mf_tail_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0474,
+        -0.8197,
+        -0.4336
+      ],
+      "rotation": [
+        -2.503,
+        0.9035,
+        -0.3181
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a2820",
+  "stats": {
+    "triangles": 20372,
+    "vertices": 10180,
+    "bounds": [
+      0.293,
+      1.004,
+      0.568
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

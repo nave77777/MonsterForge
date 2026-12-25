@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_045",
+  "name": "Comet Trail",
+  "category": "tail",
+  "description": "Ribbons of starlight fan out behind a glowing core.",
+  "tags": [
+    "tail",
+    "comet",
+    "star",
+    "space",
+    "magic",
+    "mf_tail_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.2901,
+        0.1216,
+        -1.0072
+      ],
+      "rotation": [
+        -1.1547,
+        -0.2444,
+        0.3727
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#4a8af0",
+  "stats": {
+    "triangles": 20128,
+    "vertices": 10062,
+    "bounds": [
+      0.627,
+      0.515,
+      1.088
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

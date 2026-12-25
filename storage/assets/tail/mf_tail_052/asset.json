@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_052",
+  "name": "Pangolin Plates",
+  "category": "tail",
+  "description": "Broad overlapping scales, sharp as roof tiles.",
+  "tags": [
+    "tail",
+    "pangolin",
+    "scales",
+    "armour",
+    "mf_tail_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0035,
+        -0.0476,
+        -0.9998
+      ],
+      "rotation": [
+        -1.0706,
+        0.0127,
+        -0.0214
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#8a6a42",
+  "stats": {
+    "triangles": 15686,
+    "vertices": 7845,
+    "bounds": [
+      0.287,
+      0.345,
+      1.141
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

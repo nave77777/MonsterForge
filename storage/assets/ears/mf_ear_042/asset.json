@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_042",
+  "name": "Umbrella Ear",
+  "category": "ears",
+  "description": "Little parasol pops open when it rains.",
+  "tags": [
+    "ears",
+    "umbrella",
+    "rain",
+    "cute",
+    "funny",
+    "mf_ear_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c83a5a",
+  "stats": {
+    "triangles": 20840,
+    "vertices": 10422,
+    "bounds": [
+      0.267,
+      0.267,
+      0.287
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

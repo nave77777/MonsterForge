@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_096",
+  "name": "Marble Fountain",
+  "category": "special",
+  "description": "Tiered fountain with frozen arcs of water.",
+  "tags": [
+    "special",
+    "fountain",
+    "water",
+    "marble",
+    "garden",
+    "mf_special_096"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#dcd8d0",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10312,
+    "bounds": [
+      0.305,
+      0.343,
+      0.305
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

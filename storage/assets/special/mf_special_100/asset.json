@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_100",
+  "name": "Glowworm Cluster",
+  "category": "special",
+  "description": "Hanging threads beaded with cold blue light.",
+  "tags": [
+    "special",
+    "glowworm",
+    "light",
+    "cave",
+    "insect",
+    "mf_special_100"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#2a3a4a",
+  "stats": {
+    "triangles": 20708,
+    "vertices": 10352,
+    "bounds": [
+      0.258,
+      0.32,
+      0.238
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

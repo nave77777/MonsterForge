@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_057",
+  "name": "Abacus Horn",
+  "category": "horns",
+  "description": "Counting frame of coloured beads on a curve.",
+  "tags": [
+    "horns",
+    "abacus",
+    "beads",
+    "counting",
+    "school",
+    "mf_horn_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a4a2a",
+  "stats": {
+    "triangles": 20332,
+    "vertices": 10158,
+    "bounds": [
+      0.202,
+      0.358,
+      0.099
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_046",
+  "name": "Kite String Bows",
+  "category": "tail",
+  "description": "Paper bows tied along a fluttering string.",
+  "tags": [
+    "tail",
+    "kite",
+    "bow",
+    "ribbon",
+    "cute",
+    "mf_tail_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0148,
+        0.0177,
+        -1.2604
+      ],
+      "rotation": [
+        -1.3165,
+        -0.0582,
+        0.0752
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0f0ea",
+  "stats": {
+    "triangles": 20764,
+    "vertices": 10382,
+    "bounds": [
+      0.365,
+      0.418,
+      1.344
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

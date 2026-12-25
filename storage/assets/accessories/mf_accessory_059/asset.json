@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_059",
+  "name": "Giant Golden Key",
+  "category": "accessories",
+  "description": "Ornate key to a very large door.",
+  "tags": [
+    "accessories",
+    "key",
+    "gold",
+    "castle",
+    "unlock",
+    "mf_accessory_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#d8a83a",
+  "stats": {
+    "triangles": 20876,
+    "vertices": 10426,
+    "bounds": [
+      0.276,
+      0.758,
+      0.072
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_046",
+  "name": "Claw-and-Ball Table Leg",
+  "category": "legs",
+  "description": "Carved cabriole leg from haunted furniture.",
+  "tags": [
+    "legs",
+    "furniture",
+    "wood",
+    "antique",
+    "haunted",
+    "mf_leg_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a3a1e",
+  "stats": {
+    "triangles": 21208,
+    "vertices": 10606,
+    "bounds": [
+      0.211,
+      0.999,
+      0.302
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

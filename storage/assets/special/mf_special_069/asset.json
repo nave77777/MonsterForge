@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_069",
+  "name": "Whistling Teapot",
+  "category": "special",
+  "description": "Painted china teapot blowing a plume of steam.",
+  "tags": [
+    "special",
+    "teapot",
+    "tea",
+    "china",
+    "cozy",
+    "mf_special_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#f4f2f0",
+  "stats": {
+    "triangles": 20880,
+    "vertices": 10440,
+    "bounds": [
+      0.438,
+      0.359,
+      0.21
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

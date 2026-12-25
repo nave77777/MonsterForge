@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_065",
+  "name": "Worm-Eaten Eye",
+  "category": "eyes",
+  "description": "A fat maggot wriggles out through the pupil.",
+  "tags": [
+    "eyes",
+    "zombie",
+    "worm",
+    "horror",
+    "mf_eyes_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a8a5a",
+  "stats": {
+    "triangles": 20920,
+    "vertices": 10462,
+    "bounds": [
+      0.186,
+      0.191,
+      0.166
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_046",
+  "name": "Snake Horn",
+  "category": "horns",
+  "description": "A living viper coils up and strikes from the tip.",
+  "tags": [
+    "horns",
+    "snake",
+    "viper",
+    "living",
+    "mf_horn_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#4a8a4a",
+  "stats": {
+    "triangles": 20540,
+    "vertices": 10272,
+    "bounds": [
+      0.15,
+      0.394,
+      0.222
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

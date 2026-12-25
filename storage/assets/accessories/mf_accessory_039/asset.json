@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_039",
+  "name": "Elven Longbow",
+  "category": "accessories",
+  "description": "Recurved bow drawn with a feathered arrow.",
+  "tags": [
+    "accessories",
+    "bow",
+    "arrow",
+    "archer",
+    "elegant",
+    "mf_accessory_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a5a30",
+  "stats": {
+    "triangles": 20164,
+    "vertices": 10082,
+    "bounds": [
+      0.078,
+      1.458,
+      0.731
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

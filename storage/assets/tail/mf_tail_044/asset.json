@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_044",
+  "name": "Devil Spade",
+  "category": "tail",
+  "description": "Smooth red whip with a sharp heart-shaped tip.",
+  "tags": [
+    "tail",
+    "devil",
+    "demon",
+    "spade",
+    "mf_tail_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0001,
+        1.024,
+        -0.6003
+      ],
+      "rotation": [
+        0.2232,
+        0,
+        -0.0001
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b0201c",
+  "stats": {
+    "triangles": 21036,
+    "vertices": 10522,
+    "bounds": [
+      0.364,
+      1.289,
+      0.879
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

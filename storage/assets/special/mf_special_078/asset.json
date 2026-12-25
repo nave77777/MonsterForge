@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_078",
+  "name": "Anemone Garden",
+  "category": "special",
+  "description": "Swaying tentacles hiding a striped clownfish.",
+  "tags": [
+    "special",
+    "anemone",
+    "sea",
+    "fish",
+    "reef",
+    "mf_special_078"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#c86ad8",
+  "stats": {
+    "triangles": 20344,
+    "vertices": 10152,
+    "bounds": [
+      0.409,
+      0.241,
+      0.408
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

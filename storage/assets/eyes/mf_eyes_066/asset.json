@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_066",
+  "name": "Cobwebbed Socket",
+  "category": "eyes",
+  "description": "Abandoned eye socket where a spider has moved in.",
+  "tags": [
+    "eyes",
+    "spider",
+    "web",
+    "skull",
+    "mf_eyes_066"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#cbbfa4",
+  "stats": {
+    "triangles": 20956,
+    "vertices": 10394,
+    "bounds": [
+      0.231,
+      0.108,
+      0.23
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

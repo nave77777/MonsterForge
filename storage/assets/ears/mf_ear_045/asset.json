@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_045",
+  "name": "Crescent Moon Ear",
+  "category": "ears",
+  "description": "Pale moon hung with a single star charm.",
+  "tags": [
+    "ears",
+    "moon",
+    "star",
+    "night",
+    "magic",
+    "mf_ear_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8dca8",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10354,
+    "bounds": [
+      0.195,
+      0.285,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

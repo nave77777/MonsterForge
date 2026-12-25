@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_042",
+  "name": "Snake-Headed Tail",
+  "category": "tail",
+  "description": "The tail bites back.",
+  "tags": [
+    "tail",
+    "snake",
+    "chimera",
+    "living",
+    "bite",
+    "mf_tail_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0021,
+        0.2708,
+        -0.7201
+      ],
+      "rotation": [
+        -1.3021,
+        -0.0016,
+        0.0021
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a7a34",
+  "stats": {
+    "triangles": 20404,
+    "vertices": 10196,
+    "bounds": [
+      0.224,
+      0.813,
+      0.907
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

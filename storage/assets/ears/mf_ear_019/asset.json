@@ -1,0 +1,43 @@
+{
+  "id": "mf_ear_019",
+  "name": "Donkey Ear",
+  "category": "ears",
+  "description": "Tall folded tube of an ear with a dark tip.",
+  "tags": [
+    "ears",
+    "donkey",
+    "mule",
+    "long",
+    "mf_ear_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a8078",
+  "stats": {
+    "triangles": 19468,
+    "vertices": 9736,
+    "bounds": [
+      0.19,
+      0.459,
+      0.061
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

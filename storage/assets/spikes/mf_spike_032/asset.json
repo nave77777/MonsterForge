@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_032",
+  "name": "Crayon Spikes",
+  "category": "spikes",
+  "description": "Colourful wax sticks sharpened for war.",
+  "tags": [
+    "spikes",
+    "crayon",
+    "colour",
+    "school",
+    "fun",
+    "mf_spike_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e8e0d0",
+  "stats": {
+    "triangles": 20732,
+    "vertices": 10368,
+    "bounds": [
+      0.143,
+      0.267,
+      0.496
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

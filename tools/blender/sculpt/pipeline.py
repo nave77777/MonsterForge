@@ -722,8 +722,8 @@ def publish_web(paths, asset, meta, glb, png, web_me):
         "defaultColor": asset["color"],
         "stats": {"triangles": meta["polygon_count"]["browser"], "vertices": len(web_me.vertices),
                   "bounds": [round(float(size[0]), 3), round(float(size[2]), 3), round(float(size[1]), 3)]},
-        "author": "MonsterForge",
-        "license": "CC0-1.0",
+        "author": "MonsterForge contributors",
+        "license": "CC-BY-4.0",
         "source": "blender",
     }
     with open(os.path.join(folder, "asset.json"), "w", encoding="utf-8") as f:

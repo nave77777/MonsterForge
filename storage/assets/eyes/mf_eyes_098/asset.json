@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_098",
+  "name": "Stained Glass Eye",
+  "category": "eyes",
+  "description": "Leaded panes of coloured glass form a rose window eye.",
+  "tags": [
+    "eyes",
+    "glass",
+    "window",
+    "colour",
+    "gothic",
+    "mf_eyes_098"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2a2e",
+  "stats": {
+    "triangles": 20096,
+    "vertices": 10026,
+    "bounds": [
+      0.236,
+      0.075,
+      0.236
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

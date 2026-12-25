@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_039",
+  "name": "Knight's Sabaton",
+  "category": "legs",
+  "description": "Plate greave with a pointed laminated boot.",
+  "tags": [
+    "legs",
+    "knight",
+    "armour",
+    "boot",
+    "steel",
+    "mf_leg_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a0a8b2",
+  "stats": {
+    "triangles": 20604,
+    "vertices": 10302,
+    "bounds": [
+      0.29,
+      1.054,
+      0.57
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

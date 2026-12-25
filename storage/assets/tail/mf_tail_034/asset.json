@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_034",
+  "name": "Rooster Sickles",
+  "category": "tail",
+  "description": "Arched cascade of glossy green-black plumes.",
+  "tags": [
+    "tail",
+    "rooster",
+    "cock",
+    "feather",
+    "farm",
+    "mf_tail_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0002,
+        0.6134,
+        -0.5492
+      ],
+      "rotation": [
+        -0.696,
+        -0.0347,
+        0.0955
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1f4a34",
+  "stats": {
+    "triangles": 20104,
+    "vertices": 10048,
+    "bounds": [
+      0.457,
+      0.789,
+      0.85
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

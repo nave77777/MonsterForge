@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_035",
+  "name": "Snail Foot",
+  "category": "legs",
+  "description": "One muscular rippling sole that glides on slime.",
+  "tags": [
+    "legs",
+    "snail",
+    "slug",
+    "slime",
+    "glide",
+    "mf_leg_035"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#a08a62",
+  "stats": {
+    "triangles": 20596,
+    "vertices": 10268,
+    "bounds": [
+      0.409,
+      1.052,
+      0.816
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

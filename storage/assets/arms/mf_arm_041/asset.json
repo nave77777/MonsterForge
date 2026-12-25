@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_041",
+  "name": "Loose Chain Arm",
+  "category": "arms",
+  "description": "Nothing but iron links and a shackle hand.",
+  "tags": [
+    "arms",
+    "chain",
+    "iron",
+    "ghost",
+    "prison",
+    "mf_arm_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.01,
+        -0.9932,
+        0.001
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#7a8088",
+  "stats": {
+    "triangles": 21256,
+    "vertices": 10610,
+    "bounds": [
+      0.277,
+      1.172,
+      0.205
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

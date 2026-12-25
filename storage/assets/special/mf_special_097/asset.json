@@ -1,0 +1,44 @@
+{
+  "id": "mf_special_097",
+  "name": "Rusty Bear Trap",
+  "category": "special",
+  "description": "Spring-loaded jaws, set and waiting.",
+  "tags": [
+    "special",
+    "trap",
+    "jaws",
+    "hunter",
+    "danger",
+    "rust",
+    "mf_special_097"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a5a3a",
+  "stats": {
+    "triangles": 20920,
+    "vertices": 10446,
+    "bounds": [
+      0.424,
+      0.138,
+      0.239
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

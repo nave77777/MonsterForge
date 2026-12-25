@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_045",
+  "name": "Magma Crust Plate",
+  "category": "armor",
+  "description": "Cooling black rock split by rivers of lava.",
+  "tags": [
+    "armor",
+    "lava",
+    "magma",
+    "volcano",
+    "hot",
+    "rock",
+    "mf_armor_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#2c2624",
+  "stats": {
+    "triangles": 20384,
+    "vertices": 10192,
+    "bounds": [
+      0.511,
+      0.307,
+      0.178
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_073",
+  "name": "Graduation Mortarboard",
+  "category": "accessories",
+  "description": "Square scholar's cap with a rolled diploma.",
+  "tags": [
+    "accessories",
+    "graduation",
+    "school",
+    "scholar",
+    "cap",
+    "mf_accessory_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1c2030",
+  "stats": {
+    "triangles": 20744,
+    "vertices": 10374,
+    "bounds": [
+      0.419,
+      0.192,
+      0.419
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

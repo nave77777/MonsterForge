@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_042",
+  "name": "Heron Beak Spikes",
+  "category": "spikes",
+  "description": "Hungry chicks poke open beaks from the ridge.",
+  "tags": [
+    "spikes",
+    "bird",
+    "chick",
+    "beak",
+    "funny",
+    "mf_spike_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a96a8",
+  "stats": {
+    "triangles": 19636,
+    "vertices": 9820,
+    "bounds": [
+      0.121,
+      0.314,
+      0.478
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

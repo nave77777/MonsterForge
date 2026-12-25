@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_045",
+  "name": "Hover Thruster Leg",
+  "category": "legs",
+  "description": "Footless leg riding a cone of blue flame.",
+  "tags": [
+    "legs",
+    "hover",
+    "jet",
+    "rocket",
+    "future",
+    "mf_leg_045"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8ecf0",
+  "stats": {
+    "triangles": 20672,
+    "vertices": 10338,
+    "bounds": [
+      0.295,
+      1.041,
+      0.293
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

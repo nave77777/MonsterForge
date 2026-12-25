@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_044",
+  "name": "Porcupine Puff Nose",
+  "category": "nose",
+  "description": "Tiny round nose lost in a burst of whiskers.",
+  "tags": [
+    "nose",
+    "whiskers",
+    "mouse",
+    "cute",
+    "rat",
+    "mf_nose_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a89078",
+  "stats": {
+    "triangles": 20428,
+    "vertices": 10214,
+    "bounds": [
+      0.407,
+      0.113,
+      0.168
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

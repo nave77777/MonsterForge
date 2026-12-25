@@ -1,0 +1,42 @@
+{
+  "id": "mf_eyes_060",
+  "name": "Round Spectacles",
+  "category": "eyes",
+  "description": "Wire-framed glasses with two magnified eyes behind them.",
+  "tags": [
+    "eyes",
+    "glasses",
+    "scholar",
+    "pair",
+    "mf_eyes_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a4632",
+  "stats": {
+    "triangles": 21444,
+    "vertices": 10722,
+    "bounds": [
+      0.345,
+      0.103,
+      0.148
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

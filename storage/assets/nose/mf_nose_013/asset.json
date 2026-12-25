@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_013",
+  "name": "Tapir Trunk",
+  "category": "nose",
+  "description": "Short bendy proboscis with a soft square tip.",
+  "tags": [
+    "nose",
+    "tapir",
+    "trunk",
+    "short",
+    "mf_nose_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a4442",
+  "stats": {
+    "triangles": 20876,
+    "vertices": 10440,
+    "bounds": [
+      0.113,
+      0.243,
+      0.184
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

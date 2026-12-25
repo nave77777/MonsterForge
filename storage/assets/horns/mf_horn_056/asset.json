@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_056",
+  "name": "Waffle-Bone Lattice Horn",
+  "category": "horns",
+  "description": "Hollow honeycomb of bone, light as air.",
+  "tags": [
+    "horns",
+    "bone",
+    "lattice",
+    "hollow",
+    "strange",
+    "mf_horn_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e0d6bc",
+  "stats": {
+    "triangles": 20552,
+    "vertices": 10220,
+    "bounds": [
+      0.139,
+      0.361,
+      0.139
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

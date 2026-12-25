@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_044",
+  "name": "Coral Finger Ridge",
+  "category": "spikes",
+  "description": "Bright branching coral with a hidden shrimp.",
+  "tags": [
+    "spikes",
+    "coral",
+    "reef",
+    "sea",
+    "bright",
+    "mf_spike_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#f05a6a",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10406,
+    "bounds": [
+      0.168,
+      0.256,
+      0.501
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

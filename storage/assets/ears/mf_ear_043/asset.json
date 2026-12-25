@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_043",
+  "name": "Crystal Shard Ear",
+  "category": "ears",
+  "description": "Fan of clear blue crystals grown to a point.",
+  "tags": [
+    "ears",
+    "crystal",
+    "gem",
+    "ice",
+    "magic",
+    "mf_ear_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#7ad0f0",
+  "stats": {
+    "triangles": 20964,
+    "vertices": 10484,
+    "bounds": [
+      0.201,
+      0.319,
+      0.11
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_041",
+  "name": "Sword Feather Wing",
+  "category": "wings",
+  "description": "Every feather is a hammered steel blade.",
+  "tags": [
+    "wings",
+    "sword",
+    "blade",
+    "steel",
+    "angel",
+    "mf_wing_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8b2be",
+  "stats": {
+    "triangles": 20924,
+    "vertices": 10456,
+    "bounds": [
+      1.264,
+      0.658,
+      0.123
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

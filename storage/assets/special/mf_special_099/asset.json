@@ -1,0 +1,44 @@
+{
+  "id": "mf_special_099",
+  "name": "Second Face",
+  "category": "special",
+  "description": "A sleepy extra face pushing out of the skin.",
+  "tags": [
+    "special",
+    "face",
+    "extra",
+    "horror",
+    "weird",
+    "mf_special_099"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "chest",
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c89a86",
+  "stats": {
+    "triangles": 20872,
+    "vertices": 10438,
+    "bounds": [
+      0.241,
+      0.147,
+      0.297
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

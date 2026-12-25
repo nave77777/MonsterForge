@@ -1,0 +1,44 @@
+{
+  "id": "mf_special_098",
+  "name": "Exposed Brain",
+  "category": "special",
+  "description": "Pulsing pink brain with a nervous spinal stub.",
+  "tags": [
+    "special",
+    "brain",
+    "organ",
+    "gross",
+    "smart",
+    "mf_special_098"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#e88a9a",
+  "stats": {
+    "triangles": 20328,
+    "vertices": 10156,
+    "bounds": [
+      0.203,
+      0.181,
+      0.256
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

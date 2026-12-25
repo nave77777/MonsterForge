@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_027",
+  "name": "Jungle Leaf Wing",
+  "category": "wings",
+  "description": "Split tropical leaf with natural holes.",
+  "tags": [
+    "wings",
+    "leaf",
+    "plant",
+    "jungle",
+    "green",
+    "mf_wing_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2f7a3a",
+  "stats": {
+    "triangles": 21104,
+    "vertices": 10548,
+    "bounds": [
+      1.152,
+      0.661,
+      0.071
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_069",
+  "name": "Bushy Brow Eye",
+  "category": "eyes",
+  "description": "Wild wizard eyebrow sprouting over a twinkling eye.",
+  "tags": [
+    "eyes",
+    "eyebrow",
+    "wizard",
+    "old",
+    "hair",
+    "mf_eyes_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c09a80",
+  "stats": {
+    "triangles": 20960,
+    "vertices": 10482,
+    "bounds": [
+      0.25,
+      0.138,
+      0.214
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

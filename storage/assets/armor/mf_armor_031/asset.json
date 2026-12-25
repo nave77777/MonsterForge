@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_031",
+  "name": "Lacquered Lamellar",
+  "category": "armor",
+  "description": "Rows of glossy plates laced with silk cord.",
+  "tags": [
+    "armor",
+    "lamellar",
+    "lacquer",
+    "silk",
+    "warrior",
+    "mf_armor_031"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2024",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10330,
+    "bounds": [
+      0.451,
+      0.377,
+      0.253
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

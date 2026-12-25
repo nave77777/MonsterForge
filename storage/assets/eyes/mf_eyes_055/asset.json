@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_055",
+  "name": "Doll's Eye Berries",
+  "category": "eyes",
+  "description": "White berries with black dots on blood-red stems.",
+  "tags": [
+    "eyes",
+    "plant",
+    "berry",
+    "poison",
+    "mf_eyes_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c02a4a",
+  "stats": {
+    "triangles": 20836,
+    "vertices": 10420,
+    "bounds": [
+      0.268,
+      0.389,
+      0.244
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

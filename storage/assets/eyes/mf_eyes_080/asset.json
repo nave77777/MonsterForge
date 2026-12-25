@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_080",
+  "name": "Theatre Curtain Eye",
+  "category": "eyes",
+  "description": "Velvet drapes part to reveal the star of the show.",
+  "tags": [
+    "eyes",
+    "theatre",
+    "curtain",
+    "stage",
+    "mf_eyes_080"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#9a1a2a",
+  "stats": {
+    "triangles": 20304,
+    "vertices": 10150,
+    "bounds": [
+      0.347,
+      0.116,
+      0.273
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

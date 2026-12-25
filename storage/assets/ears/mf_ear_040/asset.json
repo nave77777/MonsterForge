@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_040",
+  "name": "Loudspeaker Ear",
+  "category": "ears",
+  "description": "Boxy hi-fi with a woofer that thumps back.",
+  "tags": [
+    "ears",
+    "speaker",
+    "music",
+    "retro",
+    "box",
+    "mf_ear_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a3a26",
+  "stats": {
+    "triangles": 20860,
+    "vertices": 10432,
+    "bounds": [
+      0.155,
+      0.285,
+      0.107
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_020",
+  "name": "Handsaw Fin",
+  "category": "fins",
+  "description": "Rusted carpenter's saw planted teeth-up.",
+  "tags": [
+    "fins",
+    "saw",
+    "tool",
+    "rust",
+    "metal",
+    "mf_fin_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a8078",
+  "stats": {
+    "triangles": 20864,
+    "vertices": 10432,
+    "bounds": [
+      0.052,
+      0.267,
+      0.601
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

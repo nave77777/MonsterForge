@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_051",
+  "name": "Hovering Wrist Ring Arm",
+  "category": "arms",
+  "description": "Detached hand orbits inside glowing rings.",
+  "tags": [
+    "arms",
+    "hologram",
+    "robot",
+    "float",
+    "future",
+    "mf_arm_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0079,
+        -0.9462,
+        0.0591
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8ecf0",
+  "stats": {
+    "triangles": 20772,
+    "vertices": 10380,
+    "bounds": [
+      0.242,
+      1.141,
+      0.275
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

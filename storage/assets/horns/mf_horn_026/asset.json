@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_026",
+  "name": "Musk Ox Boss",
+  "category": "horns",
+  "description": "Heavy helmet plate sweeping down and up again.",
+  "tags": [
+    "horns",
+    "ox",
+    "arctic",
+    "heavy",
+    "mf_horn_026"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#a89878",
+  "stats": {
+    "triangles": 10222,
+    "vertices": 5113,
+    "bounds": [
+      0.344,
+      0.176,
+      0.182
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

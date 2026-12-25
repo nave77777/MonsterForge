@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_055",
+  "name": "Miner Hard Hat",
+  "category": "armor",
+  "description": "Scuffed yellow safety helmet with a headlamp.",
+  "tags": [
+    "armor",
+    "miner",
+    "hardhat",
+    "construction",
+    "lamp",
+    "safety",
+    "mf_armor_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f0b81e",
+  "stats": {
+    "triangles": 21040,
+    "vertices": 10522,
+    "bounds": [
+      0.367,
+      0.192,
+      0.467
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

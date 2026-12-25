@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_034",
+  "name": "Marionette Arm",
+  "category": "arms",
+  "description": "Jointed wooden puppet arm still on its strings.",
+  "tags": [
+    "arms",
+    "puppet",
+    "wood",
+    "string",
+    "doll",
+    "mf_arm_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0093,
+        -0.9137,
+        0.0532
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#c89a68",
+  "stats": {
+    "triangles": 21060,
+    "vertices": 10518,
+    "bounds": [
+      0.2,
+      1.224,
+      0.4
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

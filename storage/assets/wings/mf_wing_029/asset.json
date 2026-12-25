@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_029",
+  "name": "Spider Silk Wing",
+  "category": "wings",
+  "description": "Dew-beaded web stretched over black bone.",
+  "tags": [
+    "wings",
+    "web",
+    "spider",
+    "silk",
+    "gothic",
+    "mf_wing_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#1f1c22",
+  "stats": {
+    "triangles": 20204,
+    "vertices": 10064,
+    "bounds": [
+      1.13,
+      0.936,
+      0.094
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

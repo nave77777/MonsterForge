@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_040",
+  "name": "Open Book Wing",
+  "category": "wings",
+  "description": "Fluttering pages fan out from a leather spine.",
+  "tags": [
+    "wings",
+    "book",
+    "pages",
+    "paper",
+    "library",
+    "mf_wing_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a2a2a",
+  "stats": {
+    "triangles": 18572,
+    "vertices": 9182,
+    "bounds": [
+      0.924,
+      1.44,
+      0.183
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

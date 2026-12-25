@@ -195,6 +195,8 @@ for (const cat of fs.readdirSync(assets)) {
     else if (cat === 'tail') m.sockets = tailSocket(mesh());
     else if (cat === 'body') m.sockets = bodySockets(mesh(), m.sockets);
     if (!m.mount && FRONT.test(id)) m.mount = 'front';
+    // The curved chest plates are sculpted round a small chest: enlarge them and hold them clear of the body.
+    if (/^mf_armor_0(3[1-9]|4[0-8])$/.test(id)) { m.defaultScale = 1.35; m.anchor = [0, 0, -0.06]; }
     for (const [re, names] of PREFERS) if (re.test(id)) m.prefers = names;
     m.license = 'CC-BY-4.0';
     count[cat] = (count[cat] ?? 0) + m.sockets.length;

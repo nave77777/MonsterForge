@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_037",
+  "name": "Radio Tower Spikes",
+  "category": "spikes",
+  "description": "Lattice masts with blinking red beacons.",
+  "tags": [
+    "spikes",
+    "radio",
+    "tower",
+    "antenna",
+    "signal",
+    "mf_spike_037"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b83a2a",
+  "stats": {
+    "triangles": 19704,
+    "vertices": 9714,
+    "bounds": [
+      0.11,
+      0.39,
+      0.46
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

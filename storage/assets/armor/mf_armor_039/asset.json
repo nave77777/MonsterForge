@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_039",
+  "name": "Forest Leaf Mail",
+  "category": "armor",
+  "description": "Fresh leaves layered like scales, acorn clasps.",
+  "tags": [
+    "armor",
+    "leaf",
+    "forest",
+    "elf",
+    "nature",
+    "mf_armor_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a8f3a",
+  "stats": {
+    "triangles": 19060,
+    "vertices": 9532,
+    "bounds": [
+      0.488,
+      0.358,
+      0.159
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

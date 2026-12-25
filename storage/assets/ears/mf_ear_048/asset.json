@@ -1,0 +1,43 @@
+{
+  "id": "mf_ear_048",
+  "name": "Pennant Ear",
+  "category": "ears",
+  "description": "Racing flags flutter from a bent pole.",
+  "tags": [
+    "ears",
+    "flag",
+    "race",
+    "pennant",
+    "mf_ear_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0f0ea",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10396,
+    "bounds": [
+      0.26,
+      0.389,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

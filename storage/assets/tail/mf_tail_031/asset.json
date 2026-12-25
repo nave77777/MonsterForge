@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_031",
+  "name": "Bunny Puff",
+  "category": "tail",
+  "description": "Round ball of white fluff.",
+  "tags": [
+    "tail",
+    "rabbit",
+    "cotton",
+    "cute",
+    "mf_tail_031"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0618,
+        0.037,
+        -0.2061
+      ],
+      "rotation": [
+        -1.149,
+        -0.1853,
+        0.2852
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f4f0ea",
+  "stats": {
+    "triangles": 13866,
+    "vertices": 6935,
+    "bounds": [
+      0.273,
+      0.273,
+      0.273
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

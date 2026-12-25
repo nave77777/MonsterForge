@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_047",
+  "name": "Witch's Broom",
+  "category": "tail",
+  "description": "Bound twigs sweep the floor clean.",
+  "tags": [
+    "tail",
+    "broom",
+    "witch",
+    "magic",
+    "twigs",
+    "mf_tail_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0654,
+        -0.1205,
+        -1.0784
+      ],
+      "rotation": [
+        -1.7793,
+        0.5673,
+        -0.464
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#c89a4a",
+  "stats": {
+    "triangles": 19464,
+    "vertices": 9706,
+    "bounds": [
+      0.309,
+      0.316,
+      1.154
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

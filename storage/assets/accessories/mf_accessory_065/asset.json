@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_065",
+  "name": "Pirate Tricorn",
+  "category": "accessories",
+  "description": "Three-cornered captain's hat with skull and plume.",
+  "tags": [
+    "accessories",
+    "pirate",
+    "captain",
+    "hat",
+    "skull",
+    "mf_accessory_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a2220",
+  "stats": {
+    "triangles": 20688,
+    "vertices": 10344,
+    "bounds": [
+      0.523,
+      0.3,
+      0.52
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

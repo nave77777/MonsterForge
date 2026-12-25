@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_036",
+  "name": "Wizard Staff",
+  "category": "accessories",
+  "description": "Gnarled staff cradling a glowing shard.",
+  "tags": [
+    "accessories",
+    "wizard",
+    "staff",
+    "magic",
+    "crystal",
+    "mf_accessory_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a4a2e",
+  "stats": {
+    "triangles": 22564,
+    "vertices": 11284,
+    "bounds": [
+      0.225,
+      1.47,
+      0.225
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

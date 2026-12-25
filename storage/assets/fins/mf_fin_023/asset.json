@@ -1,0 +1,43 @@
+{
+  "id": "mf_fin_023",
+  "name": "Wedge Comb",
+  "category": "fins",
+  "description": "Tortoiseshell hair comb stuck in upside down.",
+  "tags": [
+    "fins",
+    "comb",
+    "hair",
+    "funny",
+    "mf_fin_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#8a4a1e",
+  "stats": {
+    "triangles": 20512,
+    "vertices": 10258,
+    "bounds": [
+      0.03,
+      0.319,
+      0.566
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

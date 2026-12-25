@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_083",
+  "name": "Doughnut Eye",
+  "category": "eyes",
+  "description": "Pink iced ring with sprinkles around a hungry eye.",
+  "tags": [
+    "eyes",
+    "donut",
+    "candy",
+    "food",
+    "sweet",
+    "mf_eyes_083"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8904a",
+  "stats": {
+    "triangles": 20476,
+    "vertices": 10240,
+    "bounds": [
+      0.251,
+      0.104,
+      0.253
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

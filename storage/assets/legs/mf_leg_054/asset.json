@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_054",
+  "name": "Hand Foot Leg",
+  "category": "legs",
+  "description": "Walks on a wide knuckled hand.",
+  "tags": [
+    "legs",
+    "hand",
+    "ape",
+    "weird",
+    "surreal",
+    "mf_leg_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a6a8a",
+  "stats": {
+    "triangles": 20976,
+    "vertices": 10490,
+    "bounds": [
+      0.407,
+      1.035,
+      0.465
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_039",
+  "name": "Traffic Cone Horn",
+  "category": "horns",
+  "description": "Municipal orange with reflective bands.",
+  "tags": [
+    "horns",
+    "traffic",
+    "road",
+    "cone",
+    "funny",
+    "mf_horn_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0641e",
+  "stats": {
+    "triangles": 21216,
+    "vertices": 10610,
+    "bounds": [
+      0.156,
+      0.287,
+      0.156
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

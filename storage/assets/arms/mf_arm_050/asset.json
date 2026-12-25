@@ -1,0 +1,61 @@
+{
+  "id": "mf_arm_050",
+  "name": "Umbrella Cane Arm",
+  "category": "arms",
+  "description": "Folded umbrella hanging from a jacket sleeve.",
+  "tags": [
+    "arms",
+    "umbrella",
+    "gentleman",
+    "suit",
+    "mf_arm_050"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0006,
+        -1.0728,
+        0.038
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a3a48",
+  "stats": {
+    "triangles": 20692,
+    "vertices": 10346,
+    "bounds": [
+      0.245,
+      1.315,
+      0.274
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

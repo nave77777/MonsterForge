@@ -1,0 +1,61 @@
+{
+  "id": "mf_arm_046",
+  "name": "Scissor Hand Arm",
+  "category": "arms",
+  "description": "Long bony wrist sprouting shear blades.",
+  "tags": [
+    "arms",
+    "scissors",
+    "blades",
+    "gothic",
+    "mf_arm_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0017,
+        -0.9838,
+        0.0368
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e4ecf4",
+  "stats": {
+    "triangles": 20780,
+    "vertices": 10392,
+    "bounds": [
+      0.255,
+      1.185,
+      0.215
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

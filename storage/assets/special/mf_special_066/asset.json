@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_066",
+  "name": "Cuckoo Clock",
+  "category": "special",
+  "description": "Carved chalet clock, bird caught mid-cuckoo.",
+  "tags": [
+    "special",
+    "cuckoo",
+    "clock",
+    "bird",
+    "wood",
+    "mf_special_066"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a3e20",
+  "stats": {
+    "triangles": 21020,
+    "vertices": 10462,
+    "bounds": [
+      0.22,
+      0.416,
+      0.211
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_041",
+  "name": "Silk Spinneret",
+  "category": "tail",
+  "description": "Spider abdomen drawing out a coil of thread.",
+  "tags": [
+    "tail",
+    "spider",
+    "silk",
+    "web",
+    "thread",
+    "mf_tail_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0124,
+        -0.1332,
+        -0.9385
+      ],
+      "rotation": [
+        -2.1185,
+        -0.2472,
+        0.1393
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a3040",
+  "stats": {
+    "triangles": 21060,
+    "vertices": 10532,
+    "bounds": [
+      0.34,
+      0.349,
+      1.029
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

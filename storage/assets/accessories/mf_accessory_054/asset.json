@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_054",
+  "name": "Witch Cauldron",
+  "category": "accessories",
+  "description": "Three-legged pot bubbling over with green brew.",
+  "tags": [
+    "accessories",
+    "cauldron",
+    "witch",
+    "brew",
+    "magic",
+    "mf_accessory_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2e3034",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10350,
+    "bounds": [
+      0.34,
+      0.416,
+      0.358
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

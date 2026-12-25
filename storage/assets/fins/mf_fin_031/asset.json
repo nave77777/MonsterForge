@@ -1,0 +1,43 @@
+{
+  "id": "mf_fin_031",
+  "name": "Mountain Range Crest",
+  "category": "fins",
+  "description": "Miniature peaks capped with snow and pines.",
+  "tags": [
+    "fins",
+    "mountain",
+    "snow",
+    "landscape",
+    "mf_fin_031"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a665e",
+  "stats": {
+    "triangles": 21032,
+    "vertices": 10520,
+    "bounds": [
+      0.223,
+      0.306,
+      0.563
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

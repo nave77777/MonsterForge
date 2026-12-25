@@ -1,0 +1,44 @@
+{
+  "id": "mf_accessory_037",
+  "name": "Fairy Wand",
+  "category": "accessories",
+  "description": "Slim white wand with a sparkling star.",
+  "tags": [
+    "accessories",
+    "fairy",
+    "wand",
+    "star",
+    "magic",
+    "cute",
+    "mf_accessory_037"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#f4f0f8",
+  "stats": {
+    "triangles": 22788,
+    "vertices": 11398,
+    "bounds": [
+      0.296,
+      0.792,
+      0.066
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

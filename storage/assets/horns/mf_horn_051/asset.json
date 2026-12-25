@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_051",
+  "name": "Bamboo Horn",
+  "category": "horns",
+  "description": "Jointed green cane with fresh sprouting leaves.",
+  "tags": [
+    "horns",
+    "bamboo",
+    "plant",
+    "forest",
+    "mf_horn_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6aa04a",
+  "stats": {
+    "triangles": 20592,
+    "vertices": 10298,
+    "bounds": [
+      0.182,
+      0.388,
+      0.157
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

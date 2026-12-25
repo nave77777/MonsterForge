@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_089",
+  "name": "Cube Eye",
+  "category": "eyes",
+  "description": "A die-shaped block with an eye on every face.",
+  "tags": [
+    "eyes",
+    "cube",
+    "dice",
+    "block",
+    "weird",
+    "mf_eyes_089"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#d8d4c8",
+  "stats": {
+    "triangles": 20916,
+    "vertices": 10460,
+    "bounds": [
+      0.18,
+      0.224,
+      0.158
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_052",
+  "name": "Pine Tree Horn",
+  "category": "horns",
+  "description": "Snow-dusted evergreen with a star on top.",
+  "tags": [
+    "horns",
+    "tree",
+    "pine",
+    "snow",
+    "winter",
+    "mf_horn_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2f6a3a",
+  "stats": {
+    "triangles": 19752,
+    "vertices": 9874,
+    "bounds": [
+      0.172,
+      0.415,
+      0.17
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

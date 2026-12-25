@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_046",
+  "name": "Torch Procession",
+  "category": "spikes",
+  "description": "Burning stakes light the way along the spine.",
+  "tags": [
+    "spikes",
+    "torch",
+    "fire",
+    "ritual",
+    "night",
+    "mf_spike_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a3a26",
+  "stats": {
+    "triangles": 20536,
+    "vertices": 10270,
+    "bounds": [
+      0.108,
+      0.323,
+      0.478
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

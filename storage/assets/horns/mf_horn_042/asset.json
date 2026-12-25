@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_042",
+  "name": "Chilli Horn",
+  "category": "horns",
+  "description": "Glossy red-hot pepper with a green cap.",
+  "tags": [
+    "horns",
+    "chili",
+    "pepper",
+    "hot",
+    "food",
+    "mf_horn_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#d01c14",
+  "stats": {
+    "triangles": 21060,
+    "vertices": 10532,
+    "bounds": [
+      0.185,
+      0.385,
+      0.11
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

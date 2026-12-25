@@ -1,0 +1,43 @@
+{
+  "id": "mf_fin_025",
+  "name": "Breaking Wave Crest",
+  "category": "fins",
+  "description": "Frozen ocean swell curling into white foam.",
+  "tags": [
+    "fins",
+    "wave",
+    "water",
+    "ocean",
+    "mf_fin_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#2a7ab8",
+  "stats": {
+    "triangles": 21020,
+    "vertices": 10512,
+    "bounds": [
+      0.201,
+      0.375,
+      0.559
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

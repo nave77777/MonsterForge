@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_042",
+  "name": "Skeleton Key Nose",
+  "category": "nose",
+  "description": "Ornate old key turned halfway into the face.",
+  "tags": [
+    "nose",
+    "key",
+    "lock",
+    "old",
+    "dungeon",
+    "mf_nose_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a7a5a",
+  "stats": {
+    "triangles": 21124,
+    "vertices": 10556,
+    "bounds": [
+      0.129,
+      0.274,
+      0.135
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

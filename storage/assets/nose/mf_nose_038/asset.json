@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_038",
+  "name": "Acorn Nose",
+  "category": "nose",
+  "description": "Autumn acorn in a scaly cup with an oak leaf.",
+  "tags": [
+    "nose",
+    "acorn",
+    "autumn",
+    "forest",
+    "oak",
+    "mf_nose_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#b07a3a",
+  "stats": {
+    "triangles": 20056,
+    "vertices": 10030,
+    "bounds": [
+      0.173,
+      0.18,
+      0.202
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

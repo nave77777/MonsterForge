@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_040",
+  "name": "Roller Skate Leg",
+  "category": "legs",
+  "description": "Striped sock laced into a retro quad skate.",
+  "tags": [
+    "legs",
+    "skate",
+    "roller",
+    "retro",
+    "fun",
+    "mf_leg_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8987a",
+  "stats": {
+    "triangles": 20964,
+    "vertices": 10474,
+    "bounds": [
+      0.286,
+      1.036,
+      0.383
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

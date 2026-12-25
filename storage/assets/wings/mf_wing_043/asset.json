@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_043",
+  "name": "Seraph Eye Wing",
+  "category": "wings",
+  "description": "White plumes opening on many blue eyes.",
+  "tags": [
+    "wings",
+    "angel",
+    "eyes",
+    "holy",
+    "feather",
+    "mf_wing_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f4f0e8",
+  "stats": {
+    "triangles": 21184,
+    "vertices": 10590,
+    "bounds": [
+      1.242,
+      0.811,
+      0.176
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_022",
+  "name": "Shark Tooth Rows",
+  "category": "spikes",
+  "description": "Replacement teeth waiting in three neat lines.",
+  "tags": [
+    "spikes",
+    "shark",
+    "teeth",
+    "jaw",
+    "rows",
+    "mf_spike_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#f0ece0",
+  "stats": {
+    "triangles": 20716,
+    "vertices": 10360,
+    "bounds": [
+      0.219,
+      0.131,
+      0.498
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

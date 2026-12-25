@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_050",
+  "name": "Crocodile Periscope Eye",
+  "category": "eyes",
+  "description": "Eye raised on an armoured bump to peek over the waterline.",
+  "tags": [
+    "eyes",
+    "crocodile",
+    "reptile",
+    "swamp",
+    "mf_eyes_050"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a6a3a",
+  "stats": {
+    "triangles": 20672,
+    "vertices": 10338,
+    "bounds": [
+      0.181,
+      0.144,
+      0.269
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

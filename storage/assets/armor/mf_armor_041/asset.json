@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_041",
+  "name": "Clockwork Breastplate",
+  "category": "armor",
+  "description": "Open cogs, springs and a clock where the heart is.",
+  "tags": [
+    "armor",
+    "clockwork",
+    "gears",
+    "steampunk",
+    "brass",
+    "mf_armor_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a5a3e",
+  "stats": {
+    "triangles": 20300,
+    "vertices": 10142,
+    "bounds": [
+      0.499,
+      0.3,
+      0.181
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

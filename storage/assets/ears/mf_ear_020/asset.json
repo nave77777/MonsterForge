@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_020",
+  "name": "Cropped Guard Ear",
+  "category": "ears",
+  "description": "Sharp knife-edged ear, notched from old fights.",
+  "tags": [
+    "ears",
+    "dog",
+    "guard",
+    "doberman",
+    "sharp",
+    "mf_ear_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2c2826",
+  "stats": {
+    "triangles": 21052,
+    "vertices": 10528,
+    "bounds": [
+      0.11,
+      0.318,
+      0.11
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

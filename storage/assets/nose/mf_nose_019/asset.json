@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_019",
+  "name": "Mosquito Drill",
+  "category": "nose",
+  "description": "Bundle of striped needles in a parted sheath.",
+  "tags": [
+    "nose",
+    "mosquito",
+    "needle",
+    "blood",
+    "mf_nose_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a3034",
+  "stats": {
+    "triangles": 20724,
+    "vertices": 10364,
+    "bounds": [
+      0.145,
+      0.449,
+      0.106
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

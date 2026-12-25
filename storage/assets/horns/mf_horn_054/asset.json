@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_054",
+  "name": "Tesla Prong Horn",
+  "category": "horns",
+  "description": "Copper coil topped by a sparking sphere.",
+  "tags": [
+    "horns",
+    "electric",
+    "spark",
+    "coil",
+    "laboratory",
+    "mf_horn_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8683a",
+  "stats": {
+    "triangles": 20496,
+    "vertices": 10166,
+    "bounds": [
+      0.205,
+      0.376,
+      0.149
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

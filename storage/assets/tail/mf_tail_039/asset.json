@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_039",
+  "name": "Mayfly Bristles",
+  "category": "tail",
+  "description": "Three hair-fine banded filaments.",
+  "tags": [
+    "tail",
+    "mayfly",
+    "insect",
+    "thin",
+    "delicate",
+    "mf_tail_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.2859,
+        0.1261,
+        -1.108
+      ],
+      "rotation": [
+        -1.5213,
+        -0.3132,
+        0.3288
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#c8b88a",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10410,
+    "bounds": [
+      0.613,
+      0.362,
+      1.181
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

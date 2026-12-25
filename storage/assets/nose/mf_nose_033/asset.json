@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_033",
+  "name": "Anglerfish Nose Lamp",
+  "category": "nose",
+  "description": "Bent stalk dangling a lightbulb before the face.",
+  "tags": [
+    "nose",
+    "bulb",
+    "lamp",
+    "light",
+    "idea",
+    "mf_nose_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4e56",
+  "stats": {
+    "triangles": 21380,
+    "vertices": 10692,
+    "bounds": [
+      0.09,
+      0.318,
+      0.208
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

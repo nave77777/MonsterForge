@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_032",
+  "name": "Ringed Raccoon Tail",
+  "category": "tail",
+  "description": "Plump fur in seven alternating bands.",
+  "tags": [
+    "tail",
+    "raccoon",
+    "lemur",
+    "ring",
+    "stripe",
+    "mf_tail_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0013,
+        0.0923,
+        -1.0044
+      ],
+      "rotation": [
+        -0.9152,
+        0.0208,
+        -0.0422
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a8680",
+  "stats": {
+    "triangles": 20204,
+    "vertices": 10104,
+    "bounds": [
+      0.286,
+      0.412,
+      1.109
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

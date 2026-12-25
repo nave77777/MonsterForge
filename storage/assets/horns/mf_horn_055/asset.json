@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_055",
+  "name": "Rose Stem Horn",
+  "category": "horns",
+  "description": "Thorny stem lifting a full crimson bloom.",
+  "tags": [
+    "horns",
+    "rose",
+    "flower",
+    "thorn",
+    "love",
+    "mf_horn_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a6a34",
+  "stats": {
+    "triangles": 20464,
+    "vertices": 10220,
+    "bounds": [
+      0.143,
+      0.376,
+      0.144
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

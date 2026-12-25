@@ -2,7 +2,7 @@
 
 Build original monsters from 3D parts, then export them for 3D printing or games.
 
-- **450 sculpted parts**: bodies, heads, eyes, mouths, horns, ears, noses, arms, legs, wings, tails, fins, spikes, armour, accessories and oddities
+- **950 sculpted parts**: bodies, heads, eyes, mouths, horns, ears, noses, arms, legs, wings, tails, fins, spikes, armour, accessories and oddities
 - Parts snap onto the creature, mirror left and right, and can be moved, resized and recoloured
 - Exports STL (printing), GLB (game engines) and OBJ
 - Works offline. No account, no tracking, no ads
@@ -16,7 +16,7 @@ Download `MonsterForge-Setup-<version>.exe` from the project's download page and
 1. **Compare the checksum** with the one on the download page:
 
    ```powershell
-   Get-FileHash .\MonsterForge-Setup-0.3.0.exe -Algorithm SHA256
+   Get-FileHash .\MonsterForge-Setup-0.4.0.exe -Algorithm SHA256
    ```
 
 2. **Scan it** with your antivirus or on virustotal.com.

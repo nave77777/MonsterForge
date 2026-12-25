@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_041",
+  "name": "Nutcracker Mouth",
+  "category": "mouth",
+  "description": "Lever-jawed toy soldier grin under a curled moustache.",
+  "tags": [
+    "mouth",
+    "nutcracker",
+    "toy",
+    "soldier",
+    "winter",
+    "mf_mouth_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e0b088",
+  "stats": {
+    "triangles": 20796,
+    "vertices": 10400,
+    "bounds": [
+      0.236,
+      0.103,
+      0.236
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

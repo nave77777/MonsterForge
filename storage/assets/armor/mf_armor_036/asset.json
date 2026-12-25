@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_036",
+  "name": "Kitchen Knight Breastplate",
+  "category": "armor",
+  "description": "Pot lid boss flanked by forks and spoons.",
+  "tags": [
+    "armor",
+    "kitchen",
+    "pot",
+    "spoon",
+    "funny",
+    "mf_armor_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c0c6cc",
+  "stats": {
+    "triangles": 21008,
+    "vertices": 10488,
+    "bounds": [
+      0.499,
+      0.3,
+      0.234
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

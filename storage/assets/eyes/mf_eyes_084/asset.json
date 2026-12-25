@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_084",
+  "name": "Fried Egg Eye",
+  "category": "eyes",
+  "description": "Sunny side up, with a yolk that follows you.",
+  "tags": [
+    "eyes",
+    "egg",
+    "food",
+    "funny",
+    "mf_eyes_084"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f6f2e8",
+  "stats": {
+    "triangles": 21056,
+    "vertices": 10530,
+    "bounds": [
+      0.254,
+      0.084,
+      0.24
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

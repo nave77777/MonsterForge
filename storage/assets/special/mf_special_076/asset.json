@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_076",
+  "name": "Desert Island",
+  "category": "special",
+  "description": "One palm, one crab, no rescue in sight.",
+  "tags": [
+    "special",
+    "island",
+    "palm",
+    "beach",
+    "tropical",
+    "mf_special_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e8d09a",
+  "stats": {
+    "triangles": 19296,
+    "vertices": 9634,
+    "bounds": [
+      0.373,
+      0.385,
+      0.373
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

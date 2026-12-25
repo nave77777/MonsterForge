@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_057",
+  "name": "Sawtooth Zigzag",
+  "category": "mouth",
+  "description": "Two steel bear-trap plates that lock like a zip.",
+  "tags": [
+    "mouth",
+    "trap",
+    "steel",
+    "robot",
+    "zigzag",
+    "mf_mouth_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a6e76",
+  "stats": {
+    "triangles": 20320,
+    "vertices": 10162,
+    "bounds": [
+      0.33,
+      0.074,
+      0.15
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

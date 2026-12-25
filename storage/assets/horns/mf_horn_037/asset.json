@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_037",
+  "name": "Paintbrush Horn",
+  "category": "horns",
+  "description": "Loaded bristles drip fresh blue paint.",
+  "tags": [
+    "horns",
+    "paint",
+    "art",
+    "brush",
+    "colour",
+    "mf_horn_037"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a4a22",
+  "stats": {
+    "triangles": 20616,
+    "vertices": 10310,
+    "bounds": [
+      0.09,
+      0.399,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_085",
+  "name": "Olive Eye",
+  "category": "eyes",
+  "description": "Stuffed green olive speared on a cocktail stick.",
+  "tags": [
+    "eyes",
+    "olive",
+    "food",
+    "funny",
+    "mf_eyes_085"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#8a9a3a",
+  "stats": {
+    "triangles": 20972,
+    "vertices": 10488,
+    "bounds": [
+      0.3,
+      0.146,
+      0.148
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

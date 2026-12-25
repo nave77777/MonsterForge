@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_077",
+  "name": "Stump and Axe",
+  "category": "special",
+  "description": "Chopping block with an axe left in it.",
+  "tags": [
+    "special",
+    "stump",
+    "axe",
+    "wood",
+    "forest",
+    "mf_special_077"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a5838",
+  "stats": {
+    "triangles": 19752,
+    "vertices": 9878,
+    "bounds": [
+      0.367,
+      0.413,
+      0.318
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

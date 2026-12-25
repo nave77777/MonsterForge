@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_078",
+  "name": "Headlight Eye",
+  "category": "eyes",
+  "description": "Vintage car lamp with a chrome bezel and wire guard.",
+  "tags": [
+    "eyes",
+    "car",
+    "headlamp",
+    "chrome",
+    "light",
+    "mf_eyes_078"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c0c6cc",
+  "stats": {
+    "triangles": 20912,
+    "vertices": 10408,
+    "bounds": [
+      0.208,
+      0.143,
+      0.208
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

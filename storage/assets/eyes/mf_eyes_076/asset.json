@@ -1,0 +1,41 @@
+{
+  "id": "mf_eyes_076",
+  "name": "Lighthouse Lens",
+  "category": "eyes",
+  "description": "Stepped glass rings throw a beam from a brass cradle.",
+  "tags": [
+    "eyes",
+    "lighthouse",
+    "lamp",
+    "light",
+    "glass",
+    "mf_eyes_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8813f",
+  "stats": {
+    "triangles": 20236,
+    "vertices": 10106,
+    "bounds": [
+      0.22,
+      0.133,
+      0.21
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

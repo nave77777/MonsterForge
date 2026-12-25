@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_040",
+  "name": "Candy Cane Horn",
+  "category": "horns",
+  "description": "Peppermint hook with red and green swirls.",
+  "tags": [
+    "horns",
+    "candy",
+    "sweet",
+    "winter",
+    "mf_horn_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#f8f4f0",
+  "stats": {
+    "triangles": 21068,
+    "vertices": 10536,
+    "bounds": [
+      0.18,
+      0.362,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

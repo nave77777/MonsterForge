@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_023",
+  "name": "Frog Eardrum",
+  "category": "ears",
+  "description": "Taut round drum of skin rimmed with warts.",
+  "tags": [
+    "ears",
+    "frog",
+    "toad",
+    "drum",
+    "flat",
+    "mf_ear_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#5a8a3a",
+  "stats": {
+    "triangles": 21016,
+    "vertices": 10510,
+    "bounds": [
+      0.21,
+      0.077,
+      0.21
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_040",
+  "name": "Glass Shard Row",
+  "category": "fins",
+  "description": "Jagged green bottle glass set in cement.",
+  "tags": [
+    "fins",
+    "glass",
+    "broken",
+    "sharp",
+    "wall",
+    "mf_fin_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#6ac09a",
+  "stats": {
+    "triangles": 20800,
+    "vertices": 10398,
+    "bounds": [
+      0.11,
+      0.253,
+      0.553
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

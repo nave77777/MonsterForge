@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_046",
+  "name": "Coral Tube Nose",
+  "category": "nose",
+  "description": "Cluster of reef tubes with tiny feathery worms.",
+  "tags": [
+    "nose",
+    "coral",
+    "reef",
+    "worm",
+    "sea",
+    "mf_nose_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e07a6a",
+  "stats": {
+    "triangles": 20440,
+    "vertices": 10220,
+    "bounds": [
+      0.169,
+      0.173,
+      0.155
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_066",
+  "name": "Chef's Toque",
+  "category": "accessories",
+  "description": "Puffy pleated hat with a spoon behind the band.",
+  "tags": [
+    "accessories",
+    "chef",
+    "cook",
+    "kitchen",
+    "hat",
+    "mf_accessory_066"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f8f6f0",
+  "stats": {
+    "triangles": 19960,
+    "vertices": 9980,
+    "bounds": [
+      0.33,
+      0.252,
+      0.33
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

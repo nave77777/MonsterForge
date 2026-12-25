@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_036",
+  "name": "Dog-Eared Book",
+  "category": "ears",
+  "description": "Open storybook with a folded page corner.",
+  "tags": [
+    "ears",
+    "book",
+    "reading",
+    "pun",
+    "paper",
+    "mf_ear_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a2a2a",
+  "stats": {
+    "triangles": 20652,
+    "vertices": 10328,
+    "bounds": [
+      0.255,
+      0.238,
+      0.102
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

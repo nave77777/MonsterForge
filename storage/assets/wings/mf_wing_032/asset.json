@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_032",
+  "name": "Ornithopter Wing",
+  "category": "wings",
+  "description": "Inventor's canvas wing of struts and pulleys.",
+  "tags": [
+    "wings",
+    "inventor",
+    "wood",
+    "canvas",
+    "renaissance",
+    "mf_wing_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#b08a5a",
+  "stats": {
+    "triangles": 19876,
+    "vertices": 9934,
+    "bounds": [
+      1.176,
+      0.777,
+      0.156
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

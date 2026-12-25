@@ -1,0 +1,43 @@
+{
+  "id": "mf_mouth_053",
+  "name": "Stone Gargoyle Spout",
+  "category": "mouth",
+  "description": "Carved lips around a drain that spits green water.",
+  "tags": [
+    "mouth",
+    "gargoyle",
+    "stone",
+    "fountain",
+    "gothic",
+    "mf_mouth_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8c88",
+  "stats": {
+    "triangles": 21228,
+    "vertices": 10622,
+    "bounds": [
+      0.215,
+      0.199,
+      0.374
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_024",
+  "name": "Agave Rosette",
+  "category": "spikes",
+  "description": "Thick blue leaves tipped with black needles.",
+  "tags": [
+    "spikes",
+    "agave",
+    "cactus",
+    "desert",
+    "plant",
+    "mf_spike_024"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a9a8a",
+  "stats": {
+    "triangles": 20316,
+    "vertices": 10156,
+    "bounds": [
+      0.431,
+      0.244,
+      0.439
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

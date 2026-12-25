@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_048",
+  "name": "Wrecking Ball Chain",
+  "category": "tail",
+  "description": "Heavy links drag a dented iron ball.",
+  "tags": [
+    "tail",
+    "chain",
+    "ball",
+    "iron",
+    "heavy",
+    "mf_tail_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.005,
+        -0.4728,
+        -0.908
+      ],
+      "rotation": [
+        -2.0924,
+        -0.1481,
+        0.0858
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4c52",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10338,
+    "bounds": [
+      0.34,
+      0.644,
+      1.025
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

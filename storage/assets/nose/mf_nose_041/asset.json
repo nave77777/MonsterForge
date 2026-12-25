@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_041",
+  "name": "Bellows Nose",
+  "category": "nose",
+  "description": "Leather bellows that wheeze sparks from a brass tip.",
+  "tags": [
+    "nose",
+    "bellows",
+    "forge",
+    "steampunk",
+    "mf_nose_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a3a22",
+  "stats": {
+    "triangles": 20176,
+    "vertices": 10074,
+    "bounds": [
+      0.137,
+      0.321,
+      0.128
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

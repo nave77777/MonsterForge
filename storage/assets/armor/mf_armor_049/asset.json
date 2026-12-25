@@ -1,0 +1,41 @@
+{
+  "id": "mf_armor_049",
+  "name": "Lion-Faced Pauldron",
+  "category": "armor",
+  "description": "Roaring bronze lion that bites down on the shoulder.",
+  "tags": [
+    "armor",
+    "lion",
+    "shoulder",
+    "bronze",
+    "armor",
+    "mf_armor_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8863a",
+  "stats": {
+    "triangles": 21228,
+    "vertices": 10616,
+    "bounds": [
+      0.358,
+      0.209,
+      0.184
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

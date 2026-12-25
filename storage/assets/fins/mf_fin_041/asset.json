@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_041",
+  "name": "Paper Dragon Spine",
+  "category": "fins",
+  "description": "Festival paper scallops with golden fringe.",
+  "tags": [
+    "fins",
+    "festival",
+    "paper",
+    "dragon",
+    "parade",
+    "mf_fin_041"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8281e",
+  "stats": {
+    "triangles": 21280,
+    "vertices": 10656,
+    "bounds": [
+      0.132,
+      0.227,
+      0.578
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

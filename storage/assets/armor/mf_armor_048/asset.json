@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_048",
+  "name": "Champion Title Belt",
+  "category": "armor",
+  "description": "Huge engraved gold plate on a leather belt.",
+  "tags": [
+    "armor",
+    "champion",
+    "belt",
+    "wrestling",
+    "gold",
+    "winner",
+    "mf_armor_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1.35,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8b83a",
+  "stats": {
+    "triangles": 21352,
+    "vertices": 10678,
+    "bounds": [
+      0.6,
+      0.164,
+      0.224
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

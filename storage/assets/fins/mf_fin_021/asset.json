@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_021",
+  "name": "Galleon Sail",
+  "category": "fins",
+  "description": "Tiny ship's mast with billowing striped canvas.",
+  "tags": [
+    "fins",
+    "ship",
+    "pirate",
+    "sail",
+    "sea",
+    "mf_fin_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0e6d0",
+  "stats": {
+    "triangles": 20532,
+    "vertices": 10236,
+    "bounds": [
+      0.125,
+      0.469,
+      0.617
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

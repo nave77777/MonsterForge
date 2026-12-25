@@ -1,0 +1,43 @@
+{
+  "id": "mf_accessory_067",
+  "name": "Fiesta Sombrero",
+  "category": "accessories",
+  "description": "Huge woven brim trimmed with bobbles.",
+  "tags": [
+    "accessories",
+    "sombrero",
+    "fiesta",
+    "straw",
+    "party",
+    "mf_accessory_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e0b85a",
+  "stats": {
+    "triangles": 17432,
+    "vertices": 8718,
+    "bounds": [
+      0.645,
+      0.224,
+      0.645
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

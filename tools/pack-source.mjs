@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { version } = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
 const out = path.join(root, 'release', `MonsterForge-source-${version}`);
-fs.rmSync(out, { recursive: true, force: true });
+// Keep .git: the folder is the clone that gets pushed to GitHub.
+if (fs.existsSync(out)) for (const f of fs.readdirSync(out)) if (f !== '.git') fs.rmSync(path.join(out, f), { recursive: true, force: true });
 
 const INCLUDE = [
   '.github', '.gitignore', 'README.md', 'LICENSE', 'LICENSE-ASSETS.md', 'THIRD_PARTY_NOTICES.txt', 'CONTRIBUTING.md', 'SECURITY.md',

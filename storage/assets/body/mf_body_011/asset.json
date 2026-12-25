@@ -1,0 +1,149 @@
+{
+  "id": "mf_body_011",
+  "name": "Serpent Body",
+  "category": "body",
+  "description": "Thick coiled serpent body rising into a striking posture, with belly scutes.",
+  "tags": [
+    "snake",
+    "serpent",
+    "mf_body_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        -0.1869,
+        0.65,
+        -0.1358
+      ],
+      "rotation": [
+        0.2,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.3523,
+        0.2632
+      ],
+      "rotation": [
+        0.084,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.3,
+        0.25,
+        0.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "arms",
+        "special"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.3,
+        0.25,
+        0.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "arms",
+        "special"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.15,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.15,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings"
+      ],
+      "mirror": "wing_l"
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6b5b2a",
+  "stats": {
+    "triangles": 13734,
+    "vertices": 6869,
+    "bounds": [
+      1.076,
+      1.162,
+      0.981
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

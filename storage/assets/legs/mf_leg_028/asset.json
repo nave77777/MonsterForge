@@ -1,0 +1,39 @@
+{
+  "id": "mf_leg_028",
+  "name": "Wooden Peg Leg",
+  "category": "legs",
+  "description": "Stump strapped into a turned wooden peg.",
+  "tags": [
+    "pirate",
+    "peg",
+    "wood",
+    "mf_leg_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a87860",
+  "stats": {
+    "triangles": 20928,
+    "vertices": 10466,
+    "bounds": [
+      0.295,
+      1.061,
+      0.318
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_004",
+  "name": "Gecko Globe Eye",
+  "category": "eyes",
+  "description": "Lidless wet globe with a pupil pinched into a chain of pinholes.",
+  "tags": [
+    "eye",
+    "gecko",
+    "lizard",
+    "lidless",
+    "mf_eyes_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#a9b46a",
+  "stats": {
+    "triangles": 20684,
+    "vertices": 10344,
+    "bounds": [
+      0.17,
+      0.141,
+      0.17
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

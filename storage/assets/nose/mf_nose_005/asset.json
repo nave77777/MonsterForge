@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_005",
+  "name": "Witch Nose",
+  "category": "nose",
+  "description": "Long hooked beak of a nose with hairy warts.",
+  "tags": [
+    "witch",
+    "goblin",
+    "hook",
+    "wart",
+    "mf_nose_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a9a5a",
+  "stats": {
+    "triangles": 20976,
+    "vertices": 10490,
+    "bounds": [
+      0.119,
+      0.188,
+      0.211
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

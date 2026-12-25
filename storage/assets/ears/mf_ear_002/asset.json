@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_002",
+  "name": "Bat Ear",
+  "category": "ears",
+  "description": "Huge membranous ear with fine cross ribs.",
+  "tags": [
+    "bat",
+    "ribbed",
+    "large",
+    "mf_ear_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a4540",
+  "stats": {
+    "triangles": 21032,
+    "vertices": 10504,
+    "bounds": [
+      0.105,
+      0.246,
+      0.316
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

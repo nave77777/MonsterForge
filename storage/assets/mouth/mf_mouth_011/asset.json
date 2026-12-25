@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_011",
+  "name": "Stag Beetle Jaws",
+  "category": "mouth",
+  "description": "Antler-like mandibles with inner prongs, wide open.",
+  "tags": [
+    "mouth",
+    "beetle",
+    "insect",
+    "mandible",
+    "mf_mouth_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#3a1f16",
+  "stats": {
+    "triangles": 12506,
+    "vertices": 6255,
+    "bounds": [
+      0.309,
+      0.338,
+      0.109
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

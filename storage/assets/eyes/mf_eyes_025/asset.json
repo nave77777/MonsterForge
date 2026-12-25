@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_025",
+  "name": "Hollow Socket",
+  "category": "eyes",
+  "description": "Cracked bone rim around a black pit where an ember still glows.",
+  "tags": [
+    "eye",
+    "skull",
+    "undead",
+    "empty",
+    "mf_eyes_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8cdb2",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10396,
+    "bounds": [
+      0.2,
+      0.08,
+      0.179
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

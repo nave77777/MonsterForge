@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_019",
+  "name": "Organic Armor",
+  "category": "armor",
+  "description": "Grown plate of thick hide with ridged keratin edges.",
+  "tags": [
+    "mf_armor_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a5a4a",
+  "stats": {
+    "triangles": 15556,
+    "vertices": 7780,
+    "bounds": [
+      0.563,
+      0.602,
+      0.135
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

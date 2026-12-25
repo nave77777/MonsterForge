@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_017",
+  "name": "Robot Wing",
+  "category": "wings",
+  "description": "Sleek robot wing with swept panels and an underslung thruster pod.",
+  "tags": [
+    "robot",
+    "thruster",
+    "mf_wing_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8bcc2",
+  "stats": {
+    "triangles": 12984,
+    "vertices": 6498,
+    "bounds": [
+      1.667,
+      0.953,
+      0.374
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

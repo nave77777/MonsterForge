@@ -1,0 +1,51 @@
+# Builds the Windows installer on GitHub's own machines, so anyone can see that a
+# release comes from this source. Runs the checks on every push; attaches the
+# installer and its checksum to a draft release when a tag like v0.3.0 is pushed.
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run db:generate
+      - run: npm run typecheck
+      - run: npm test -w @monsterforge/server
+      - run: npm test -w @monsterforge/web
+      - run: npm run build
+      - run: npm ci
+        working-directory: desktop
+      - run: npm run dist
+        working-directory: desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - name: Checksum
+        shell: pwsh
+        run: Get-ChildItem desktop/release/*.exe | ForEach-Object { "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)" } | Tee-Object desktop/release/SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer
+          path: |
+            desktop/release/*.exe
+            desktop/release/SHA256SUMS.txt
+      - name: Draft release
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME (Get-ChildItem desktop/release/*.exe).FullName desktop/release/SHA256SUMS.txt --draft --generate-notes

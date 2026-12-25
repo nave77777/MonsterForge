@@ -1,0 +1,41 @@
+{
+  "id": "mf_nose_008",
+  "name": "Hound Nose",
+  "category": "nose",
+  "description": "Wet leathery nose pad with comma-shaped nostrils on a short muzzle.",
+  "tags": [
+    "dog",
+    "wolf",
+    "wet",
+    "mf_nose_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a50",
+  "stats": {
+    "triangles": 20116,
+    "vertices": 10060,
+    "bounds": [
+      0.13,
+      0.133,
+      0.116
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

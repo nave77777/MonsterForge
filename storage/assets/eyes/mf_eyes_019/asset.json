@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_019",
+  "name": "Crab Peg Eye",
+  "category": "eyes",
+  "description": "Jointed armoured peg carrying an upright oval eye.",
+  "tags": [
+    "eye",
+    "crab",
+    "stalk",
+    "crustacean",
+    "mf_eyes_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#b5532e",
+  "stats": {
+    "triangles": 21008,
+    "vertices": 10506,
+    "bounds": [
+      0.12,
+      0.213,
+      0.112
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

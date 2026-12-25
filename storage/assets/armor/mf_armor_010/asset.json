@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_010",
+  "name": "Wing Armor",
+  "category": "armor",
+  "description": "Leading-edge wing guard of riveted plates with a hooked spur.",
+  "tags": [
+    "mf_armor_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 9978,
+    "vertices": 4991,
+    "bounds": [
+      0.689,
+      0.379,
+      0.118
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,25 @@
+node_modules/
+dist/
+desktop/release/
+desktop/app/server.mjs
+desktop/app/legal-drafts/
+desktop/app/LICENSE*
+desktop/app/THIRD_PARTY_NOTICES.txt
+desktop/.ebcache/
+desktop/.tmp/
+
+# Personal data and secrets created while running the app
+storage/*
+!storage/assets/
+.env
+*.log
+
+# Working files that are large or private
+/MonsterForge/
+/backups/
+/blender/
+/sculpt-review/
+/release/
+/docs-test-run.txt
+/.claude/
+__pycache__/

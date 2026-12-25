@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_004",
+  "name": "Arm Armor",
+  "category": "armor",
+  "description": "Riveted vambrace with raised bands for the forearm.",
+  "tags": [
+    "mf_armor_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 11934,
+    "vertices": 5967,
+    "bounds": [
+      0.222,
+      0.32,
+      0.222
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

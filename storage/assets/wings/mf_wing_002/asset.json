@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_002",
+  "name": "Small Dragon Wing",
+  "category": "wings",
+  "description": "Compact juvenile dragon wing with rounded membrane panels.",
+  "tags": [
+    "dragon",
+    "juvenile",
+    "mf_wing_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#7a5a9a",
+  "stats": {
+    "triangles": 14102,
+    "vertices": 7053,
+    "bounds": [
+      0.92,
+      0.763,
+      0.127
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

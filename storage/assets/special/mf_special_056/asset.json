@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_056",
+  "name": "Lightning Coil",
+  "category": "special",
+  "description": "Copper coil topped with a torus spitting arcs.",
+  "tags": [
+    "electric",
+    "lightning",
+    "robot",
+    "mf_special_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8703a",
+  "stats": {
+    "triangles": 20300,
+    "vertices": 10154,
+    "bounds": [
+      0.378,
+      0.376,
+      0.434
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

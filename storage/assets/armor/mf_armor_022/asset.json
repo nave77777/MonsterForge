@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_022",
+  "name": "Spiked Armor Plate",
+  "category": "armor",
+  "description": "Heavy plate bristling with forward spikes.",
+  "tags": [
+    "mf_armor_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a5a60",
+  "stats": {
+    "triangles": 12648,
+    "vertices": 6326,
+    "bounds": [
+      0.56,
+      0.6,
+      0.24
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_nose_002",
+  "name": "Star Nose",
+  "category": "nose",
+  "description": "Ring of twenty-two pink feelers around two nostrils.",
+  "tags": [
+    "mole",
+    "star",
+    "tentacle",
+    "mf_nose_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#d86a7a",
+  "stats": {
+    "triangles": 20600,
+    "vertices": 10290,
+    "bounds": [
+      0.249,
+      0.101,
+      0.227
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

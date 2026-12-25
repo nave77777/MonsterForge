@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_001",
+  "name": "Dragon Tail",
+  "category": "tail",
+  "description": "Long muscular dragon tail with dorsal spines and a spade-shaped tip.",
+  "tags": [
+    "dragon",
+    "mf_tail_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0712,
+        -0.0297,
+        -1.5482
+      ],
+      "rotation": [
+        -1.5937,
+        0.0383,
+        -0.0374
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#56683a",
+  "stats": {
+    "triangles": 11092,
+    "vertices": 5548,
+    "bounds": [
+      0.333,
+      0.353,
+      1.749
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

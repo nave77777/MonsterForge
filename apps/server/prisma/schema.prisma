@@ -1,0 +1,250 @@
+// MonsterForge database schema (PostgreSQL).
+// The asset folder on storage remains the source of truth for asset files;
+// the Asset table is the searchable index over it (rebuilt by `npm run assets:sync`).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Asset {
+  id         String   @id
+  name       String
+  category   String
+  tags       String[]
+  source     String
+  /// Full validated asset.json contents (AssetManifest).
+  manifest   Json
+  modelKey   String
+  previewKey String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([category])
+}
+
+model Project {
+  id           String    @id @default(uuid())
+  name         String
+  description  String    @default("")
+  /// MonsterDocument JSON (schemaVersion, parts, print settings).
+  document     Json
+  partCount    Int       @default(0)
+  thumbnailKey String?
+  /// Owner account. Null only for legacy pre-account projects (admin-visible only).
+  ownerId      String?
+  /// Sharing — private by default; public only via the explicit publish flow.
+  visibility   String    @default("private")
+  remix        String    @default("disabled")
+  inGallery    Boolean   @default(false)
+  showAttribution Boolean @default(true)
+  publishedAt  DateTime?
+  /// { projectId, ownerId, ownerName, projectName } when this is a remix.
+  remixOf      Json?
+  /// { state: visible|hidden|removed, reason, actionId }
+  moderation   Json?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([updatedAt])
+  @@index([ownerId])
+  @@index([visibility, inGallery])
+}
+
+// ---------------------------------------------------------------- accounts
+
+model User {
+  id                String    @id
+  email             String?   @unique
+  emailNormalized   String?   @unique
+  username          String    @unique
+  displayName       String
+  /// scrypt hash (never returned by any API).
+  passwordHash      String?
+  role              String    @default("user")
+  status            String    @default("active")
+  restrictedUntil   DateTime?
+  restrictionReason String?
+  avatarKey         String?
+  privacy           Json
+  /// { enabled, secretEnc (AES-256-GCM), pendingSecretEnc, recoveryHashes }
+  mfa               Json
+  ageGate           Json?
+  failedLogins      Int       @default(0)
+  lockedUntil       DateTime?
+  createdAt         DateTime
+  updatedAt         DateTime
+  deletedAt         DateTime?
+}
+
+model Session {
+  id         String    @id
+  userId     String
+  /// SHA-256 of the session token; the token itself is only in the client cookie.
+  tokenHash  String    @unique
+  createdAt  DateTime
+  lastSeenAt DateTime
+  expiresAt  DateTime
+  revokedAt  DateTime?
+  ipPrefix   String
+  userAgent  String
+  mfaPending Boolean   @default(false)
+
+  @@index([userId])
+}
+
+model SecurityEvent {
+  id        String   @id
+  userId    String
+  type      String
+  createdAt DateTime
+  ipPrefix  String
+  detail    String
+
+  @@index([userId, createdAt])
+}
+
+model PasswordReset {
+  id        String    @id
+  userId    String
+  tokenHash String    @unique
+  createdAt DateTime
+  expiresAt DateTime
+  usedAt    DateTime?
+}
+
+// ---------------------------------------------------------------- privacy
+
+model ConsentRecord {
+  id            String   @id
+  subjectId     String
+  subjectType   String
+  choices       Json
+  policyVersion String
+  source        String
+  createdAt     DateTime
+
+  @@index([subjectId])
+}
+
+model DeletionRequest {
+  id                  String    @id
+  userId              String
+  status              String
+  createdAt           DateTime
+  completedAt         DateTime?
+  backupPurgeAfter    DateTime
+  steps               Json
+  publicContentPolicy String
+
+  @@index([userId])
+}
+
+model ExportRequest {
+  id        String   @id
+  userId    String
+  createdAt DateTime
+  status    String
+  byteSize  Int
+}
+
+// ---------------------------------------------------------------- moderation
+
+model Report {
+  id              String   @id
+  category        String
+  explanation     String
+  target          Json
+  reporterId      String?
+  reporterContact String?
+  createdAt       DateTime
+  updatedAt       DateTime
+  status          String
+  resolution      String?
+  moderatorNotes  Json
+  infoRequests    Json
+  copyright       Json?
+
+  @@index([status])
+}
+
+model ModerationAction {
+  id             String    @id
+  reportId       String?
+  target         Json
+  affectedUserId String?
+  action         String
+  reason         String
+  moderatorId    String
+  createdAt      DateTime
+  reversedAt     DateTime?
+}
+
+model Appeal {
+  id        String    @id
+  actionId  String
+  userId    String
+  statement String
+  status    String
+  decision  String?
+  decidedBy String?
+  createdAt DateTime
+  decidedAt DateTime?
+}
+
+// ---------------------------------------------------------------- legal & admin
+
+model LegalDocument {
+  id               String   @id
+  title            String
+  currentVersionId String?
+  updatedAt        DateTime
+}
+
+model LegalVersion {
+  id            String    @id
+  documentId    String
+  version       String
+  status        String
+  reviewStatus  String
+  effectiveDate DateTime?
+  body          String
+  changeNote    String
+  createdBy     String
+  createdAt     DateTime
+  publishedAt   DateTime?
+
+  @@index([documentId])
+}
+
+model AuditLogEntry {
+  id        String   @id
+  actorId   String
+  actorRole String
+  action    String
+  target    String
+  detail    String
+  ipPrefix  String
+  createdAt DateTime
+
+  @@index([createdAt])
+}
+
+model Incident {
+  id                String   @id
+  title             String
+  severity          String
+  phase             String
+  summary           String
+  affectedData      String
+  usersNotified     Boolean
+  regulatorNotified Boolean
+  timeline          Json
+  createdBy         String
+  createdAt         DateTime
+  updatedAt         DateTime
+}

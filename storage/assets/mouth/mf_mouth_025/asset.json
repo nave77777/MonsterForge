@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_025",
+  "name": "Tentacle Beard",
+  "category": "mouth",
+  "description": "Lipless slit veiled by a dozen suckered feelers.",
+  "tags": [
+    "mouth",
+    "octopus",
+    "tentacle",
+    "beard",
+    "mf_mouth_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4f7a72",
+  "stats": {
+    "triangles": 20664,
+    "vertices": 10332,
+    "bounds": [
+      0.347,
+      0.124,
+      0.378
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

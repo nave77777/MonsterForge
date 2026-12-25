@@ -1,0 +1,39 @@
+{
+  "id": "mf_eyes_009",
+  "name": "Lashed Eye",
+  "category": "eyes",
+  "description": "Round eye with full upper and lower lashes.",
+  "tags": [
+    "eye",
+    "lashes",
+    "round",
+    "mf_eyes_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b5655a",
+  "stats": {
+    "triangles": 20744,
+    "vertices": 10370,
+    "bounds": [
+      0.173,
+      0.153,
+      0.181
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

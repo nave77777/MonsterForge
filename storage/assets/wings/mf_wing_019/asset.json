@@ -1,0 +1,37 @@
+{
+  "id": "mf_wing_019",
+  "name": "Spiked Wing",
+  "category": "wings",
+  "description": "Membrane wing with a row of bone spikes along the leading edge.",
+  "tags": [
+    "spikes",
+    "mf_wing_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a3a3a",
+  "stats": {
+    "triangles": 14776,
+    "vertices": 7390,
+    "bounds": [
+      1.283,
+      1.064,
+      0.163
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

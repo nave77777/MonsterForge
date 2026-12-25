@@ -1,0 +1,239 @@
+{
+  "id": "mf_body_007",
+  "name": "Spider Body",
+  "category": "body",
+  "description": "Hairy spider with a ridged cephalothorax and bulbous patterned abdomen.",
+  "tags": [
+    "spider",
+    "mf_body_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.05,
+        0.55
+      ],
+      "rotation": [
+        1.4,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.22,
+        -0.02,
+        0.42
+      ],
+      "rotation": [
+        0,
+        0.4,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.22,
+        -0.02,
+        0.42
+      ],
+      "rotation": [
+        0,
+        -0.4,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.22,
+        -0.02,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0.15000000000000002,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.22,
+        -0.02,
+        0.3
+      ],
+      "rotation": [
+        0,
+        -0.15000000000000002,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "leg2_l",
+      "position": [
+        0.22,
+        -0.02,
+        0.16
+      ],
+      "rotation": [
+        0,
+        -0.09999999999999998,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg2_r"
+    },
+    {
+      "name": "leg2_r",
+      "position": [
+        -0.22,
+        -0.02,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0.09999999999999998,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg2_l"
+    },
+    {
+      "name": "leg3_l",
+      "position": [
+        0.22,
+        -0.02,
+        0.04
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg3_r"
+    },
+    {
+      "name": "leg3_r",
+      "position": [
+        -0.22,
+        -0.02,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0.35,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "leg3_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.4603,
+        -0.3
+      ],
+      "rotation": [
+        0.0006,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        0.12,
+        -0.72
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a2e28",
+  "stats": {
+    "triangles": 14934,
+    "vertices": 7467,
+    "bounds": [
+      0.678,
+      0.642,
+      1.301
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

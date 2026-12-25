@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_004",
+  "name": "Rabbit Ear",
+  "category": "ears",
+  "description": "Tall soft upright ear, slightly bent at the tip.",
+  "tags": [
+    "rabbit",
+    "bunny",
+    "cute",
+    "mf_ear_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b8a48e",
+  "stats": {
+    "triangles": 20620,
+    "vertices": 10312,
+    "bounds": [
+      0.115,
+      0.203,
+      0.42
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

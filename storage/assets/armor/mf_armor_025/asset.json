@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_025",
+  "name": "Bone Shield Plate",
+  "category": "armor",
+  "description": "Round plate of radiating bones bound to a central boss.",
+  "tags": [
+    "mf_armor_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9cfb6",
+  "stats": {
+    "triangles": 12070,
+    "vertices": 6037,
+    "bounds": [
+      0.531,
+      0.534,
+      0.121
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

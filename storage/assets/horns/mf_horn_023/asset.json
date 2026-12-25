@@ -1,0 +1,38 @@
+{
+  "id": "mf_horn_023",
+  "name": "Hourglass Fluted Horn",
+  "category": "horns",
+  "description": "Lyre-shaped horn that pinches in, then flares out again.",
+  "tags": [
+    "lyre",
+    "demon",
+    "mf_horn_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#2a2530",
+  "stats": {
+    "triangles": 13296,
+    "vertices": 6650,
+    "bounds": [
+      0.215,
+      0.501,
+      0.131
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

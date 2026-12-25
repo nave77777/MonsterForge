@@ -1,0 +1,65 @@
+{
+  "id": "mf_tail_023",
+  "name": "Peacock Fan",
+  "category": "tail",
+  "description": "Raised fan of long plumes, an eye on every feather.",
+  "tags": [
+    "peacock",
+    "bird",
+    "feather",
+    "fan",
+    "mf_tail_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.1899,
+        0.8055,
+        -0.3169
+      ],
+      "rotation": [
+        -0.2712,
+        -0.026,
+        0.1902
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a6a5a",
+  "stats": {
+    "triangles": 19992,
+    "vertices": 9832,
+    "bounds": [
+      1.561,
+      0.952,
+      0.397
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

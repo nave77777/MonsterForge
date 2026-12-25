@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_020",
+  "name": "Watching Horn",
+  "category": "horns",
+  "description": "Curved horn with an eye embedded halfway up.",
+  "tags": [
+    "eye",
+    "horror",
+    "mutant",
+    "mf_horn_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a4a5a",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10396,
+    "bounds": [
+      0.15,
+      0.4,
+      0.259
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

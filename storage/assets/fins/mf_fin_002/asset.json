@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_002",
+  "name": "Shark Dorsal Fin",
+  "category": "fins",
+  "description": "Solid swept-back triangle with a notched trailing edge.",
+  "tags": [
+    "shark",
+    "dorsal",
+    "mf_fin_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6a7a86",
+  "stats": {
+    "triangles": 13594,
+    "vertices": 6799,
+    "bounds": [
+      0.102,
+      0.352,
+      0.423
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

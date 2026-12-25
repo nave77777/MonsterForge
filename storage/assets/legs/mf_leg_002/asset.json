@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_002",
+  "name": "Lizard Leg",
+  "category": "legs",
+  "description": "Sprawling lizard leg bent outward at the knee with a five-toed clawed foot.",
+  "tags": [
+    "lizard",
+    "mf_leg_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6b7a3a",
+  "stats": {
+    "triangles": 15732,
+    "vertices": 7868,
+    "bounds": [
+      0.554,
+      0.761,
+      0.399
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

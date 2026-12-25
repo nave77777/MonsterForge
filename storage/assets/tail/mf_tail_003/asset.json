@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_003",
+  "name": "Crocodile Tail",
+  "category": "tail",
+  "description": "Heavy crocodilian tail with twin rows of raised scute crests.",
+  "tags": [
+    "crocodile",
+    "mf_tail_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0655,
+        -0.0361,
+        -1.3798
+      ],
+      "rotation": [
+        -1.3352,
+        0.0931,
+        -0.1181
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#4b5a3a",
+  "stats": {
+    "triangles": 15740,
+    "vertices": 7872,
+    "bounds": [
+      0.318,
+      0.365,
+      1.588
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

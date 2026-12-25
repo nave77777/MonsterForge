@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_029",
+  "name": "Camera Lens Eye",
+  "category": "eyes",
+  "description": "Stepped lens barrel with focus knurling and shutter blades.",
+  "tags": [
+    "eye",
+    "robot",
+    "lens",
+    "mechanical",
+    "mf_eyes_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4d54",
+  "stats": {
+    "triangles": 20572,
+    "vertices": 10288,
+    "bounds": [
+      0.16,
+      0.13,
+      0.16
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

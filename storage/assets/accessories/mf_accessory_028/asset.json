@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_028",
+  "name": "Mechanical Backpack",
+  "category": "accessories",
+  "description": "Armoured backpack with twin tanks, vents and cable ports.",
+  "tags": [
+    "backpack",
+    "mf_accessory_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d6f73",
+  "stats": {
+    "triangles": 14916,
+    "vertices": 7462,
+    "bounds": [
+      0.361,
+      0.463,
+      0.295
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

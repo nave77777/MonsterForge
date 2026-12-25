@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_025",
+  "name": "Aquatic Creature Leg",
+  "category": "legs",
+  "description": "Amphibian leg with a webbed paddle foot and smooth wet skin.",
+  "tags": [
+    "frog",
+    "aquatic",
+    "mf_leg_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a7a6a",
+  "stats": {
+    "triangles": 12334,
+    "vertices": 6169,
+    "bounds": [
+      0.594,
+      0.758,
+      0.392
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

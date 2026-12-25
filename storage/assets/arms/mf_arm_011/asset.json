@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_011",
+  "name": "Scorpion Pincer Arm",
+  "category": "arms",
+  "description": "Long scorpion pedipalp with a slender, toothed chela.",
+  "tags": [
+    "scorpion",
+    "mf_arm_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.2379,
+        -0.8327,
+        0.3079
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7a5a2a",
+  "stats": {
+    "triangles": 13690,
+    "vertices": 6841,
+    "bounds": [
+      0.41,
+      0.964,
+      0.4
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

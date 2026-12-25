@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_023",
+  "name": "Scallop Eye Row",
+  "category": "eyes",
+  "description": "Rippled mantle edge lined with seven tiny jewel-blue eyes.",
+  "tags": [
+    "eye",
+    "scallop",
+    "row",
+    "many",
+    "mf_eyes_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#c98a6a",
+  "stats": {
+    "triangles": 20988,
+    "vertices": 10506,
+    "bounds": [
+      0.46,
+      0.087,
+      0.13
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

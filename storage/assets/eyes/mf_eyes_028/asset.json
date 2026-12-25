@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_028",
+  "name": "Button Eye",
+  "category": "eyes",
+  "description": "Four-hole coat button sewn on with crossed yarn.",
+  "tags": [
+    "eye",
+    "doll",
+    "toy",
+    "button",
+    "mf_eyes_028"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#2f3a52",
+  "stats": {
+    "triangles": 20772,
+    "vertices": 10356,
+    "bounds": [
+      0.152,
+      0.071,
+      0.152
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

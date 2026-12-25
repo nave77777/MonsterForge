@@ -1,0 +1,41 @@
+{
+  "id": "mf_accessory_035",
+  "name": "Grimoire",
+  "category": "accessories",
+  "description": "Open spellbook with a watching eye on its page.",
+  "tags": [
+    "book",
+    "magic",
+    "spell",
+    "mf_accessory_035"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a2a3a",
+  "stats": {
+    "triangles": 20960,
+    "vertices": 10482,
+    "bounds": [
+      0.524,
+      0.149,
+      0.466
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

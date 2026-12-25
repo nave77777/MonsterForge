@@ -1,0 +1,42 @@
+{
+  "id": "mf_special_053",
+  "name": "Joey Pouch",
+  "category": "special",
+  "description": "Soft belly pouch with a tiny passenger peeking out.",
+  "tags": [
+    "baby",
+    "pouch",
+    "cute",
+    "kangaroo",
+    "mf_special_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6b4a30",
+  "stats": {
+    "triangles": 19592,
+    "vertices": 9798,
+    "bounds": [
+      0.261,
+      0.166,
+      0.373
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

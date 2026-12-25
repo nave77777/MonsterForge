@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_034",
+  "name": "Hypnotic Eye",
+  "category": "eyes",
+  "description": "A pupil that winds inward in an endless spiral.",
+  "tags": [
+    "eye",
+    "spiral",
+    "magic",
+    "void",
+    "mf_eyes_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a4a7a",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10410,
+    "bounds": [
+      0.203,
+      0.142,
+      0.193
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

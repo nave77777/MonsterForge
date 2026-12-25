@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_012",
+  "name": "Resonator Crest",
+  "category": "fins",
+  "description": "Hollow tube crest sweeping far behind the head.",
+  "tags": [
+    "hadrosaur",
+    "dinosaur",
+    "tube",
+    "mf_fin_012"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#a05a3a",
+  "stats": {
+    "triangles": 20948,
+    "vertices": 10476,
+    "bounds": [
+      0.121,
+      0.326,
+      0.623
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

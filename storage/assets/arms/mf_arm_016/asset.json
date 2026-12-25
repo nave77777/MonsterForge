@@ -1,0 +1,59 @@
+{
+  "id": "mf_arm_016",
+  "name": "Mechanical Arm",
+  "category": "arms",
+  "description": "Industrial robot arm with hydraulic pistons, axle joints and a three-finger gripper.",
+  "tags": [
+    "mech",
+    "robot",
+    "mf_arm_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0035,
+        -0.834,
+        0.1108
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d6f73",
+  "stats": {
+    "triangles": 13348,
+    "vertices": 6672,
+    "bounds": [
+      0.164,
+      0.934,
+      0.286
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

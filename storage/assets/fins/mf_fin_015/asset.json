@@ -1,0 +1,42 @@
+{
+  "id": "mf_fin_015",
+  "name": "Rudder Vane",
+  "category": "fins",
+  "description": "Riveted metal stabiliser with a hinged flap and warning light.",
+  "tags": [
+    "robot",
+    "rudder",
+    "aircraft",
+    "mf_fin_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a949e",
+  "stats": {
+    "triangles": 20568,
+    "vertices": 10280,
+    "bounds": [
+      0.1,
+      0.353,
+      0.409
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

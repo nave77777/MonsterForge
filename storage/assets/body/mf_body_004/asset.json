@@ -1,0 +1,241 @@
+{
+  "id": "mf_body_004",
+  "name": "Bear Body",
+  "category": "body",
+  "description": "Heavy bear trunk with a shoulder hump, broad back and thick fur.",
+  "tags": [
+    "bear",
+    "mf_body_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.414,
+        0.797
+      ],
+      "rotation": [
+        0.6,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.264,
+        -0.2875,
+        0.4106
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.264,
+        -0.2875,
+        0.4106
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.264,
+        -0.23,
+        -0.4589
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.264,
+        -0.23,
+        -0.4589
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        0.069,
+        -0.7245
+      ],
+      "rotation": [
+        -0.15,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.216,
+        0.345,
+        0.2415
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.216,
+        0.345,
+        0.2415
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.3814,
+        -0.0052
+      ],
+      "rotation": [
+        -0.3697,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        -0.0879,
+        0.7711
+      ],
+      "rotation": [
+        1.986,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "collar",
+      "position": [
+        0,
+        0.253,
+        0.6279
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "armor",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4e3a2a",
+  "stats": {
+    "triangles": 12862,
+    "vertices": 6419,
+    "bounds": [
+      0.682,
+      0.973,
+      1.663
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

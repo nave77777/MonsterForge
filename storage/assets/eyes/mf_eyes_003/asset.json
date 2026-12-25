@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_003",
+  "name": "Goat Eye",
+  "category": "eyes",
+  "description": "Unsettling yellow eye with a horizontal bar pupil.",
+  "tags": [
+    "eye",
+    "goat",
+    "demon",
+    "bar",
+    "mf_eyes_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a7e6a",
+  "stats": {
+    "triangles": 21024,
+    "vertices": 10514,
+    "bounds": [
+      0.174,
+      0.125,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

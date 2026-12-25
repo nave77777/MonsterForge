@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_010",
+  "name": "Stalagmite Ridge",
+  "category": "spikes",
+  "description": "Dripstone pillars grown in layers over centuries.",
+  "tags": [
+    "stone",
+    "cave",
+    "rock",
+    "mf_spike_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8478",
+  "stats": {
+    "triangles": 12650,
+    "vertices": 6327,
+    "bounds": [
+      0.207,
+      0.375,
+      0.538
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

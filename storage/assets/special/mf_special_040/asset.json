@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_040",
+  "name": "Spider Egg Sac",
+  "category": "special",
+  "description": "Silk-wrapped sac with hatchlings crawling out.",
+  "tags": [
+    "spider",
+    "egg",
+    "web",
+    "mf_special_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e4dfd0",
+  "stats": {
+    "triangles": 20348,
+    "vertices": 10140,
+    "bounds": [
+      0.362,
+      0.29,
+      0.371
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

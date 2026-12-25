@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_015",
+  "name": "Scorpion Leg",
+  "category": "legs",
+  "description": "Segmented scorpion walking leg with ringed joints and hooked tip.",
+  "tags": [
+    "scorpion",
+    "mf_leg_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7a5a2a",
+  "stats": {
+    "triangles": 13458,
+    "vertices": 6731,
+    "bounds": [
+      0.678,
+      0.968,
+      0.092
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

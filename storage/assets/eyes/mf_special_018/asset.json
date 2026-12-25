@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_018",
+  "name": "Multiple Small Eyes",
+  "category": "eyes",
+  "description": "Cluster of nine small spider-like eyes.",
+  "tags": [
+    "mf_special_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#2a2a30",
+  "stats": {
+    "triangles": 14520,
+    "vertices": 7262,
+    "bounds": [
+      0.318,
+      0.144,
+      0.28
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_008",
+  "name": "Head Spikes",
+  "category": "spikes",
+  "description": "Skullcap crowned with backward-raking spikes.",
+  "tags": [
+    "mf_special_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8cdb2",
+  "stats": {
+    "triangles": 13240,
+    "vertices": 6622,
+    "bounds": [
+      0.434,
+      0.265,
+      0.476
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

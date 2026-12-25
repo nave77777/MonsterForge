@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_020",
+  "name": "Stone Golem Arm",
+  "category": "arms",
+  "description": "Boulder arm of fitted stone blocks ending in a cracked granite fist.",
+  "tags": [
+    "golem",
+    "mf_arm_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0097,
+        -0.9571,
+        0.0362
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#77716a",
+  "stats": {
+    "triangles": 15302,
+    "vertices": 7667,
+    "bounds": [
+      0.349,
+      1.077,
+      0.34
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

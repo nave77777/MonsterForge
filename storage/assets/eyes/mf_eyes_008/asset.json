@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_008",
+  "name": "Owl Disc Eye",
+  "category": "eyes",
+  "description": "Huge orange eye set in a radiating disc of stiff feathers.",
+  "tags": [
+    "eye",
+    "owl",
+    "bird",
+    "feather",
+    "mf_eyes_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a48",
+  "stats": {
+    "triangles": 20880,
+    "vertices": 10442,
+    "bounds": [
+      0.264,
+      0.116,
+      0.263
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

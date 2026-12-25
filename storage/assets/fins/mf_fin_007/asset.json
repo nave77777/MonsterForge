@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_007",
+  "name": "Punk Mohawk",
+  "category": "fins",
+  "description": "Spiked strip of stiff dyed hair.",
+  "tags": [
+    "mohawk",
+    "hair",
+    "punk",
+    "mf_fin_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d83a8a",
+  "stats": {
+    "triangles": 20464,
+    "vertices": 10232,
+    "bounds": [
+      0.089,
+      0.297,
+      0.455
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

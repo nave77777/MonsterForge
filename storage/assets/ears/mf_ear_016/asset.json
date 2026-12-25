@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_016",
+  "name": "Frilled Gill Ear",
+  "category": "ears",
+  "description": "Feathery external gills, like an axolotl.",
+  "tags": [
+    "axolotl",
+    "gill",
+    "cute",
+    "mf_ear_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#e08aa0",
+  "stats": {
+    "triangles": 20668,
+    "vertices": 10308,
+    "bounds": [
+      0.104,
+      0.283,
+      0.412
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

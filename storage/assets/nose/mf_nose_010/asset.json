@@ -1,0 +1,42 @@
+{
+  "id": "mf_nose_010",
+  "name": "Respirator Snout",
+  "category": "nose",
+  "description": "Twin-filter gas mask with corrugated hose.",
+  "tags": [
+    "mask",
+    "gas",
+    "filter",
+    "mechanical",
+    "mf_nose_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4d48",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10424,
+    "bounds": [
+      0.244,
+      0.125,
+      0.308
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

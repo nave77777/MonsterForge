@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_019",
+  "name": "Toadstool Horn",
+  "category": "horns",
+  "description": "A pair of spotted toadstools growing where a horn should be.",
+  "tags": [
+    "mushroom",
+    "forest",
+    "fungus",
+    "mf_horn_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c23a2e",
+  "stats": {
+    "triangles": 20792,
+    "vertices": 10398,
+    "bounds": [
+      0.202,
+      0.305,
+      0.17
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

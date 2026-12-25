@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_020",
+  "name": "Fin-Like Wing",
+  "category": "wings",
+  "description": "Ribbed aquatic fin that doubles as a gliding wing.",
+  "tags": [
+    "fin",
+    "aquatic",
+    "mf_wing_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#2f6f7a",
+  "stats": {
+    "triangles": 14810,
+    "vertices": 7407,
+    "bounds": [
+      1.036,
+      0.627,
+      0.093
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

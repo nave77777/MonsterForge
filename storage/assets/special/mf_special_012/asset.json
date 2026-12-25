@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_012",
+  "name": "Extra Neck",
+  "category": "special",
+  "description": "Second scaled neck rising from the shoulders, ready for another head.",
+  "tags": [
+    "mf_special_012"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a7a5a",
+  "stats": {
+    "triangles": 12976,
+    "vertices": 6488,
+    "bounds": [
+      0.401,
+      0.717,
+      0.475
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

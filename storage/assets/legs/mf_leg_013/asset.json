@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_013",
+  "name": "Beetle Leg",
+  "category": "legs",
+  "description": "Stout beetle leg with a flattened digging tibia edged in teeth.",
+  "tags": [
+    "beetle",
+    "mf_leg_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#2d3b2a",
+  "stats": {
+    "triangles": 13748,
+    "vertices": 6876,
+    "bounds": [
+      0.538,
+      0.939,
+      0.185
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

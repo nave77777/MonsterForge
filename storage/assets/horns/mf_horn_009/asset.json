@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_009",
+  "name": "Melting Candle Horn",
+  "category": "horns",
+  "description": "Dripping wax horn with a live flame at the tip.",
+  "tags": [
+    "candle",
+    "wax",
+    "fire",
+    "mf_horn_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#e8dcc0",
+  "stats": {
+    "triangles": 20880,
+    "vertices": 10444,
+    "bounds": [
+      0.169,
+      0.381,
+      0.169
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_005",
+  "name": "Crystal Blade",
+  "category": "accessories",
+  "description": "Blade of fused crystal prisms on a metal hilt.",
+  "tags": [
+    "crystal",
+    "mf_accessory_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#7fd6ff",
+  "stats": {
+    "triangles": 15268,
+    "vertices": 7636,
+    "bounds": [
+      0.24,
+      0.965,
+      0.15
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

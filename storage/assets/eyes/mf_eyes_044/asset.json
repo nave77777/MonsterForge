@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_044",
+  "name": "Clutched Eye",
+  "category": "eyes",
+  "description": "Three talons grip a loose eyeball like a trophy.",
+  "tags": [
+    "eye",
+    "claw",
+    "trophy",
+    "talon",
+    "mf_eyes_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#4a4038",
+  "stats": {
+    "triangles": 20896,
+    "vertices": 10450,
+    "bounds": [
+      0.185,
+      0.186,
+      0.168
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_002",
+  "name": "Organic Blade",
+  "category": "accessories",
+  "description": "Living curved blade grown from chitin, with vein channels and a sinew grip.",
+  "tags": [
+    "blade",
+    "mf_accessory_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#4a3a4a",
+  "stats": {
+    "triangles": 14890,
+    "vertices": 7447,
+    "bounds": [
+      0.18,
+      1.089,
+      0.08
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

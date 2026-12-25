@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_008",
+  "name": "Grapnel Hooks",
+  "category": "spikes",
+  "description": "Three great barbed hooks on a hinged iron plate.",
+  "tags": [
+    "hook",
+    "barb",
+    "iron",
+    "mf_spike_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5f646c",
+  "stats": {
+    "triangles": 15804,
+    "vertices": 7900,
+    "bounds": [
+      0.2,
+      0.24,
+      0.338
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

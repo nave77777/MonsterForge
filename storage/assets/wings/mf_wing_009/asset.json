@@ -1,0 +1,37 @@
+{
+  "id": "mf_wing_009",
+  "name": "Butterfly Wing",
+  "category": "wings",
+  "description": "Broad butterfly wing with fore and hind lobes and raised eyespot rings.",
+  "tags": [
+    "butterfly",
+    "mf_wing_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d4813a",
+  "stats": {
+    "triangles": 14256,
+    "vertices": 7130,
+    "bounds": [
+      0.814,
+      1.245,
+      0.076
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mf_spike_017",
+  "name": "Studded Dome",
+  "category": "spikes",
+  "description": "Riveted leather boss crowned by a single great cone.",
+  "tags": [
+    "stud",
+    "punk",
+    "armor",
+    "mf_spike_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a6e76",
+  "stats": {
+    "triangles": 20688,
+    "vertices": 10346,
+    "bounds": [
+      0.259,
+      0.269,
+      0.259
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

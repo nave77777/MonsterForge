@@ -1,0 +1,38 @@
+{
+  "id": "mf_armor_001",
+  "name": "Chest Armor Plate",
+  "category": "armor",
+  "description": "Curved breastplate with a rolled rim, centre ridge and rivets.",
+  "tags": [
+    "mf_armor_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 12094,
+    "vertices": 6051,
+    "bounds": [
+      0.6,
+      0.64,
+      0.2
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

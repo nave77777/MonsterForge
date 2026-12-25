@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_005",
+  "name": "Bear Leg",
+  "category": "legs",
+  "description": "Thick plantigrade bear leg with a heavy flat paw and long digging claws.",
+  "tags": [
+    "bear",
+    "mf_leg_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4e3a2a",
+  "stats": {
+    "triangles": 12304,
+    "vertices": 6154,
+    "bounds": [
+      0.345,
+      1.043,
+      0.463
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

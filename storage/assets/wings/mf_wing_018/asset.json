@@ -1,0 +1,37 @@
+{
+  "id": "mf_wing_018",
+  "name": "Alien Wing",
+  "category": "wings",
+  "description": "Translucent alien membrane with bioluminescent veins and organic holes.",
+  "tags": [
+    "alien",
+    "mf_wing_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#8de07a",
+  "stats": {
+    "triangles": 15320,
+    "vertices": 7660,
+    "bounds": [
+      1.331,
+      1.059,
+      0.157
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

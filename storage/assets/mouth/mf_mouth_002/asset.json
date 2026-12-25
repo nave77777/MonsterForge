@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_002",
+  "name": "Snarling Maw",
+  "category": "mouth",
+  "description": "Curled lips, bared fangs and a wrinkled upper lip.",
+  "tags": [
+    "mouth",
+    "fangs",
+    "snarl",
+    "beast",
+    "mf_mouth_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a4a42",
+  "stats": {
+    "triangles": 20760,
+    "vertices": 10374,
+    "bounds": [
+      0.363,
+      0.087,
+      0.251
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

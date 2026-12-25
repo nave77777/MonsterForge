@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_007",
+  "name": "Exposed Vertebrae",
+  "category": "spikes",
+  "description": "Spine of bare bone breaking through the skin.",
+  "tags": [
+    "bone",
+    "spine",
+    "undead",
+    "mf_spike_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#dcd0b4",
+  "stats": {
+    "triangles": 11076,
+    "vertices": 5540,
+    "bounds": [
+      0.198,
+      0.224,
+      0.648
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

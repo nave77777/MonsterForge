@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_023",
+  "name": "Hoofed Monster Leg",
+  "category": "legs",
+  "description": "Heavily muscled monster leg ending in a massive solid hoof with feathered fetlock.",
+  "tags": [
+    "minotaur",
+    "hoof",
+    "mf_leg_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a3a2a",
+  "stats": {
+    "triangles": 15434,
+    "vertices": 7719,
+    "bounds": [
+      0.31,
+      1.299,
+      0.354
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

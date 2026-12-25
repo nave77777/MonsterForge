@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_005",
+  "name": "Leg Armor",
+  "category": "armor",
+  "description": "Long greave with knee band and side spikes.",
+  "tags": [
+    "mf_armor_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#7d838c",
+  "stats": {
+    "triangles": 15926,
+    "vertices": 7963,
+    "bounds": [
+      0.383,
+      0.42,
+      0.242
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

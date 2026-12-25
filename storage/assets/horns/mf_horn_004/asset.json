@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_004",
+  "name": "Longhorn",
+  "category": "horns",
+  "description": "Sweeping sideways horn with a dark polished tip.",
+  "tags": [
+    "bull",
+    "cow",
+    "wide",
+    "mf_horn_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9ccb0",
+  "stats": {
+    "triangles": 20956,
+    "vertices": 10480,
+    "bounds": [
+      0.542,
+      0.401,
+      0.142
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_038",
+  "name": "Anemone Eye",
+  "category": "eyes",
+  "description": "Eye nested in a crown of writhing feelers.",
+  "tags": [
+    "eye",
+    "tentacle",
+    "sea",
+    "anemone",
+    "mf_eyes_038"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#c0547a",
+  "stats": {
+    "triangles": 20692,
+    "vertices": 10348,
+    "bounds": [
+      0.314,
+      0.183,
+      0.323
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

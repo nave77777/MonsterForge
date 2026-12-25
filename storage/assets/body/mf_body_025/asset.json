@@ -1,0 +1,137 @@
+{
+  "id": "mf_body_025",
+  "name": "Carnivorous Plant Body",
+  "category": "body",
+  "description": "Swollen bulb with a fanged flytrap mouth, splayed leaves and gripping roots.",
+  "tags": [
+    "plant",
+    "carnivorous",
+    "mf_body_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.35,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.6
+      ],
+      "accepts": [
+        "arms",
+        "special"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.35,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.6
+      ],
+      "accepts": [
+        "arms",
+        "special"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.2024,
+        -0.3418
+      ],
+      "rotation": [
+        -1.5213,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        0.0012,
+        0.3677
+      ],
+      "rotation": [
+        1.4878,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4f7a3a",
+  "stats": {
+    "triangles": 15558,
+    "vertices": 7791,
+    "bounds": [
+      1.629,
+      1.105,
+      1.417
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

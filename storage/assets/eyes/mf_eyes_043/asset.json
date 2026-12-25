@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_043",
+  "name": "Shutter Eye",
+  "category": "eyes",
+  "description": "Overlapping chitin plates iris open around a red eye.",
+  "tags": [
+    "eye",
+    "insect",
+    "armor",
+    "shutter",
+    "mf_eyes_043"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a3348",
+  "stats": {
+    "triangles": 20748,
+    "vertices": 10376,
+    "bounds": [
+      0.175,
+      0.131,
+      0.175
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

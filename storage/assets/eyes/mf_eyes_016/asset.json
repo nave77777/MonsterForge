@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_016",
+  "name": "Trilobite Eye",
+  "category": "eyes",
+  "description": "Crescent tower of stacked calcite lenses, straight out of the Cambrian.",
+  "tags": [
+    "eye",
+    "fossil",
+    "trilobite",
+    "ancient",
+    "mf_eyes_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#6a5a45",
+  "stats": {
+    "triangles": 20568,
+    "vertices": 10284,
+    "bounds": [
+      0.199,
+      0.17,
+      0.159
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

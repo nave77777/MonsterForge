@@ -1,0 +1,61 @@
+{
+  "id": "mf_tail_006",
+  "name": "Armored Scorpion Tail",
+  "category": "tail",
+  "description": "Heavy plated scorpion tail with spiked segments and a broad barbed stinger.",
+  "tags": [
+    "scorpion",
+    "armored",
+    "mf_tail_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0025,
+        1.2992,
+        -0.1751
+      ],
+      "rotation": [
+        0.5802,
+        0.0101,
+        0.034
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a2a22",
+  "stats": {
+    "triangles": 15250,
+    "vertices": 7627,
+    "bounds": [
+      0.244,
+      1.405,
+      0.628
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

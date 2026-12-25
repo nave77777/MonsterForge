@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_006",
+  "name": "Lynx Ear",
+  "category": "ears",
+  "description": "Triangular cat ear with a long black tuft.",
+  "tags": [
+    "cat",
+    "lynx",
+    "tuft",
+    "mf_ear_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8845a",
+  "stats": {
+    "triangles": 20340,
+    "vertices": 10154,
+    "bounds": [
+      0.09,
+      0.263,
+      0.27
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

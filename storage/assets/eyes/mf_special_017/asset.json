@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_017",
+  "name": "Central Large Eye",
+  "category": "eyes",
+  "description": "Single huge lidded eye on a heavy brow pad.",
+  "tags": [
+    "mf_special_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a5a",
+  "stats": {
+    "triangles": 15084,
+    "vertices": 7546,
+    "bounds": [
+      0.32,
+      0.183,
+      0.338
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

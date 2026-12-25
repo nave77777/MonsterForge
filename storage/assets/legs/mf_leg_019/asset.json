@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_019",
+  "name": "Zombie Leg",
+  "category": "legs",
+  "description": "Rotting humanoid leg with torn flesh exposing the shin bone and a bare foot.",
+  "tags": [
+    "zombie",
+    "undead",
+    "mf_leg_019"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a8a6a",
+  "stats": {
+    "triangles": 11238,
+    "vertices": 5621,
+    "bounds": [
+      0.307,
+      1.026,
+      0.318
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_058",
+  "name": "Smoking Volcano",
+  "category": "special",
+  "description": "Miniature crater with lava running down its flanks.",
+  "tags": [
+    "lava",
+    "volcano",
+    "fire",
+    "mf_special_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#4a4040",
+  "stats": {
+    "triangles": 20160,
+    "vertices": 10082,
+    "bounds": [
+      0.323,
+      0.26,
+      0.303
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

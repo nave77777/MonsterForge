@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_022",
+  "name": "Zipper Mouth",
+  "category": "mouth",
+  "description": "Heavy metal zipper, half undone.",
+  "tags": [
+    "mouth",
+    "zipper",
+    "robot",
+    "doll",
+    "mf_mouth_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10402,
+    "bounds": [
+      0.338,
+      0.074,
+      0.128
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

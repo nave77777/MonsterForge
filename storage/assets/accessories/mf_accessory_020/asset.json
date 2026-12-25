@@ -1,0 +1,37 @@
+{
+  "id": "mf_accessory_020",
+  "name": "Organic Bag",
+  "category": "accessories",
+  "description": "Leathery sack cinched with cord, bulging with contents.",
+  "tags": [
+    "bag",
+    "mf_accessory_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a4a30",
+  "stats": {
+    "triangles": 11664,
+    "vertices": 5834,
+    "bounds": [
+      0.241,
+      0.351,
+      0.201
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

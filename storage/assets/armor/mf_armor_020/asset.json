@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_020",
+  "name": "Crab Shell Armor",
+  "category": "armor",
+  "description": "Crab carapace plate with spiny rim and bumpy surface.",
+  "tags": [
+    "mf_armor_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#b4552f",
+  "stats": {
+    "triangles": 14960,
+    "vertices": 7482,
+    "bounds": [
+      0.562,
+      0.51,
+      0.119
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

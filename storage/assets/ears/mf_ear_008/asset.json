@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_008",
+  "name": "Fin Ear",
+  "category": "ears",
+  "description": "Webbed ear stretched over three bony rays.",
+  "tags": [
+    "fish",
+    "merfolk",
+    "webbed",
+    "mf_ear_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#3f8a8a",
+  "stats": {
+    "triangles": 21176,
+    "vertices": 10590,
+    "bounds": [
+      0.1,
+      0.257,
+      0.312
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

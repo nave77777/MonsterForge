@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_012",
+  "name": "Metal Shield",
+  "category": "accessories",
+  "description": "Kite shield with raised rim, central ridge and rivets.",
+  "tags": [
+    "shield",
+    "mf_accessory_012"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 15138,
+    "vertices": 7571,
+    "bounds": [
+      0.439,
+      0.654,
+      0.072
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

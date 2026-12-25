@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_010",
+  "name": "Thick Tentacle Cluster",
+  "category": "special",
+  "description": "Three heavy tentacles bursting from a fleshy base.",
+  "tags": [
+    "mf_special_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a5a3a",
+  "stats": {
+    "triangles": 12712,
+    "vertices": 6358,
+    "bounds": [
+      0.82,
+      0.67,
+      0.661
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

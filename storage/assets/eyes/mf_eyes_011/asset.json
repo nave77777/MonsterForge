@@ -1,0 +1,39 @@
+{
+  "id": "mf_eyes_011",
+  "name": "Bloodshot Eye",
+  "category": "eyes",
+  "description": "Wide, lidless stare crossed by raised blood vessels.",
+  "tags": [
+    "eye",
+    "veins",
+    "horror",
+    "mf_eyes_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a2584e",
+  "stats": {
+    "triangles": 20708,
+    "vertices": 10356,
+    "bounds": [
+      0.169,
+      0.128,
+      0.169
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

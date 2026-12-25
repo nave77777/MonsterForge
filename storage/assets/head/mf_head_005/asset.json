@@ -1,0 +1,269 @@
+{
+  "id": "mf_head_005",
+  "name": "Lion Head",
+  "category": "head",
+  "description": "Roaring lion with a broad muzzle, heavy layered mane and exposed canines.",
+  "tags": [
+    "lion",
+    "feline",
+    "mane",
+    "mf_head_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0805,
+        0.3308,
+        0.1117
+      ],
+      "rotation": [
+        1.3394,
+        -0.0557,
+        -0.485
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "mirror": "eye_r",
+      "upright": true
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0805,
+        0.3308,
+        0.1117
+      ],
+      "rotation": [
+        1.3394,
+        0.0557,
+        0.485
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "mirror": "eye_l",
+      "upright": true
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0002,
+        0.4166,
+        0.009
+      ],
+      "rotation": [
+        0.0698,
+        0.0005,
+        0.0131
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0792,
+        0.3969,
+        -0.0007
+      ],
+      "rotation": [
+        0.0485,
+        -0.0089,
+        -0.3631
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0792,
+        0.3969,
+        -0.0007
+      ],
+      "rotation": [
+        0.0485,
+        0.0089,
+        0.3631
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1308,
+        0.3984,
+        -0.0657
+      ],
+      "rotation": [
+        1.2164,
+        0.1338,
+        -1.4387
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "mirror": "ear_r",
+      "upright": true
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1308,
+        0.3984,
+        -0.0657
+      ],
+      "rotation": [
+        1.2164,
+        -0.1338,
+        1.4387
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "mirror": "ear_l",
+      "upright": true
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        -0.0015,
+        0.2296,
+        0.2794
+      ],
+      "rotation": [
+        1.4022,
+        -0.0208,
+        -0.1222
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0002,
+        0.176,
+        0.2242
+      ],
+      "rotation": [
+        1.7928,
+        -0.0077,
+        -0.0123
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0,
+        0.3769,
+        0.0911
+      ],
+      "rotation": [
+        0.8341,
+        0.0008,
+        -0.002
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0,
+        0.3735,
+        -0.1641
+      ],
+      "rotation": [
+        -1.0458,
+        -0.0017,
+        0.0029
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b08a4f",
+  "stats": {
+    "triangles": 14884,
+    "vertices": 7442,
+    "bounds": [
+      0.673,
+      0.614,
+      0.523
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

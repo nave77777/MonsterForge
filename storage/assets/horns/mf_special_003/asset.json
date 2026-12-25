@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_003",
+  "name": "Unicorn Horn",
+  "category": "horns",
+  "description": "Single spiralled horn rising from a forehead boss.",
+  "tags": [
+    "mf_special_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#efe7d6",
+  "stats": {
+    "triangles": 15922,
+    "vertices": 7961,
+    "bounds": [
+      0.18,
+      0.523,
+      0.224
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

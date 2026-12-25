@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_009",
+  "name": "Goat Leg",
+  "category": "legs",
+  "description": "Wiry goat leg with knobbly joints, shaggy shank and a split hoof.",
+  "tags": [
+    "goat",
+    "satyr",
+    "mf_leg_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a7e6a",
+  "stats": {
+    "triangles": 13660,
+    "vertices": 6832,
+    "bounds": [
+      0.226,
+      1.034,
+      0.286
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

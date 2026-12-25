@@ -1,0 +1,269 @@
+{
+  "id": "mf_head_027",
+  "name": "Monster Skull",
+  "category": "head",
+  "description": "Bleached monster skull with hollow sockets, ram horns, temporal openings and cracked bone.",
+  "tags": [
+    "skull",
+    "undead",
+    "bone",
+    "mf_head_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0473,
+        0.3018,
+        0.0442
+      ],
+      "rotation": [
+        1.3421,
+        -0.0513,
+        -0.4414
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "mirror": "eye_r",
+      "upright": true
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0473,
+        0.3018,
+        0.0442
+      ],
+      "rotation": [
+        1.3421,
+        0.0513,
+        0.4414
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "mirror": "eye_l",
+      "upright": true
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0002,
+        0.4311,
+        0.0095
+      ],
+      "rotation": [
+        0.0305,
+        0.0002,
+        0.0114
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0954,
+        0.4181,
+        -0.0014
+      ],
+      "rotation": [
+        0.0914,
+        -0.0114,
+        -0.2487
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0954,
+        0.4181,
+        -0.0014
+      ],
+      "rotation": [
+        0.0914,
+        0.0114,
+        0.2487
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1225,
+        0.373,
+        -0.0604
+      ],
+      "rotation": [
+        1.2755,
+        0.373,
+        -1.6839
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "mirror": "ear_r",
+      "upright": true
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1225,
+        0.373,
+        -0.0604
+      ],
+      "rotation": [
+        1.2755,
+        -0.373,
+        1.6839
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "mirror": "ear_l",
+      "upright": true
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.2362,
+        0.2806
+      ],
+      "rotation": [
+        1.3953,
+        -0.0006,
+        -0.0038
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0002,
+        0.1817,
+        0.2423
+      ],
+      "rotation": [
+        1.7409,
+        -0.0045,
+        -0.008
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0001,
+        0.3583,
+        0.1289
+      ],
+      "rotation": [
+        0.9742,
+        -0.0014,
+        0.0051
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0009,
+        0.3614,
+        -0.1812
+      ],
+      "rotation": [
+        -1.0611,
+        0.0417,
+        -0.0711
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9cfb6",
+  "stats": {
+    "triangles": 12038,
+    "vertices": 6021,
+    "bounds": [
+      0.365,
+      0.672,
+      0.503
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

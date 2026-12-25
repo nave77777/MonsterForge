@@ -1,0 +1,23 @@
+MONSTERFORGE - PLEASE READ
+
+MonsterForge is free, open-source software. The program is under the MIT
+License and the parts library is under CC BY 4.0. The full texts are installed
+with the program and shown in the app under "Licences".
+
+1. Your creations are yours. You may print, share and sell them without credit.
+
+2. No warranty. The software is provided "AS IS", without warranty of any kind,
+   express or implied. As far as the law allows, the authors are not liable for
+   any damage arising from the software, the parts or anything made with them.
+   Rights that the law does not allow to be excluded are not affected.
+
+3. Printed models are not toys. They can be sharp, break and contain small
+   parts (choking hazard). Keep them away from children under 3. They have not
+   been tested against any toy-safety standard.
+
+4. Privacy. MonsterForge works offline, needs no account and collects nothing.
+   Your projects are stored only on this computer, in %APPDATA%\MonsterForge.
+   Uninstalling keeps that folder so your work is not lost.
+
+MonsterForge is an independent project and is not connected to any game, film,
+toy or printer company.

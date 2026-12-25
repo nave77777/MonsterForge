@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_027",
+  "name": "Organic Mane",
+  "category": "special",
+  "description": "Strip of thick hair clumps flowing back along the neck.",
+  "tags": [
+    "mf_special_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a3a2a",
+  "stats": {
+    "triangles": 15698,
+    "vertices": 7849,
+    "bounds": [
+      0.158,
+      0.193,
+      0.682
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

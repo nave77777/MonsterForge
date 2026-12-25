@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_009",
+  "name": "Coiled Proboscis",
+  "category": "mouth",
+  "description": "Butterfly tongue wound up like a watch spring.",
+  "tags": [
+    "mouth",
+    "butterfly",
+    "insect",
+    "coil",
+    "mf_mouth_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#4a3a2a",
+  "stats": {
+    "triangles": 13604,
+    "vertices": 6768,
+    "bounds": [
+      0.165,
+      0.226,
+      0.198
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

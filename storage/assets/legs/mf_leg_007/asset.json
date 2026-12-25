@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_007",
+  "name": "Clawed Bird Leg",
+  "category": "legs",
+  "description": "Scaly bird-of-prey leg with ringed scutes and four hooked talons.",
+  "tags": [
+    "bird",
+    "eagle",
+    "mf_leg_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#c9a64a",
+  "stats": {
+    "triangles": 12378,
+    "vertices": 6191,
+    "bounds": [
+      0.315,
+      1.12,
+      0.472
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_005",
+  "name": "Ibex Scimitar",
+  "category": "horns",
+  "description": "Backswept sabre horn studded with a ladder of knuckles.",
+  "tags": [
+    "goat",
+    "ibex",
+    "curved",
+    "mf_horn_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a5844",
+  "stats": {
+    "triangles": 12046,
+    "vertices": 6025,
+    "bounds": [
+      0.132,
+      0.507,
+      0.532
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

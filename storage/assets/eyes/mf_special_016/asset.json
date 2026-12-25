@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_016",
+  "name": "Extra Eyes",
+  "category": "eyes",
+  "description": "Flesh pad carrying three lidded eyes.",
+  "tags": [
+    "mf_special_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#9a7a6a",
+  "stats": {
+    "triangles": 15206,
+    "vertices": 7611,
+    "bounds": [
+      0.32,
+      0.137,
+      0.313
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

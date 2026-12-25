@@ -1,0 +1,36 @@
+{
+  "name": "@monsterforge/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test --test-concurrency=1 \"src/**/*.test.ts\"",
+    "assets:demo": "tsx scripts/generate-demo-assets.ts",
+    "assets:sync": "tsx scripts/sync-assets.ts",
+    "grant-role": "tsx scripts/grant-role.ts",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@monsterforge/shared": "*",
+    "@prisma/client": "^5.22.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.170.0",
+    "prisma": "^5.22.0",
+    "three": "^0.170.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

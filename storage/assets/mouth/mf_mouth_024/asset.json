@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_024",
+  "name": "Speaker Grille",
+  "category": "mouth",
+  "description": "Riveted grille with a throat-mic dial, for machines that talk.",
+  "tags": [
+    "mouth",
+    "robot",
+    "speaker",
+    "grille",
+    "mf_mouth_024"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#565b63",
+  "stats": {
+    "triangles": 20608,
+    "vertices": 10302,
+    "bounds": [
+      0.3,
+      0.08,
+      0.14
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

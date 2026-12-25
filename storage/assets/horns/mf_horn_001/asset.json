@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_001",
+  "name": "Ram Spiral Horn",
+  "category": "horns",
+  "description": "Heavy ridged horn coiled one and a half turns beside the head.",
+  "tags": [
+    "ram",
+    "sheep",
+    "spiral",
+    "mf_horn_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a7355",
+  "stats": {
+    "triangles": 11808,
+    "vertices": 5898,
+    "bounds": [
+      0.224,
+      0.291,
+      0.376
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

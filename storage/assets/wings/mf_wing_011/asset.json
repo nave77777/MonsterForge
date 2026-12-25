@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_011",
+  "name": "Dark Angel Wing",
+  "category": "wings",
+  "description": "Great feathered wing with long sweeping primaries, in a dark fallen-angel style.",
+  "tags": [
+    "angel",
+    "feathers",
+    "mf_wing_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#2a2530",
+  "stats": {
+    "triangles": 15880,
+    "vertices": 7930,
+    "bounds": [
+      2.404,
+      1.002,
+      0.201
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

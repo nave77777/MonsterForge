@@ -1,0 +1,34 @@
+# Publishes the download page (site/) with GitHub Pages.
+# Needs one setting: Settings > Pages > Source: GitHub Actions.
+name: website
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/website.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Link the page to this repository
+        run: |
+          sed -i "s|source: ''|source: 'https://github.com/$GITHUB_REPOSITORY'|" site/config.js
+          grep "source:" site/config.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

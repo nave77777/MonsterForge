@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_006",
+  "name": "Frog Turret Eye",
+  "category": "eyes",
+  "description": "Golden eye bulging from a tall round turret with a half-raised third eyelid.",
+  "tags": [
+    "eye",
+    "frog",
+    "amphibian",
+    "turret",
+    "mf_eyes_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#5f8a3f",
+  "stats": {
+    "triangles": 20916,
+    "vertices": 10460,
+    "bounds": [
+      0.171,
+      0.166,
+      0.171
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

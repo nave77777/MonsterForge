@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_011",
+  "name": "Insect Leg",
+  "category": "legs",
+  "description": "Three-jointed insect leg with spined tibia and paired tarsal hooks.",
+  "tags": [
+    "insect",
+    "mf_leg_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#8a6a2a",
+  "stats": {
+    "triangles": 14994,
+    "vertices": 7499,
+    "bounds": [
+      0.591,
+      1.155,
+      0.188
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

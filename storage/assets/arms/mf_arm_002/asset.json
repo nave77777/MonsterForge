@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_002",
+  "name": "Lizard Arm",
+  "category": "arms",
+  "description": "Sprawling lizard forelimb with splayed clawed toes.",
+  "tags": [
+    "lizard",
+    "mf_arm_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.2684,
+        -0.5642,
+        0.1533
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6b7a3a",
+  "stats": {
+    "triangles": 15794,
+    "vertices": 7899,
+    "bounds": [
+      0.499,
+      0.686,
+      0.361
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "mf_tail_024",
+  "name": "Fox Brush",
+  "category": "tail",
+  "description": "Thick fluffy brush with a white tip.",
+  "tags": [
+    "fox",
+    "fluffy",
+    "cute",
+    "mf_tail_024"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0024,
+        0.2184,
+        -0.9371
+      ],
+      "rotation": [
+        -0.6612,
+        0.0111,
+        -0.0325
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8662a",
+  "stats": {
+    "triangles": 18476,
+    "vertices": 9240,
+    "bounds": [
+      0.341,
+      0.536,
+      1.017
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_049",
+  "name": "Deck Cannon",
+  "category": "special",
+  "description": "Short iron cannon on a wooden cradle.",
+  "tags": [
+    "cannon",
+    "pirate",
+    "weapon",
+    "mf_special_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#3f4248",
+  "stats": {
+    "triangles": 19316,
+    "vertices": 9658,
+    "bounds": [
+      0.23,
+      0.235,
+      0.438
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

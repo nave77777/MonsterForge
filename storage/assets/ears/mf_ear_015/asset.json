@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_015",
+  "name": "Conch Ear",
+  "category": "ears",
+  "description": "Pearly seashell that hums with the tide.",
+  "tags": [
+    "shell",
+    "sea",
+    "conch",
+    "mf_ear_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#7fa9a6",
+  "stats": {
+    "triangles": 20984,
+    "vertices": 10494,
+    "bounds": [
+      0.174,
+      0.3,
+      0.157
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

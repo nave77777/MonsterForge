@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_005",
+  "name": "Cuttlefish Eye",
+  "category": "eyes",
+  "description": "Soft hooded eye with the W-shaped pupil of a cuttlefish.",
+  "tags": [
+    "eye",
+    "cephalopod",
+    "sea",
+    "w",
+    "mf_eyes_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#7a4a5a",
+  "stats": {
+    "triangles": 21044,
+    "vertices": 10524,
+    "bounds": [
+      0.177,
+      0.125,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

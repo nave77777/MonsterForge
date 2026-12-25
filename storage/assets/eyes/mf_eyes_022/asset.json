@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_022",
+  "name": "Sunken Abyss Eye",
+  "category": "eyes",
+  "description": "Clouded blind eye at the bottom of a deep wrinkled pit.",
+  "tags": [
+    "eye",
+    "anglerfish",
+    "blind",
+    "deepsea",
+    "mf_eyes_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a4550",
+  "stats": {
+    "triangles": 20728,
+    "vertices": 10366,
+    "bounds": [
+      0.238,
+      0.102,
+      0.24
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

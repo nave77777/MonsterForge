@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_004",
+  "name": "Shark Maw",
+  "category": "mouth",
+  "description": "Gaping crescent with two staggered rows of triangular saw teeth.",
+  "tags": [
+    "mouth",
+    "shark",
+    "saw",
+    "teeth",
+    "mf_mouth_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6d7f8a",
+  "stats": {
+    "triangles": 21032,
+    "vertices": 10514,
+    "bounds": [
+      0.475,
+      0.097,
+      0.349
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

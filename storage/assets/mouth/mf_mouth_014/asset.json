@@ -1,0 +1,41 @@
+{
+  "id": "mf_mouth_014",
+  "name": "Lolling Tongue",
+  "category": "mouth",
+  "description": "Slack mouth with a very long tongue that curls at the tip.",
+  "tags": [
+    "mouth",
+    "tongue",
+    "long",
+    "mf_mouth_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a85a5a",
+  "stats": {
+    "triangles": 20956,
+    "vertices": 10476,
+    "bounds": [
+      0.252,
+      0.212,
+      0.477
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_003",
+  "name": "Shoulder Armor",
+  "category": "armor",
+  "description": "Layered pauldron of four overlapping lames with a spiked top plate.",
+  "tags": [
+    "mf_armor_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 11560,
+    "vertices": 5782,
+    "bounds": [
+      0.4,
+      0.372,
+      0.239
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

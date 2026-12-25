@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_007",
+  "name": "Tail Spikes",
+  "category": "spikes",
+  "description": "Spiked ring that slides over a tail.",
+  "tags": [
+    "mf_special_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#cfc3a3",
+  "stats": {
+    "triangles": 14574,
+    "vertices": 7287,
+    "bounds": [
+      0.423,
+      0.081,
+      0.371
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

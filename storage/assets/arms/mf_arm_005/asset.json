@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_005",
+  "name": "Zombie Arm",
+  "category": "arms",
+  "description": "Decaying arm with peeled skin, exposed radius and grasping fingers.",
+  "tags": [
+    "zombie",
+    "mf_arm_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0052,
+        -1.1328,
+        0.1676
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a8a6a",
+  "stats": {
+    "triangles": 15862,
+    "vertices": 7933,
+    "bounds": [
+      0.355,
+      1.306,
+      0.375
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

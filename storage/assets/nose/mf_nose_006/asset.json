@@ -1,0 +1,41 @@
+{
+  "id": "mf_nose_006",
+  "name": "Leaf-Nosed Crest",
+  "category": "nose",
+  "description": "Bat noseleaf of folded skin standing over the nostrils.",
+  "tags": [
+    "bat",
+    "leaf",
+    "vampire",
+    "mf_nose_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a5a4e",
+  "stats": {
+    "triangles": 20876,
+    "vertices": 10440,
+    "bounds": [
+      0.14,
+      0.165,
+      0.231
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

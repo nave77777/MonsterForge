@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_007",
+  "name": "Spiked Tail",
+  "category": "tail",
+  "description": "Muscular tail ringed with spikes along the top and sides.",
+  "tags": [
+    "spikes",
+    "mf_tail_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0749,
+        0.0026,
+        -1.2769
+      ],
+      "rotation": [
+        -1.2973,
+        0.0821,
+        -0.1082
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a3a3a",
+  "stats": {
+    "triangles": 15438,
+    "vertices": 7721,
+    "bounds": [
+      0.345,
+      0.33,
+      1.465
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

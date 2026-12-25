@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_003",
+  "name": "Monster Sword",
+  "category": "accessories",
+  "description": "Oversized cleaver-sword with a fuller, heavy crossguard and spiked pommel.",
+  "tags": [
+    "sword",
+    "mf_accessory_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8bcc2",
+  "stats": {
+    "triangles": 15230,
+    "vertices": 7615,
+    "bounds": [
+      0.4,
+      1.388,
+      0.079
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

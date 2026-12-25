@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_002",
+  "name": "Kite Plate Row",
+  "category": "spikes",
+  "description": "Staggered double row of upright kite-shaped plates.",
+  "tags": [
+    "stegosaurus",
+    "plates",
+    "dinosaur",
+    "mf_spike_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#8a5a3a",
+  "stats": {
+    "triangles": 14246,
+    "vertices": 7125,
+    "bounds": [
+      0.171,
+      0.245,
+      0.716
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

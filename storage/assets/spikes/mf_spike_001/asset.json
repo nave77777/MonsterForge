@@ -1,0 +1,40 @@
+{
+  "id": "mf_spike_001",
+  "name": "Porcupine Quill Fan",
+  "category": "spikes",
+  "description": "Dense burst of long banded quills.",
+  "tags": [
+    "porcupine",
+    "quill",
+    "mf_spike_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9ceb4",
+  "stats": {
+    "triangles": 20084,
+    "vertices": 10020,
+    "bounds": [
+      0.353,
+      0.423,
+      0.429
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

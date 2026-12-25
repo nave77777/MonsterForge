@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_021",
+  "name": "Stitched Mouth",
+  "category": "mouth",
+  "description": "Jagged seam pulled tight with leather cord.",
+  "tags": [
+    "mouth",
+    "stitched",
+    "ragdoll",
+    "scarecrow",
+    "mf_mouth_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b09a80",
+  "stats": {
+    "triangles": 20704,
+    "vertices": 10354,
+    "bounds": [
+      0.339,
+      0.092,
+      0.13
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

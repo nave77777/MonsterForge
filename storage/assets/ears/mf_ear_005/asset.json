@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_005",
+  "name": "Lop Ear",
+  "category": "ears",
+  "description": "Heavy floppy ear that folds over and hangs down.",
+  "tags": [
+    "dog",
+    "floppy",
+    "hound",
+    "mf_ear_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a50",
+  "stats": {
+    "triangles": 13696,
+    "vertices": 6850,
+    "bounds": [
+      0.14,
+      0.171,
+      0.334
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

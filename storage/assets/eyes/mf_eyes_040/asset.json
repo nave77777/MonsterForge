@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_040",
+  "name": "Spawn Cluster",
+  "category": "eyes",
+  "description": "Jelly clump of eggs, each with its own watching pupil.",
+  "tags": [
+    "eye",
+    "frogspawn",
+    "eggs",
+    "many",
+    "mf_eyes_040"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#8ab09a",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10418,
+    "bounds": [
+      0.269,
+      0.132,
+      0.246
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_011",
+  "name": "Radar Dish Ear",
+  "category": "ears",
+  "description": "Mesh dish on a servo bracket, always listening.",
+  "tags": [
+    "robot",
+    "dish",
+    "mechanical",
+    "mf_ear_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a9098",
+  "stats": {
+    "triangles": 20680,
+    "vertices": 10338,
+    "bounds": [
+      0.199,
+      0.221,
+      0.22
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

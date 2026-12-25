@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_018",
+  "name": "Hedgehog Hump",
+  "category": "spikes",
+  "description": "Rounded hump covered in neat short prickles.",
+  "tags": [
+    "hedgehog",
+    "cute",
+    "prickle",
+    "mf_spike_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a5038",
+  "stats": {
+    "triangles": 15894,
+    "vertices": 7949,
+    "bounds": [
+      0.348,
+      0.185,
+      0.428
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_special_042",
+  "name": "Bonsai Sapling",
+  "category": "special",
+  "description": "Gnarled tree rooted in the creature's back.",
+  "tags": [
+    "tree",
+    "bonsai",
+    "plant",
+    "forest",
+    "mf_special_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a4432",
+  "stats": {
+    "triangles": 17584,
+    "vertices": 8788,
+    "bounds": [
+      0.468,
+      0.468,
+      0.365
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

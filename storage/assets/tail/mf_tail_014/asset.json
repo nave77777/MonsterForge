@@ -1,0 +1,61 @@
+{
+  "id": "mf_tail_014",
+  "name": "Octopus Tail",
+  "category": "tail",
+  "description": "Single thick tentacle tail curling at the tip, with paired suckers.",
+  "tags": [
+    "octopus",
+    "tentacle",
+    "mf_tail_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.1997,
+        0.0642,
+        -0.8842
+      ],
+      "rotation": [
+        -1.3018,
+        0.1296,
+        -0.17
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a4a4a",
+  "stats": {
+    "triangles": 9548,
+    "vertices": 4776,
+    "bounds": [
+      0.428,
+      0.467,
+      1.068
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

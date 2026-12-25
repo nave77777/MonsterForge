@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_010",
+  "name": "Boar Leg",
+  "category": "legs",
+  "description": "Short stocky boar leg with bristles and a hard cloven trotter.",
+  "tags": [
+    "boar",
+    "mf_leg_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a3b30",
+  "stats": {
+    "triangles": 13998,
+    "vertices": 7001,
+    "bounds": [
+      0.312,
+      0.976,
+      0.341
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

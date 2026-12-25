@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_027",
+  "name": "Sleeping Eye",
+  "category": "eyes",
+  "description": "Peacefully closed lid with a crescent of long lashes.",
+  "tags": [
+    "eye",
+    "closed",
+    "sleep",
+    "cute",
+    "mf_eyes_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c08a7a",
+  "stats": {
+    "triangles": 20604,
+    "vertices": 10308,
+    "bounds": [
+      0.189,
+      0.101,
+      0.161
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

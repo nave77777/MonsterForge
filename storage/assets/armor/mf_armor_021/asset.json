@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_021",
+  "name": "Insect Shell Armor",
+  "category": "armor",
+  "description": "Glossy beetle-wing shell plate with a central seam.",
+  "tags": [
+    "mf_armor_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#2d3b2a",
+  "stats": {
+    "triangles": 15522,
+    "vertices": 7761,
+    "bounds": [
+      0.508,
+      0.656,
+      0.106
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

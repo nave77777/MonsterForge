@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_013",
+  "name": "Crescent Moon Crest",
+  "category": "horns",
+  "description": "Tall upright crescent mounted on the brow.",
+  "tags": [
+    "moon",
+    "crescent",
+    "mf_horn_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#d9c27a",
+  "stats": {
+    "triangles": 21048,
+    "vertices": 10526,
+    "bounds": [
+      0.36,
+      0.334,
+      0.119
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

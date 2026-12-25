@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_018",
+  "name": "Alien Arm",
+  "category": "arms",
+  "description": "Slender alien arm with an extra wrist joint and three long suckered fingers.",
+  "tags": [
+    "alien",
+    "mf_arm_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0019,
+        -1.4131,
+        0.1216
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a9a8a",
+  "stats": {
+    "triangles": 12794,
+    "vertices": 6399,
+    "bounds": [
+      0.279,
+      1.582,
+      0.275
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

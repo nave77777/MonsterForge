@@ -1,0 +1,39 @@
+{
+  "id": "mf_spike_005",
+  "name": "Hammered Nails",
+  "category": "spikes",
+  "description": "Bent iron nails driven in at careless angles.",
+  "tags": [
+    "nail",
+    "iron",
+    "punk",
+    "mf_spike_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#7a6a5e",
+  "stats": {
+    "triangles": 20804,
+    "vertices": 10404,
+    "bounds": [
+      0.31,
+      0.237,
+      0.281
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

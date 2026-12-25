@@ -1,0 +1,170 @@
+{
+  "id": "mf_body_014",
+  "name": "Whale Monster Body",
+  "category": "body",
+  "description": "Huge barrel-shaped leviathan body with throat grooves, barnacle clusters and flippers.",
+  "tags": [
+    "whale",
+    "leviathan",
+    "mf_body_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0,
+        0.82
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        0,
+        -0.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.42,
+        -0.1,
+        0.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.42,
+        -0.1,
+        0.24
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.294,
+        0.27,
+        0.1
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.294,
+        0.27,
+        0.1
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.4973,
+        -0.1069
+      ],
+      "rotation": [
+        -0.1396,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a5560",
+  "stats": {
+    "triangles": 13036,
+    "vertices": 6522,
+    "bounds": [
+      1.217,
+      1.047,
+      2.132
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

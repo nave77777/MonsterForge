@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_004",
+  "name": "Skeleton Arm",
+  "category": "arms",
+  "description": "Skeletal arm: humerus, radius and ulna with a bony five-fingered hand.",
+  "tags": [
+    "skeleton",
+    "mf_arm_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0003,
+        -1.2347,
+        0.1141
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9cfb6",
+  "stats": {
+    "triangles": 12048,
+    "vertices": 6026,
+    "bounds": [
+      0.373,
+      1.334,
+      0.294
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

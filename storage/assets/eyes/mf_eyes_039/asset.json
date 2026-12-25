@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_039",
+  "name": "Blossom Eye",
+  "category": "eyes",
+  "description": "Petals peel back to reveal the eye at the heart of the flower.",
+  "tags": [
+    "eye",
+    "flower",
+    "plant",
+    "fairy",
+    "mf_eyes_039"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8729a",
+  "stats": {
+    "triangles": 20852,
+    "vertices": 10422,
+    "bounds": [
+      0.273,
+      0.124,
+      0.311
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

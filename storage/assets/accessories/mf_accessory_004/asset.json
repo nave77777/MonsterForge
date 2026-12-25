@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_004",
+  "name": "Bone Blade",
+  "category": "accessories",
+  "description": "Jagged blade carved from a single long bone, serrated along both edges.",
+  "tags": [
+    "bone",
+    "mf_accessory_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9cfb6",
+  "stats": {
+    "triangles": 15786,
+    "vertices": 7893,
+    "bounds": [
+      0.202,
+      1.091,
+      0.079
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

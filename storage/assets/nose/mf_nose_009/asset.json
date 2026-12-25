@@ -1,0 +1,41 @@
+{
+  "id": "mf_nose_009",
+  "name": "Sawfish Rostrum",
+  "category": "nose",
+  "description": "Flat blade of a snout edged with teeth.",
+  "tags": [
+    "sawfish",
+    "saw",
+    "long",
+    "mf_nose_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#7a7462",
+  "stats": {
+    "triangles": 20920,
+    "vertices": 10462,
+    "bounds": [
+      0.189,
+      0.47,
+      0.08
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

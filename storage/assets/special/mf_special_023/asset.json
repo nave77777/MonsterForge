@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_023",
+  "name": "External Skeleton Plates",
+  "category": "special",
+  "description": "Overlapping exoskeleton segments for the back.",
+  "tags": [
+    "mf_special_023"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a2e3a",
+  "stats": {
+    "triangles": 12900,
+    "vertices": 6452,
+    "bounds": [
+      0.551,
+      0.136,
+      0.756
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

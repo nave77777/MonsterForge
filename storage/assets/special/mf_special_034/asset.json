@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_034",
+  "name": "Back-mounted Breathing Apparatus",
+  "category": "special",
+  "description": "Twin tanks on a back pack with a hose and face mask.",
+  "tags": [
+    "mf_special_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d6f73",
+  "stats": {
+    "triangles": 12506,
+    "vertices": 6259,
+    "bounds": [
+      0.372,
+      0.391,
+      0.566
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

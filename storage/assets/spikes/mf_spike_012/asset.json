@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_012",
+  "name": "Barbed Wire Coil",
+  "category": "spikes",
+  "description": "Loose loops of barbed wire.",
+  "tags": [
+    "wire",
+    "barbed",
+    "punk",
+    "mf_spike_012"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a8d90",
+  "stats": {
+    "triangles": 9086,
+    "vertices": 4537,
+    "bounds": [
+      0.26,
+      0.249,
+      0.55
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

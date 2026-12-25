@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_017",
+  "name": "Alien Armor",
+  "category": "armor",
+  "description": "Flowing alien carapace plate with organic channels and nodes.",
+  "tags": [
+    "mf_armor_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#3a4a5a",
+  "stats": {
+    "triangles": 15856,
+    "vertices": 7932,
+    "bounds": [
+      0.496,
+      0.693,
+      0.224
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

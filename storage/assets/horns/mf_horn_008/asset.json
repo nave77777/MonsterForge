@@ -1,0 +1,40 @@
+{
+  "id": "mf_horn_008",
+  "name": "Gilded Horn",
+  "category": "horns",
+  "description": "Sweeping dark horn bound in gold rings, with a gold tip and a red gem.",
+  "tags": [
+    "gold",
+    "royal",
+    "jewel",
+    "ring",
+    "mf_horn_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#3a3038",
+  "stats": {
+    "triangles": 21028,
+    "vertices": 10516,
+    "bounds": [
+      0.302,
+      0.372,
+      0.147
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

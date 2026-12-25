@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_002",
+  "name": "Kudu Corkscrew",
+  "category": "horns",
+  "description": "Tall horn twisting upward in open corkscrew turns.",
+  "tags": [
+    "antelope",
+    "corkscrew",
+    "twist",
+    "mf_horn_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#5a4636",
+  "stats": {
+    "triangles": 13532,
+    "vertices": 6768,
+    "bounds": [
+      0.24,
+      0.593,
+      0.174
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

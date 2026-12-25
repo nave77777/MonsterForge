@@ -1,0 +1,61 @@
+{
+  "id": "mf_tail_010",
+  "name": "Club Tail",
+  "category": "tail",
+  "description": "Ankylosaur-style tail with a spiked bony club.",
+  "tags": [
+    "club",
+    "ankylosaur",
+    "mf_tail_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0727,
+        -0.0371,
+        -1.2916
+      ],
+      "rotation": [
+        -1.4455,
+        0.1368,
+        -0.1551
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a7a6a",
+  "stats": {
+    "triangles": 12354,
+    "vertices": 6179,
+    "bounds": [
+      0.421,
+      0.377,
+      1.501
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

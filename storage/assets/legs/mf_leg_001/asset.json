@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_001",
+  "name": "Dragon Leg",
+  "category": "legs",
+  "description": "Powerful digitigrade dragon leg with armoured scales, heavy thigh and taloned four-toed foot.",
+  "tags": [
+    "dragon",
+    "mf_leg_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#56683a",
+  "stats": {
+    "triangles": 13282,
+    "vertices": 6643,
+    "bounds": [
+      0.326,
+      1.241,
+      0.533
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

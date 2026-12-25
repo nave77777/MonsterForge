@@ -1,0 +1,37 @@
+{
+  "id": "mf_wing_010",
+  "name": "Beetle Wing",
+  "category": "wings",
+  "description": "Hard ridged elytron shell with the folded membranous hindwing beneath.",
+  "tags": [
+    "beetle",
+    "mf_wing_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#2d3b2a",
+  "stats": {
+    "triangles": 15394,
+    "vertices": 7697,
+    "bounds": [
+      0.762,
+      0.587,
+      0.932
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

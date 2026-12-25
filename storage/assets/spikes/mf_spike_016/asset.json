@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_016",
+  "name": "Tusk Fence",
+  "category": "spikes",
+  "description": "Paired inward-curving tusks forming a cage along the back.",
+  "tags": [
+    "tusk",
+    "cage",
+    "ivory",
+    "mf_spike_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#e0d4b8",
+  "stats": {
+    "triangles": 13886,
+    "vertices": 6945,
+    "bounds": [
+      0.314,
+      0.335,
+      0.577
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

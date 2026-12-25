@@ -1,0 +1,40 @@
+{
+  "id": "mf_accessory_030",
+  "name": "Reinforced Shoulder Harness",
+  "category": "accessories",
+  "description": "Single-shoulder harness with an armoured pauldron and strap buckles.",
+  "tags": [
+    "harness",
+    "pauldron",
+    "mf_accessory_030"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a5f66",
+  "stats": {
+    "triangles": 8554,
+    "vertices": 4279,
+    "bounds": [
+      0.76,
+      0.834,
+      0.529
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

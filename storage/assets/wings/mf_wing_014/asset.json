@@ -1,0 +1,37 @@
+{
+  "id": "mf_wing_014",
+  "name": "Crystal Wing",
+  "category": "wings",
+  "description": "Wing of jagged crystal prisms growing from a slender arm bone.",
+  "tags": [
+    "crystal",
+    "mf_wing_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#7fd6ff",
+  "stats": {
+    "triangles": 12936,
+    "vertices": 6464,
+    "bounds": [
+      0.971,
+      0.514,
+      0.231
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

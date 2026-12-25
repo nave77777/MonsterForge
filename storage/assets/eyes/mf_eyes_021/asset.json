@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_021",
+  "name": "Deep Squid Eye",
+  "category": "eyes",
+  "description": "Dinner-plate eye with an enormous pupil and a collar of soft folds.",
+  "tags": [
+    "eye",
+    "squid",
+    "deepsea",
+    "large",
+    "mf_eyes_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#a3483f",
+  "stats": {
+    "triangles": 19692,
+    "vertices": 9848,
+    "bounds": [
+      0.239,
+      0.11,
+      0.239
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

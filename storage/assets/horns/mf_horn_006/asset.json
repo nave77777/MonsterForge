@@ -1,0 +1,42 @@
+{
+  "id": "mf_horn_006",
+  "name": "Rhino Beetle Horn",
+  "category": "horns",
+  "description": "Glossy upswept horn splitting into a forked tip.",
+  "tags": [
+    "beetle",
+    "insect",
+    "fork",
+    "mf_horn_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#3a1a14",
+  "stats": {
+    "triangles": 15990,
+    "vertices": 7997,
+    "bounds": [
+      0.19,
+      0.49,
+      0.298
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

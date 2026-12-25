@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_020",
+  "name": "Crystal Tail",
+  "category": "tail",
+  "description": "Tail encrusted with crystal growths and ending in a cluster of prisms.",
+  "tags": [
+    "crystal",
+    "mf_tail_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.1419,
+        0.1194,
+        -1.3367
+      ],
+      "rotation": [
+        -0.7377,
+        0.0578,
+        -0.1492
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "glow",
+  "defaultColor": "#7fd6ff",
+  "stats": {
+    "triangles": 12484,
+    "vertices": 6248,
+    "bounds": [
+      0.361,
+      0.419,
+      1.49
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

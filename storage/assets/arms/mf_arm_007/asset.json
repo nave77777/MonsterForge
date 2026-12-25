@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_007",
+  "name": "Long Claw Arm",
+  "category": "arms",
+  "description": "Gaunt arm with elongated fingers ending in scythe-like claws.",
+  "tags": [
+    "claw",
+    "mf_arm_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0006,
+        -1.5693,
+        0.1328
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a5a6a",
+  "stats": {
+    "triangles": 13830,
+    "vertices": 6917,
+    "bounds": [
+      0.461,
+      1.809,
+      0.544
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

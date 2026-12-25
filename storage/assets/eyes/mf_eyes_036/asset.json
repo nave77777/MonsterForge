@@ -1,0 +1,39 @@
+{
+  "id": "mf_eyes_036",
+  "name": "Twin Pupil Eye",
+  "category": "eyes",
+  "description": "One stretched eyeball holding two separate irises.",
+  "tags": [
+    "eye",
+    "mutant",
+    "double",
+    "mf_eyes_036"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a5a62",
+  "stats": {
+    "triangles": 20856,
+    "vertices": 10430,
+    "bounds": [
+      0.259,
+      0.121,
+      0.16
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

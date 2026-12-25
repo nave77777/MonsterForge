@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_018",
+  "name": "Robot Tail",
+  "category": "tail",
+  "description": "Slim robot tail of tapering segments ending in a blade emitter.",
+  "tags": [
+    "robot",
+    "mf_tail_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0007,
+        0.2812,
+        -1.472
+      ],
+      "rotation": [
+        -1.2133,
+        0.0218,
+        -0.0315
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8bcc2",
+  "stats": {
+    "triangles": 14938,
+    "vertices": 7413,
+    "bounds": [
+      0.129,
+      0.376,
+      1.539
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

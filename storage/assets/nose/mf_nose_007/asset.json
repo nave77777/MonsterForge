@@ -1,0 +1,41 @@
+{
+  "id": "mf_nose_007",
+  "name": "Skull Nose Cavity",
+  "category": "nose",
+  "description": "Bare heart-shaped hole with splintered nasal bones.",
+  "tags": [
+    "skull",
+    "undead",
+    "bone",
+    "mf_nose_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#ddd2b8",
+  "stats": {
+    "triangles": 20916,
+    "vertices": 10460,
+    "bounds": [
+      0.15,
+      0.099,
+      0.181
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

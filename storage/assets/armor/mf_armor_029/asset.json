@@ -1,0 +1,38 @@
+{
+  "id": "mf_armor_029",
+  "name": "Heavy Chest Armor",
+  "category": "armor",
+  "description": "Massive two-layer cuirass with collar flange and bolts.",
+  "tags": [
+    "mf_armor_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a5f66",
+  "stats": {
+    "triangles": 11684,
+    "vertices": 5850,
+    "bounds": [
+      0.673,
+      0.753,
+      0.221
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

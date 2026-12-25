@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_013",
+  "name": "Petal Maw",
+  "category": "mouth",
+  "description": "Four fanged petals split open around a deep throat.",
+  "tags": [
+    "mouth",
+    "petal",
+    "split",
+    "alien",
+    "mf_mouth_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a2424a",
+  "stats": {
+    "triangles": 20956,
+    "vertices": 10472,
+    "bounds": [
+      0.308,
+      0.182,
+      0.308
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

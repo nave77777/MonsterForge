@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_003",
+  "name": "Elephant Ear",
+  "category": "ears",
+  "description": "Vast hanging sheet with a frayed, folded rim.",
+  "tags": [
+    "elephant",
+    "large",
+    "flap",
+    "mf_ear_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a7470",
+  "stats": {
+    "triangles": 13032,
+    "vertices": 6518,
+    "bounds": [
+      0.102,
+      0.372,
+      0.536
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

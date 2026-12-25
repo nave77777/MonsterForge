@@ -1,0 +1,37 @@
+{
+  "id": "mf_accessory_014",
+  "name": "Monster Cuffs",
+  "category": "accessories",
+  "description": "Heavy iron shackle cuff with a broken chain stub.",
+  "tags": [
+    "shackle",
+    "mf_accessory_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a5550",
+  "stats": {
+    "triangles": 14402,
+    "vertices": 7195,
+    "bounds": [
+      0.408,
+      0.117,
+      0.238
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mf_accessory_001",
+  "name": "Monster Axe",
+  "category": "accessories",
+  "description": "Brutal bearded war-axe with a spiked top and leather-wrapped haft.",
+  "tags": [
+    "axe",
+    "weapon",
+    "mf_accessory_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 15540,
+    "vertices": 7774,
+    "bounds": [
+      0.427,
+      1.311,
+      0.079
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

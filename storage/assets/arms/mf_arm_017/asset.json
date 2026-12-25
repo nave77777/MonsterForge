@@ -1,0 +1,59 @@
+{
+  "id": "mf_arm_017",
+  "name": "Robot Blade Arm",
+  "category": "arms",
+  "description": "Sleek robot arm whose forearm ends in a long monomolecular blade.",
+  "tags": [
+    "robot",
+    "blade",
+    "mf_arm_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0004,
+        -1.1614,
+        0.0434
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8bcc2",
+  "stats": {
+    "triangles": 14624,
+    "vertices": 7312,
+    "bounds": [
+      0.147,
+      1.302,
+      0.17
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

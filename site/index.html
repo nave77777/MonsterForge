@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MonsterForge: build monsters from parts</title>
+<meta name="description" content="Free, open-source Windows app for building 3D monsters from 450 sculpted parts. Works offline, no account.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28">MonsterForge</a>
+  <nav>
+    <a href="#parts" data-he="חלקים">Parts</a>
+    <a href="#trust" data-he="בטיחות">Is it safe?</a>
+    <a href="#legal" data-he="תנאים ופרטיות">Terms &amp; privacy</a>
+    <button id="lang" type="button" lang="he">עברית</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1 data-he="בונים מפלצת, חלק אחר חלק.">Build a monster, part by part.</h1>
+      <p class="lead" data-he="450 חלקים מפוסלים שמתחברים זה לזה: עיניים, פיות, קרניים, כנפיים ועוד. אפשר להזיז, לצבוע ולייצא להדפסת תלת־ממד או למשחק.">450 sculpted parts that snap together: eyes, mouths, horns, wings and stranger things. Move them, colour them, then export for 3D printing or a game.</p>
+      <p class="cta">
+        <a id="download" class="primary" href="#" hidden><span data-he="הורדה ל־Windows">Download for Windows</span></a>
+        <span id="soon" class="primary off" data-he="ההורדה תיפתח בקרוב">Download opening soon</span>
+        <a id="source" class="secondary" href="#" hidden data-he="קוד המקור">Source code</a>
+      </p>
+      <p class="meta"><span id="version"></span> <span data-he="Windows 10 או 11, ‏64 סיביות. חינם, בלי חשבון.">Windows 10 or 11, 64-bit. Free, no account.</span></p>
+    </div>
+    <img class="shot" src="img/app.jpg" alt="MonsterForge editor with a finished monster" data-he-alt="עורך MonsterForge עם מפלצת מוכנה" width="1280" height="800">
+  </section>
+
+  <section id="parts">
+    <h2 data-he="מתוך מגירת החלקים">From the parts drawer</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="trust" class="two">
+    <div>
+      <h2 data-he="למה Windows מציג אזהרה?">Why does Windows show a warning?</h2>
+      <p data-he="ההתקנה לא חתומה בתעודה מסחרית, כי היא עולה כסף כל שנה. לכן Windows כותב שהמפרסם לא מוכר. זה אומר ״לא מוכר״, לא ״נמצא וירוס״. לא צריך לסמוך רק על המילה שלנו, אפשר לבדוק:">The installer isn't signed with a commercial certificate, because those cost money every year. So Windows says it doesn't recognise the publisher. That means "unknown", not "virus found". Don't just take our word for it. You can check:</p>
+      <ol>
+        <li id="sourceStep" hidden data-he="לקרוא את קוד המקור, או לבנות ממנו את האפליקציה באופן עצמאי.">Read the source code, or build the app from it yourself.</li>
+        <li data-he="לסרוק את הקובץ באנטי־וירוס לפני שפותחים אותו.">Scan the file with your antivirus before you open it.</li>
+        <li id="hashStep" hidden><span data-he="לוודא שהקובץ לא השתנה בדרך. הפקודה הזאת ב־PowerShell צריכה להחזיר את אותו קוד:">Make sure the file wasn't changed on the way. This PowerShell command should return the same code:</span>
+          <code id="cmd" dir="ltr"></code><code id="hash" dir="ltr"></code></li>
+      </ol>
+      <p data-he="אחרי הבדיקה, כדי להתקין: ״מידע נוסף״ ואז ״הפעל בכל זאת״. אם יש ספק, עדיף לא להתקין.">If you've checked and want to install: "More info", then "Run anyway". If you're not sure, don't install it.</p>
+    </div>
+    <div>
+      <h2 data-he="מה האפליקציה עושה במחשב שלך">What the app does on your computer</h2>
+      <ul>
+        <li data-he="עובדת בלי אינטרנט. חלון האפליקציה חסום מפנייה לכל אתר.">Works offline. The app window is blocked from contacting any website.</li>
+        <li data-he="לא אוספת מידע, בלי פרסומות ובלי מעקב.">Collects nothing. No ads, no tracking.</li>
+        <li data-he="שומרת את המפלצות שלך רק אצלך, בתיקייה <bdi dir='ltr'>%APPDATA%\MonsterForge</bdi>.">Keeps your monsters only on your computer, in <bdi>%APPDATA%\MonsterForge</bdi>.</li>
+        <li data-he="מוסרים אותה כמו כל תוכנה, דרך הגדרות Windows. הפרויקטים נשארים עד שמוחקים את התיקייה.">Uninstalls like any program, from Windows Settings. Projects stay until you delete that folder.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="legal" class="fine">
+    <h2 data-he="תנאים, בטיחות ופרטיות">Terms, safety and privacy</h2>
+    <p data-he="<b>המפלצות שלך הן שלך.</b> מותר להדפיס, לשתף ולמכור אותן, בלי לתת קרדיט. הקוד ברישיון MIT וספריית החלקים ברישיון CC BY 4.0."><b>Your monsters are yours.</b> Print, share or sell them, no credit needed. The code is under the MIT License and the parts library under CC BY 4.0.</p>
+    <p data-he="<b>הדפסים הם לא צעצועים.</b> הם יכולים להיות חדים, להישבר ולהכיל חלקים קטנים (סכנת חנק). יש להרחיק מילדים מתחת לגיל 3. הם לא נבדקו לפי שום תקן צעצועים."><b>Prints are not toys.</b> They can be sharp, break and contain small parts (choking hazard). Keep them away from children under 3. They haven't been tested against any toy-safety standard.</p>
+    <p data-he="<b>בלי אחריות.</b> התוכנה ניתנת בחינם וכמו שהיא (AS IS). ככל שהחוק מתיר, היוצרים אינם אחראים לנזק מהשימוש בה, בחלקים או במה שנוצר איתם. זכויות שהחוק לא מאפשר לוותר עליהן נשארות בתוקף."><b>No warranty.</b> The software is free and provided "as is". As far as the law allows, the authors aren't liable for damage from the software, the parts or anything made with them. Rights the law doesn't let you give up still apply.</p>
+    <p data-he="<b>האתר הזה</b> לא משתמש בעוגיות, בסטטיסטיקות או בקבצים מאתרים אחרים. חברת האחסון ושירות ההורדה עשויים לשמור יומנים טכניים משלהם, כמו כתובת IP."><b>This website</b> uses no cookies, analytics or files from other sites. The hosting company and the download service may keep their own technical logs, such as IP addresses.</p>
+    <p data-he="MonsterForge הוא פרויקט עצמאי שפותח בעזרת כלי AI. הוא לא קשור לשום חברת משחקים, סרטים, צעצועים או מדפסות. Windows הוא סימן מסחרי של Microsoft.">MonsterForge is an independent project, developed with the help of an AI assistant. It isn't connected to any game, film, toy or printer company. Windows is a trademark of Microsoft.</p>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

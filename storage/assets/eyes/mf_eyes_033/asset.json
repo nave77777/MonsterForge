@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_033",
+  "name": "Flame Eye",
+  "category": "eyes",
+  "description": "Burning iris wreathed in tongues of fire.",
+  "tags": [
+    "eye",
+    "fire",
+    "demon",
+    "magic",
+    "mf_eyes_033"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "glow",
+  "defaultColor": "#d8400c",
+  "stats": {
+    "triangles": 20752,
+    "vertices": 10378,
+    "bounds": [
+      0.216,
+      0.108,
+      0.292
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

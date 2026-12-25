@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_006",
+  "name": "Gorilla Arm",
+  "category": "arms",
+  "description": "Enormously thick ape arm with heavy forearm and knuckle-walking fist.",
+  "tags": [
+    "gorilla",
+    "mf_arm_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0044,
+        -1.4278,
+        0.2963
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a3634",
+  "stats": {
+    "triangles": 15586,
+    "vertices": 7793,
+    "bounds": [
+      0.525,
+      1.666,
+      0.63
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

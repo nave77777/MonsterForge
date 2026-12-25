@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_009",
+  "name": "Monster Club",
+  "category": "accessories",
+  "description": "Gnarled wooden club studded with iron spikes.",
+  "tags": [
+    "club",
+    "mf_accessory_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#6a4a30",
+  "stats": {
+    "triangles": 15982,
+    "vertices": 7993,
+    "bounds": [
+      0.322,
+      0.871,
+      0.316
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

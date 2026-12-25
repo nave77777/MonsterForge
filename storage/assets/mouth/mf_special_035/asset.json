@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_035",
+  "name": "Extra Jaw Mandibles",
+  "category": "mouth",
+  "description": "Pair of toothed insect mandibles on a mouth plate.",
+  "tags": [
+    "mf_special_035"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#5a2a1e",
+  "stats": {
+    "triangles": 14950,
+    "vertices": 7475,
+    "bounds": [
+      0.28,
+      0.071,
+      0.404
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

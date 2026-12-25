@@ -1,0 +1,37 @@
+{
+  "id": "mf_leg_014",
+  "name": "Mantis Leg",
+  "category": "legs",
+  "description": "Thin stilt-like mantis walking leg with a long femur and delicate tarsus.",
+  "tags": [
+    "mantis",
+    "mf_leg_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7a9a4a",
+  "stats": {
+    "triangles": 13236,
+    "vertices": 6620,
+    "bounds": [
+      0.683,
+      1.28,
+      0.119
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

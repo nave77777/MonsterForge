@@ -1,0 +1,42 @@
+{
+  "id": "mf_horn_007",
+  "name": "Three-Horn Brow Set",
+  "category": "horns",
+  "description": "Two long lances and a stubby middle horn on one bony shield.",
+  "tags": [
+    "triceratops",
+    "dinosaur",
+    "three",
+    "mf_horn_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#a39070",
+  "stats": {
+    "triangles": 14836,
+    "vertices": 7420,
+    "bounds": [
+      0.301,
+      0.342,
+      0.432
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

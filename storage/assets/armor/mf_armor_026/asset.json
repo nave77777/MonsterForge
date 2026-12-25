@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_026",
+  "name": "Broken Armor Plate",
+  "category": "armor",
+  "description": "Shattered plate with a missing corner and deep cracks.",
+  "tags": [
+    "mf_armor_026"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d737c",
+  "stats": {
+    "triangles": 10044,
+    "vertices": 5024,
+    "bounds": [
+      0.6,
+      0.68,
+      0.145
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

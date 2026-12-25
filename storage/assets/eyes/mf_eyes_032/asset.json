@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_032",
+  "name": "Gem Eye",
+  "category": "eyes",
+  "description": "Faceted gemstone held in a clawed metal bezel.",
+  "tags": [
+    "eye",
+    "gem",
+    "crystal",
+    "magic",
+    "mf_eyes_032"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c9a24a",
+  "stats": {
+    "triangles": 20628,
+    "vertices": 10310,
+    "bounds": [
+      0.158,
+      0.113,
+      0.152
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

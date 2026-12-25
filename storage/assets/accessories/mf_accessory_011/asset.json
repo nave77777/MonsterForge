@@ -1,0 +1,40 @@
+{
+  "id": "mf_accessory_011",
+  "name": "Skull Shield",
+  "category": "accessories",
+  "description": "Round shield bossed with a monster skull and studded rim.",
+  "tags": [
+    "shield",
+    "skull",
+    "mf_accessory_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a5a4a",
+  "stats": {
+    "triangles": 13398,
+    "vertices": 6701,
+    "bounds": [
+      0.658,
+      0.658,
+      0.279
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

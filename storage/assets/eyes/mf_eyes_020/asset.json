@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_020",
+  "name": "Hammerhead Eye Bar",
+  "category": "eyes",
+  "description": "Flattened lateral wing of the skull with an eye at its very end.",
+  "tags": [
+    "eye",
+    "shark",
+    "hammerhead",
+    "lateral",
+    "mf_eyes_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#5d6f7c",
+  "stats": {
+    "triangles": 20608,
+    "vertices": 10306,
+    "bounds": [
+      0.24,
+      0.312,
+      0.101
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

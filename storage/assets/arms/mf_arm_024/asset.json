@@ -1,0 +1,60 @@
+{
+  "id": "mf_arm_024",
+  "name": "Mole Digger Arm",
+  "category": "arms",
+  "description": "Short massive arm with a shovel hand of thick claws.",
+  "tags": [
+    "mole",
+    "digger",
+    "claw",
+    "mf_arm_024"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.09,
+        -0.7435,
+        0.0809
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4f453e",
+  "stats": {
+    "triangles": 19760,
+    "vertices": 9882,
+    "bounds": [
+      0.453,
+      0.96,
+      0.284
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

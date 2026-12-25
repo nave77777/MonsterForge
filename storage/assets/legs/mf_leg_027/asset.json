@@ -1,0 +1,39 @@
+{
+  "id": "mf_leg_027",
+  "name": "Elephant Leg",
+  "category": "legs",
+  "description": "Pillar of wrinkled hide on a round toenailed foot.",
+  "tags": [
+    "elephant",
+    "pillar",
+    "heavy",
+    "mf_leg_027"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7d756f",
+  "stats": {
+    "triangles": 20856,
+    "vertices": 10430,
+    "bounds": [
+      0.368,
+      1.116,
+      0.377
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

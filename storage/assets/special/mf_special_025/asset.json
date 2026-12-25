@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_025",
+  "name": "Monster Hump",
+  "category": "special",
+  "description": "Fleshy hump with heavy skin folds.",
+  "tags": [
+    "mf_special_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a5a4a",
+  "stats": {
+    "triangles": 15022,
+    "vertices": 7507,
+    "bounds": [
+      0.5,
+      0.276,
+      0.638
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

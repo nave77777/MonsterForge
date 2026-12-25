@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_014",
+  "name": "Crown of Thorns",
+  "category": "horns",
+  "description": "Ring of nine small horns growing from one band of bone.",
+  "tags": [
+    "crown",
+    "ring",
+    "many",
+    "mf_horn_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#c9b896",
+  "stats": {
+    "triangles": 14264,
+    "vertices": 7134,
+    "bounds": [
+      0.345,
+      0.323,
+      0.341
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

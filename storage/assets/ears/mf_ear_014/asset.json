@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_014",
+  "name": "Goat Ear",
+  "category": "ears",
+  "description": "Narrow drooping ear held out sideways.",
+  "tags": [
+    "goat",
+    "sheep",
+    "droop",
+    "mf_ear_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#9a8468",
+  "stats": {
+    "triangles": 20472,
+    "vertices": 10238,
+    "bounds": [
+      0.107,
+      0.275,
+      0.18
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_020",
+  "name": "Whip Bristles",
+  "category": "spikes",
+  "description": "Limp sensory bristles, each ending in a glowing bead.",
+  "tags": [
+    "bristle",
+    "glow",
+    "soft",
+    "mf_spike_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a5a7a",
+  "stats": {
+    "triangles": 20624,
+    "vertices": 10306,
+    "bounds": [
+      0.474,
+      0.335,
+      0.582
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

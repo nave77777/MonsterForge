@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_001",
+  "name": "Elf Ear",
+  "category": "ears",
+  "description": "Long tapering point with a curled inner fold.",
+  "tags": [
+    "elf",
+    "goblin",
+    "pointed",
+    "mf_ear_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a87a62",
+  "stats": {
+    "triangles": 21156,
+    "vertices": 10580,
+    "bounds": [
+      0.159,
+      0.149,
+      0.291
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

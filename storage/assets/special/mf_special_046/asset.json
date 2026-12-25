@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_046",
+  "name": "Wind-up Key",
+  "category": "special",
+  "description": "Big brass key that turns while the creature walks.",
+  "tags": [
+    "toy",
+    "clockwork",
+    "key",
+    "mf_special_046"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c09a3a",
+  "stats": {
+    "triangles": 13350,
+    "vertices": 6671,
+    "bounds": [
+      0.279,
+      0.324,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

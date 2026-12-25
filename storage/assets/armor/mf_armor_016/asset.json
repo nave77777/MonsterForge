@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_016",
+  "name": "Rusted Metal Armor",
+  "category": "armor",
+  "description": "Pitted, corroded plate with a torn edge and broken rivets.",
+  "tags": [
+    "mf_armor_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#7a5a40",
+  "stats": {
+    "triangles": 15286,
+    "vertices": 7643,
+    "bounds": [
+      0.61,
+      0.69,
+      0.158
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

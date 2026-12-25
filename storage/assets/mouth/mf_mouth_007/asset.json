@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_007",
+  "name": "Heron Spear",
+  "category": "mouth",
+  "description": "Long dagger beak with a parted tip and side grooves.",
+  "tags": [
+    "mouth",
+    "bird",
+    "heron",
+    "long",
+    "mf_mouth_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d9b04a",
+  "stats": {
+    "triangles": 15992,
+    "vertices": 7998,
+    "bounds": [
+      0.119,
+      0.459,
+      0.123
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

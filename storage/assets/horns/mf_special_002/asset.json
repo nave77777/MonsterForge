@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_002",
+  "name": "Straight Horn Pair",
+  "category": "horns",
+  "description": "Two long straight tapered horns with growth rings.",
+  "tags": [
+    "mf_special_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#cfc3a3",
+  "stats": {
+    "triangles": 9202,
+    "vertices": 4603,
+    "bounds": [
+      0.596,
+      0.455,
+      0.198
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

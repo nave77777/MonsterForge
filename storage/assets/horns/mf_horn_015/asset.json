@@ -1,0 +1,39 @@
+{
+  "id": "mf_horn_015",
+  "name": "Jester Bell Horn",
+  "category": "horns",
+  "description": "Floppy cloth horn ending in a slotted brass bell.",
+  "tags": [
+    "jester",
+    "clown",
+    "bell",
+    "mf_horn_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a2a5a",
+  "stats": {
+    "triangles": 20872,
+    "vertices": 10438,
+    "bounds": [
+      0.369,
+      0.281,
+      0.16
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

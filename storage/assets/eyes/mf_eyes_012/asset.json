@@ -1,0 +1,42 @@
+{
+  "id": "mf_eyes_012",
+  "name": "Cyclops Eye",
+  "category": "eyes",
+  "description": "One massive central eye beneath a slab of brow muscle.",
+  "tags": [
+    "eye",
+    "cyclops",
+    "giant",
+    "large",
+    "mf_eyes_012"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#9a6a52",
+  "stats": {
+    "triangles": 20800,
+    "vertices": 10402,
+    "bounds": [
+      0.36,
+      0.198,
+      0.34
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

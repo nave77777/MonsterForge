@@ -1,0 +1,38 @@
+{
+  "id": "mf_leg_022",
+  "name": "Long Alien Leg",
+  "category": "legs",
+  "description": "Extremely long, thin alien stilt-leg with bulbous joints and a pointed tip.",
+  "tags": [
+    "alien",
+    "stilt",
+    "mf_leg_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a7a8a",
+  "stats": {
+    "triangles": 15672,
+    "vertices": 7838,
+    "bounds": [
+      0.156,
+      1.442,
+      0.156
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

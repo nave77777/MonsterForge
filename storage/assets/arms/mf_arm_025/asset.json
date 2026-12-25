@@ -1,0 +1,61 @@
+{
+  "id": "mf_arm_025",
+  "name": "Penguin Flipper",
+  "category": "arms",
+  "description": "Stiff paddle flipper with a pale underside.",
+  "tags": [
+    "penguin",
+    "flipper",
+    "cute",
+    "sea",
+    "mf_arm_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0783,
+        -0.8128,
+        -0.0003
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a3440",
+  "stats": {
+    "triangles": 21064,
+    "vertices": 10534,
+    "bounds": [
+      0.224,
+      0.994,
+      0.264
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

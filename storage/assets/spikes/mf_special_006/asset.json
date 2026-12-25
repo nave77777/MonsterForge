@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_006",
+  "name": "Arm Spikes",
+  "category": "spikes",
+  "description": "Bony bracer ring with outward spikes for a forearm.",
+  "tags": [
+    "mf_special_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8cdb2",
+  "stats": {
+    "triangles": 15876,
+    "vertices": 7938,
+    "bounds": [
+      0.42,
+      0.1,
+      0.418
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

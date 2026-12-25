@@ -1,0 +1,59 @@
+{
+  "id": "mf_arm_013",
+  "name": "Spiked Tentacle Arm",
+  "category": "arms",
+  "description": "Barbed tentacle with suckers on one side and hooked spines on the other.",
+  "tags": [
+    "tentacle",
+    "spikes",
+    "mf_arm_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0376,
+        -0.9335,
+        0.0237
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a5a3a",
+  "stats": {
+    "triangles": 13450,
+    "vertices": 6727,
+    "bounds": [
+      0.277,
+      1.11,
+      0.304
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

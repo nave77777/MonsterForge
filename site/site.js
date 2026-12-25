@@ -1,0 +1,65 @@
+const $ = (id) => document.getElementById(id);
+const r = window.MF_RELEASE;
+
+// [file in img/, English name, Hebrew name]
+const PARTS = [
+  ['mf_eyes_001', 'Dragon Slit Eye', 'עין דרקון'],
+  ['mf_horn_010', 'Coral Horn', 'קרן אלמוג'],
+  ['mf_mouth_004', 'Shark Maw', 'לוע כריש'],
+  ['mf_special_048', 'Twin Jet Thrusters', 'מנועי סילון'],
+  ['mf_eyes_034', 'Hypnotic Eye', 'עין מהפנטת'],
+  ['mf_horn_019', 'Toadstool Horn', 'קרן פטרייה'],
+  ['mf_arm_021', 'Branchwood Arm', 'זרוע עץ'],
+  ['mf_special_056', 'Lightning Coil', 'סליל ברקים'],
+  ['mf_eyes_018', 'Stalk Bouquet', 'עיניים על גבעולים'],
+  ['mf_fin_004', 'Lionfish Rays', 'סנפיר זהרון'],
+  ['mf_mouth_020', 'Vertical Maw', 'לוע אנכי'],
+  ['mf_special_047', 'Beanie Propeller', 'כובע מדחף'],
+];
+
+const https = (u) => (/^https:\/\//.test(u) ? u : '');
+if (https(r.download)) {
+  $('download').href = r.download;
+  $('download').hidden = false;
+  $('soon').hidden = true;
+}
+if (https(r.source)) {
+  $('source').href = r.source;
+  $('source').hidden = $('sourceStep').hidden = false;
+}
+if (r.sha256) {
+  $('cmd').textContent = `Get-FileHash .\\MonsterForge-Setup-${r.version}.exe -Algorithm SHA256`;
+  $('hash').textContent = r.sha256;
+  $('hashStep').hidden = false;
+}
+
+const texts = [...document.querySelectorAll('[data-he]')].map((el) => ({ el, en: el.innerHTML, he: el.dataset.he }));
+const shot = document.querySelector('.shot');
+const altEn = shot.alt;
+
+function show(lang) {
+  const he = lang === 'he';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = he ? 'rtl' : 'ltr';
+  for (const t of texts) t.el.innerHTML = he ? t.he : t.en;
+  shot.alt = he ? shot.dataset.heAlt : altEn;
+  $('lang').textContent = he ? 'English' : 'עברית';
+  $('lang').lang = he ? 'en' : 'he';
+  $('version').textContent = `${he ? 'גרסה' : 'Version'} ${r.version}${r.sizeMB ? `, ${r.sizeMB} MB` : ''}.`;
+  $('grid').replaceChildren(
+    ...PARTS.map(([id, en, heb]) => {
+      const f = document.createElement('figure');
+      const img = Object.assign(new Image(), { src: `img/${id}.jpg`, alt: '', loading: 'lazy', width: 450, height: 450 });
+      const c = document.createElement('figcaption');
+      c.textContent = he ? heb : en;
+      f.append(img, c);
+      return f;
+    }),
+  );
+}
+$('lang').onclick = () => {
+  const next = document.documentElement.lang === 'he' ? 'en' : 'he';
+  history.replaceState(null, '', next === 'he' ? '?lang=he' : location.pathname);
+  show(next);
+};
+show(new URLSearchParams(location.search).get('lang') === 'he' || (!location.search && navigator.language.startsWith('he')) ? 'he' : 'en');

@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_013",
+  "name": "Heavy Chains",
+  "category": "accessories",
+  "description": "Length of heavy forged chain (links fused for single-shell printing).",
+  "tags": [
+    "chain",
+    "mf_accessory_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a5550",
+  "stats": {
+    "triangles": 13182,
+    "vertices": 6579,
+    "bounds": [
+      0.134,
+      0.613,
+      0.038
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

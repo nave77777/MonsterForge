@@ -1,0 +1,39 @@
+{
+  "id": "mf_spike_015",
+  "name": "Quartz Geode",
+  "category": "spikes",
+  "description": "Cracked rock shell with violet crystals crowding out.",
+  "tags": [
+    "crystal",
+    "geode",
+    "gem",
+    "mf_spike_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#8a4fc0",
+  "stats": {
+    "triangles": 20560,
+    "vertices": 10280,
+    "bounds": [
+      0.303,
+      0.209,
+      0.286
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

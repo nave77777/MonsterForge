@@ -1,0 +1,42 @@
+{
+  "id": "mf_accessory_034",
+  "name": "Sea King Trident",
+  "category": "accessories",
+  "description": "Three barbed prongs on a coral-wrapped shaft.",
+  "tags": [
+    "trident",
+    "sea",
+    "spear",
+    "weapon",
+    "mf_accessory_034"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8a448",
+  "stats": {
+    "triangles": 16660,
+    "vertices": 8332,
+    "bounds": [
+      0.324,
+      1.518,
+      0.134
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

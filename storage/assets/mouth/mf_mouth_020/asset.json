@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_020",
+  "name": "Vertical Maw",
+  "category": "mouth",
+  "description": "A sideways mouth that splits the body from top to bottom.",
+  "tags": [
+    "mouth",
+    "vertical",
+    "horror",
+    "belly",
+    "mf_mouth_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a3f4a",
+  "stats": {
+    "triangles": 20932,
+    "vertices": 10468,
+    "bounds": [
+      0.185,
+      0.094,
+      0.597
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

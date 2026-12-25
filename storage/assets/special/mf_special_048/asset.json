@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_048",
+  "name": "Twin Jet Thrusters",
+  "category": "special",
+  "description": "Gimballed rocket nozzles with roaring exhaust.",
+  "tags": [
+    "jet",
+    "rocket",
+    "robot",
+    "mf_special_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a7078",
+  "stats": {
+    "triangles": 20436,
+    "vertices": 10216,
+    "bounds": [
+      0.294,
+      0.176,
+      0.575
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

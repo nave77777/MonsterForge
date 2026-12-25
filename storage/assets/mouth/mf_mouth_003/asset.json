@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_003",
+  "name": "Too-Human Grin",
+  "category": "mouth",
+  "description": "A broad smile with far too many flat square teeth.",
+  "tags": [
+    "mouth",
+    "smile",
+    "creepy",
+    "teeth",
+    "mf_mouth_003"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c29a86",
+  "stats": {
+    "triangles": 20880,
+    "vertices": 10442,
+    "bounds": [
+      0.359,
+      0.085,
+      0.202
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

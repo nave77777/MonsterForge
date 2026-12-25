@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_006",
+  "name": "Monster Spear",
+  "category": "accessories",
+  "description": "Long spear with a barbed leaf head and bound collar.",
+  "tags": [
+    "spear",
+    "mf_accessory_006"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8d939c",
+  "stats": {
+    "triangles": 13800,
+    "vertices": 6902,
+    "bounds": [
+      0.198,
+      1.787,
+      0.078
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

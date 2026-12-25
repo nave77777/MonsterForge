@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_001",
+  "name": "Dragon Claw Arm",
+  "category": "arms",
+  "description": "Scaled dragon foreleg-arm with a four-fingered grasping claw and spur.",
+  "tags": [
+    "dragon",
+    "mf_arm_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0008,
+        -1.3747,
+        0.2489
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "scales",
+  "defaultColor": "#56683a",
+  "stats": {
+    "triangles": 14896,
+    "vertices": 7450,
+    "bounds": [
+      0.442,
+      1.549,
+      0.564
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

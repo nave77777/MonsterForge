@@ -1,0 +1,38 @@
+{
+  "id": "mf_special_020",
+  "name": "Reptile Gills",
+  "category": "special",
+  "description": "Feathery external gill fronds like a giant salamander.",
+  "tags": [
+    "mf_special_020"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#c96a7a",
+  "stats": {
+    "triangles": 14894,
+    "vertices": 7449,
+    "bounds": [
+      0.28,
+      0.157,
+      0.412
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

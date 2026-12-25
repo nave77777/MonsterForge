@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_005",
+  "name": "Scorpion Stinger Tail",
+  "category": "tail",
+  "description": "Arching segmented scorpion metasoma ending in a venom bulb and curved stinger.",
+  "tags": [
+    "scorpion",
+    "mf_tail_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0,
+        1.1974,
+        -0.1447
+      ],
+      "rotation": [
+        0.5504,
+        0.0011,
+        0.0038
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7a5a2a",
+  "stats": {
+    "triangles": 14828,
+    "vertices": 7416,
+    "bounds": [
+      0.18,
+      1.286,
+      0.552
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

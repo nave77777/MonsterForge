@@ -1,0 +1,36 @@
+{
+  "id": "mf_special_001",
+  "name": "Curved Horn Pair",
+  "category": "horns",
+  "description": "Pair of ridged horns curling back and out from a saddle base.",
+  "tags": [
+    "mf_special_001"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8cdb2",
+  "stats": {
+    "triangles": 14142,
+    "vertices": 7073,
+    "bounds": [
+      0.439,
+      0.385,
+      0.23
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

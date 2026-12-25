@@ -1,0 +1,41 @@
+{
+  "id": "mf_horn_018",
+  "name": "Headbutt Dome",
+  "category": "horns",
+  "description": "Massive bone dome ringed by blunt studs.",
+  "tags": [
+    "dinosaur",
+    "dome",
+    "skull",
+    "mf_horn_018"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#9a8a6c",
+  "stats": {
+    "triangles": 14356,
+    "vertices": 7180,
+    "bounds": [
+      0.357,
+      0.181,
+      0.387
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "monsterforge",
+  "private": true,
+  "version": "0.3.0",
+  "license": "MIT",
+  "description": "MonsterForge — modular 3D monster creator",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c magenta,cyan \"npm run dev -w @monsterforge/server\" \"npm run dev -w @monsterforge/web\"",
+    "build": "npm run build -w @monsterforge/web",
+    "start": "npm run start -w @monsterforge/server",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "assets:demo": "npm run assets:demo -w @monsterforge/server",
+    "assets:sync": "npm run assets:sync -w @monsterforge/server",
+    "db:generate": "npm run db:generate -w @monsterforge/server",
+    "db:migrate": "npm run db:migrate -w @monsterforge/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

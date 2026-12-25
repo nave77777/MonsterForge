@@ -1,0 +1,36 @@
+{
+  "id": "mf_armor_011",
+  "name": "Scale Armor",
+  "category": "armor",
+  "description": "Plate of overlapping rounded scales like lamellar armour.",
+  "tags": [
+    "mf_armor_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "front",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a7a5a",
+  "stats": {
+    "triangles": 15910,
+    "vertices": 7955,
+    "bounds": [
+      0.611,
+      0.651,
+      0.171
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

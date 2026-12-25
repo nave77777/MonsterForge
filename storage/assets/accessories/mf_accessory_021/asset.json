@@ -1,0 +1,40 @@
+{
+  "id": "mf_accessory_021",
+  "name": "Alien Oxygen Tank",
+  "category": "accessories",
+  "description": "Ribbed alien gas canister with valve crown and glowing seam.",
+  "tags": [
+    "tank",
+    "alien",
+    "mf_accessory_021"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#7a8a9a",
+  "stats": {
+    "triangles": 6840,
+    "vertices": 3424,
+    "bounds": [
+      0.175,
+      0.493,
+      0.175
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

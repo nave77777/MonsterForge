@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_015",
+  "name": "Stone Wing",
+  "category": "wings",
+  "description": "Heavy gargoyle-style wing of carved stone feather slabs.",
+  "tags": [
+    "stone",
+    "gargoyle",
+    "mf_wing_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "bone",
+  "defaultColor": "#77716a",
+  "stats": {
+    "triangles": 14996,
+    "vertices": 7502,
+    "bounds": [
+      1.647,
+      0.94,
+      0.131
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

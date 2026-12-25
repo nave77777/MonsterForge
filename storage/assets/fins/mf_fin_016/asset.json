@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_016",
+  "name": "Seahorse Coronet",
+  "category": "fins",
+  "description": "Knobbly little crown of bony plates with a curled fringe.",
+  "tags": [
+    "seahorse",
+    "crown",
+    "sea",
+    "mf_fin_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8a05a",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10412,
+    "bounds": [
+      0.2,
+      0.303,
+      0.213
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

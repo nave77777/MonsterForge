@@ -1,0 +1,60 @@
+{
+  "id": "mf_arm_022",
+  "name": "Cannon Arm",
+  "category": "arms",
+  "description": "Upper arm fused to a heavy ringed blaster barrel.",
+  "tags": [
+    "cannon",
+    "robot",
+    "blaster",
+    "mf_arm_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0006,
+        -0.9156,
+        0.0077
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a6068",
+  "stats": {
+    "triangles": 20904,
+    "vertices": 10448,
+    "bounds": [
+      0.259,
+      1.106,
+      0.318
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

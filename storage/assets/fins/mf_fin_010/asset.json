@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_010",
+  "name": "Rooster Comb",
+  "category": "fins",
+  "description": "Fleshy red comb with five fat points.",
+  "tags": [
+    "rooster",
+    "chicken",
+    "comb",
+    "mf_fin_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8282a",
+  "stats": {
+    "triangles": 15926,
+    "vertices": 7965,
+    "bounds": [
+      0.071,
+      0.224,
+      0.29
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

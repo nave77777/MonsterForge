@@ -1,0 +1,40 @@
+{
+  "id": "mf_accessory_016",
+  "name": "Spiked Collar",
+  "category": "accessories",
+  "description": "Thick leather collar with riveted iron spikes and a buckle.",
+  "tags": [
+    "collar",
+    "spikes",
+    "mf_accessory_016"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a3a2a",
+  "stats": {
+    "triangles": 15438,
+    "vertices": 7719,
+    "bounds": [
+      0.602,
+      0.08,
+      0.575
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

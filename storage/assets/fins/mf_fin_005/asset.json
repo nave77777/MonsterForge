@@ -1,0 +1,42 @@
+{
+  "id": "mf_fin_005",
+  "name": "Veil Fin",
+  "category": "fins",
+  "description": "Long flowing fighting-fish fin that ripples like silk.",
+  "tags": [
+    "betta",
+    "silk",
+    "flowing",
+    "mf_fin_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#7a2fa0",
+  "stats": {
+    "triangles": 20968,
+    "vertices": 10486,
+    "bounds": [
+      0.074,
+      0.387,
+      0.605
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

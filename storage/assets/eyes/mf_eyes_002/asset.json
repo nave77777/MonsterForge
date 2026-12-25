@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_002",
+  "name": "Cat Eye",
+  "category": "eyes",
+  "description": "Almond lids with drawn-out corners around a green slit eye.",
+  "tags": [
+    "eye",
+    "cat",
+    "feline",
+    "slit",
+    "mf_eyes_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6b5a4a",
+  "stats": {
+    "triangles": 20984,
+    "vertices": 10494,
+    "bounds": [
+      0.215,
+      0.125,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

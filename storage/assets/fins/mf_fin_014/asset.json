@@ -1,0 +1,42 @@
+{
+  "id": "mf_fin_014",
+  "name": "Tattered Phantom Fin",
+  "category": "fins",
+  "description": "Rotting membrane full of holes hanging off cracked spines.",
+  "tags": [
+    "ghost",
+    "undead",
+    "torn",
+    "mf_fin_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#6a8a86",
+  "stats": {
+    "triangles": 14618,
+    "vertices": 7303,
+    "bounds": [
+      0.067,
+      0.396,
+      0.667
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

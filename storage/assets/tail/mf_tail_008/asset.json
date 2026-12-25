@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_008",
+  "name": "Blade Tail",
+  "category": "tail",
+  "description": "Whip tail ending in a long flattened bone blade.",
+  "tags": [
+    "blade",
+    "mf_tail_008"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.1156,
+        0.1726,
+        -1.5991
+      ],
+      "rotation": [
+        -0.9439,
+        0.077,
+        -0.1507
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#cfc3a3",
+  "stats": {
+    "triangles": 15064,
+    "vertices": 7534,
+    "bounds": [
+      0.259,
+      0.379,
+      1.759
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

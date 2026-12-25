@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_015",
+  "name": "Triple Tentacle Tail",
+  "category": "tail",
+  "description": "Three intertwining tentacles sprouting from one fleshy root.",
+  "tags": [
+    "tentacles",
+    "mf_tail_015"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0389,
+        -0.3109,
+        -1.1138
+      ],
+      "rotation": [
+        -1.3003,
+        -0.199,
+        0.2611
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#6a4a6a",
+  "stats": {
+    "triangles": 14598,
+    "vertices": 7301,
+    "bounds": [
+      0.719,
+      0.649,
+      1.29
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

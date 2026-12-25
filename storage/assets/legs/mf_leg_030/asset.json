@@ -1,0 +1,39 @@
+{
+  "id": "mf_leg_030",
+  "name": "Wheel Leg",
+  "category": "legs",
+  "description": "Sprung strut carrying a chunky treaded wheel.",
+  "tags": [
+    "wheel",
+    "robot",
+    "vehicle",
+    "mf_leg_030"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a7078",
+  "stats": {
+    "triangles": 21432,
+    "vertices": 10704,
+    "bounds": [
+      0.26,
+      1.043,
+      0.52
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

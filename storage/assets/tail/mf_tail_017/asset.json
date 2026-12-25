@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_017",
+  "name": "Mechanical Tail",
+  "category": "tail",
+  "description": "Articulated steel tail of cylinder segments, joint rings and an underslung cable.",
+  "tags": [
+    "mech",
+    "mf_tail_017"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0537,
+        0.0562,
+        -1.2276
+      ],
+      "rotation": [
+        -1.4977,
+        0.0683,
+        -0.0735
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d6f73",
+  "stats": {
+    "triangles": 12764,
+    "vertices": 6350,
+    "bounds": [
+      0.189,
+      0.291,
+      1.297
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

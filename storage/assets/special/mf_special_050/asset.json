@@ -1,0 +1,43 @@
+{
+  "id": "mf_special_050",
+  "name": "Bird Nest",
+  "category": "special",
+  "description": "Twig nest with three speckled eggs.",
+  "tags": [
+    "nest",
+    "egg",
+    "bird",
+    "twig",
+    "mf_special_050"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a6a48",
+  "stats": {
+    "triangles": 19968,
+    "vertices": 9950,
+    "bounds": [
+      0.33,
+      0.128,
+      0.33
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

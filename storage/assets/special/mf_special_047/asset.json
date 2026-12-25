@@ -1,0 +1,41 @@
+{
+  "id": "mf_special_047",
+  "name": "Beanie Propeller",
+  "category": "special",
+  "description": "Striped cap topped with a spinning propeller.",
+  "tags": [
+    "hat",
+    "propeller",
+    "funny",
+    "mf_special_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d83a34",
+  "stats": {
+    "triangles": 21048,
+    "vertices": 10526,
+    "bounds": [
+      0.304,
+      0.214,
+      0.261
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

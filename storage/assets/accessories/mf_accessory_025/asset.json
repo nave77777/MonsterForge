@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_025",
+  "name": "Weapon Mount",
+  "category": "accessories",
+  "description": "Shoulder turret mount with a rotating ring and twin barrels.",
+  "tags": [
+    "turret",
+    "mf_accessory_025"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#6d6f73",
+  "stats": {
+    "triangles": 13674,
+    "vertices": 6837,
+    "bounds": [
+      0.24,
+      0.19,
+      0.52
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

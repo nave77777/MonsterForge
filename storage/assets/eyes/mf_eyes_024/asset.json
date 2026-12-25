@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_024",
+  "name": "Dangling Eye",
+  "category": "eyes",
+  "description": "Popped from its socket and hanging by the optic nerve.",
+  "tags": [
+    "eye",
+    "zombie",
+    "horror",
+    "undead",
+    "mf_eyes_024"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a8a62",
+  "stats": {
+    "triangles": 21040,
+    "vertices": 10522,
+    "bounds": [
+      0.168,
+      0.144,
+      0.3
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

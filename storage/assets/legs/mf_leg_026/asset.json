@@ -1,0 +1,39 @@
+{
+  "id": "mf_leg_026",
+  "name": "Frog Leg",
+  "category": "legs",
+  "description": "Folded springing leg with a long webbed foot.",
+  "tags": [
+    "frog",
+    "jump",
+    "webbed",
+    "mf_leg_026"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "slime",
+  "defaultColor": "#5f8f3a",
+  "stats": {
+    "triangles": 20780,
+    "vertices": 10392,
+    "bounds": [
+      0.41,
+      1.042,
+      0.706
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

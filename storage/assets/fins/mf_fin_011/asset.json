@@ -1,0 +1,42 @@
+{
+  "id": "mf_fin_011",
+  "name": "Neck Frill",
+  "category": "fins",
+  "description": "Wide ruff of skin on slender rods, thrown open to scare rivals.",
+  "tags": [
+    "frilled",
+    "lizard",
+    "ruff",
+    "mf_fin_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "nape",
+    "collar"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#c28a3a",
+  "stats": {
+    "triangles": 20772,
+    "vertices": 10388,
+    "bounds": [
+      0.694,
+      0.194,
+      0.52
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "mf_tail_022",
+  "name": "Rattlesnake Tail",
+  "category": "tail",
+  "description": "Scaled tail raised high, ending in a stacked rattle.",
+  "tags": [
+    "snake",
+    "rattle",
+    "desert",
+    "mf_tail_022"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0002,
+        0.6561,
+        -0.6709
+      ],
+      "rotation": [
+        0.0736,
+        -0.0001,
+        -0.0033
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#9a8258",
+  "stats": {
+    "triangles": 20460,
+    "vertices": 10232,
+    "bounds": [
+      0.232,
+      0.919,
+      0.918
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

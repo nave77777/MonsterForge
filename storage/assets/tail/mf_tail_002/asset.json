@@ -1,0 +1,60 @@
+{
+  "id": "mf_tail_002",
+  "name": "Lizard Tail",
+  "category": "tail",
+  "description": "Tapering lizard tail with fine scales and a gentle S-curve.",
+  "tags": [
+    "lizard",
+    "mf_tail_002"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0859,
+        -0.117,
+        -1.277
+      ],
+      "rotation": [
+        -1.4294,
+        0.3031,
+        -0.3484
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "scales",
+  "defaultColor": "#6b7a3a",
+  "stats": {
+    "triangles": 13382,
+    "vertices": 6693,
+    "bounds": [
+      0.235,
+      0.284,
+      1.433
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

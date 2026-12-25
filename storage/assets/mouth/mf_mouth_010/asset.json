@@ -1,0 +1,42 @@
+{
+  "id": "mf_mouth_010",
+  "name": "Mosquito Needle",
+  "category": "mouth",
+  "description": "Hair-fine stylet in a split sheath, flanked by feathered palps.",
+  "tags": [
+    "mouth",
+    "mosquito",
+    "insect",
+    "needle",
+    "mf_mouth_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "mouth"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#5a4a42",
+  "stats": {
+    "triangles": 12818,
+    "vertices": 6411,
+    "bounds": [
+      0.266,
+      0.458,
+      0.167
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

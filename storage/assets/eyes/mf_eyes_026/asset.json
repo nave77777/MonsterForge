@@ -1,0 +1,40 @@
+{
+  "id": "mf_eyes_026",
+  "name": "Stitched Eye",
+  "category": "eyes",
+  "description": "Lids sewn shut with thick crossed thread.",
+  "tags": [
+    "eye",
+    "stitched",
+    "horror",
+    "closed",
+    "mf_eyes_026"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a88a74",
+  "stats": {
+    "triangles": 21032,
+    "vertices": 10508,
+    "bounds": [
+      0.199,
+      0.103,
+      0.159
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_special_044",
+  "name": "Angler Lure",
+  "category": "special",
+  "description": "Long springy rod with a glowing bait bulb.",
+  "tags": [
+    "anglerfish",
+    "lure",
+    "light",
+    "mf_special_044"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown",
+    "brow"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "slime",
+  "defaultColor": "#3a4450",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10412,
+    "bounds": [
+      0.128,
+      0.418,
+      0.436
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

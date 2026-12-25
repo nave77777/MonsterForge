@@ -1,0 +1,58 @@
+{
+  "id": "mf_arm_014",
+  "name": "Insect Articulated Arm",
+  "category": "arms",
+  "description": "Multi-jointed insect raptorial arm with spined segments and a hooked tip.",
+  "tags": [
+    "insect",
+    "mf_arm_014"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.1176,
+        -0.7453,
+        0.1915
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#8a6a2a",
+  "stats": {
+    "triangles": 15176,
+    "vertices": 7590,
+    "bounds": [
+      0.213,
+      0.85,
+      0.267
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

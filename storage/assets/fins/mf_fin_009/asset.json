@@ -1,0 +1,41 @@
+{
+  "id": "mf_fin_009",
+  "name": "Cassowary Casque",
+  "category": "fins",
+  "description": "Tall keratin helmet, ridged and slightly bent.",
+  "tags": [
+    "cassowary",
+    "bird",
+    "helmet",
+    "mf_fin_009"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#6a5a4a",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10412,
+    "bounds": [
+      0.132,
+      0.282,
+      0.359
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

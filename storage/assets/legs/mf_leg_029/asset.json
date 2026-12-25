@@ -1,0 +1,39 @@
+{
+  "id": "mf_leg_029",
+  "name": "Spring Leg",
+  "category": "legs",
+  "description": "Coiled spring between a socket and a rubber stomper.",
+  "tags": [
+    "spring",
+    "robot",
+    "bounce",
+    "mf_leg_029"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "metal",
+  "defaultColor": "#9aa0a8",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10422,
+    "bounds": [
+      0.3,
+      1.03,
+      0.3
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

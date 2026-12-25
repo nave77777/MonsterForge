@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_007",
+  "name": "Torn Pig Ear",
+  "category": "ears",
+  "description": "Ragged ear with bites missing and an iron ring.",
+  "tags": [
+    "pig",
+    "torn",
+    "ring",
+    "mf_ear_007"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6558",
+  "stats": {
+    "triangles": 20992,
+    "vertices": 10492,
+    "bounds": [
+      0.132,
+      0.189,
+      0.209
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

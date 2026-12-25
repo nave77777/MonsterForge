@@ -1,0 +1,41 @@
+{
+  "id": "mf_spike_011",
+  "name": "Buzzsaw Fin",
+  "category": "spikes",
+  "description": "Half a circular saw blade spinning out of a slotted housing.",
+  "tags": [
+    "saw",
+    "blade",
+    "robot",
+    "mf_spike_011"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "metal",
+  "defaultColor": "#b4b9c0",
+  "stats": {
+    "triangles": 21136,
+    "vertices": 10564,
+    "bounds": [
+      0.14,
+      0.321,
+      0.473
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

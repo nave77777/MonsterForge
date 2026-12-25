@@ -1,0 +1,39 @@
+{
+  "id": "mf_accessory_010",
+  "name": "Crab Pincer Weapon",
+  "category": "accessories",
+  "description": "Severed giant crab claw mounted on a handle as a gripping weapon.",
+  "tags": [
+    "pincer",
+    "mf_accessory_010"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "hand"
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "defaultMaterial": "chitin",
+  "defaultColor": "#b4552f",
+  "stats": {
+    "triangles": 12490,
+    "vertices": 6241,
+    "bounds": [
+      0.246,
+      0.786,
+      0.181
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_004",
+  "name": "Damaged Bat Wing",
+  "category": "wings",
+  "description": "Battle-torn bat wing with ragged holes and split membrane panels.",
+  "tags": [
+    "bat",
+    "damaged",
+    "mf_wing_004"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a3a36",
+  "stats": {
+    "triangles": 15936,
+    "vertices": 7968,
+    "bounds": [
+      1.173,
+      1.032,
+      0.147
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

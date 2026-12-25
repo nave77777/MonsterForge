@@ -1,0 +1,38 @@
+{
+  "id": "mf_wing_005",
+  "name": "Raven Wing",
+  "category": "wings",
+  "description": "Black raven wing with long fingered primaries and layered coverts.",
+  "tags": [
+    "raven",
+    "feathers",
+    "mf_wing_005"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#26272c",
+  "stats": {
+    "triangles": 15776,
+    "vertices": 7876,
+    "bounds": [
+      1.583,
+      0.652,
+      0.146
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

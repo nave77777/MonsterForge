@@ -1,0 +1,42 @@
+{
+  "id": "mf_ear_013",
+  "name": "Leaf Ear",
+  "category": "ears",
+  "description": "Veined leaf that turns towards the sun.",
+  "tags": [
+    "leaf",
+    "plant",
+    "forest",
+    "mf_ear_013"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a9a3f",
+  "stats": {
+    "triangles": 21080,
+    "vertices": 10542,
+    "bounds": [
+      0.07,
+      0.231,
+      0.223
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

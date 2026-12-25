@@ -45,7 +45,7 @@ function show(lang) {
   shot.alt = he ? shot.dataset.heAlt : altEn;
   $('lang').textContent = he ? 'English' : 'עברית';
   $('lang').lang = he ? 'en' : 'he';
-  $('version').textContent = `${he ? 'גרסה' : 'Version'} ${r.version}${r.sizeMB ? `, ${r.sizeMB} MB` : ''}.`;
+  $('version').textContent = `${he ? 'גרסה' : 'Version'} ${r.version}${r.sizeMB ? `, \u2066${r.sizeMB} MB\u2069` : ''}.`;
   $('grid').replaceChildren(
     ...PARTS.map(([id, en, heb]) => {
       const f = document.createElement('figure');

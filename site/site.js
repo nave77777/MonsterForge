@@ -62,4 +62,5 @@ $('lang').onclick = () => {
   history.replaceState(null, '', next === 'he' ? '?lang=he' : location.pathname);
   show(next);
 };
-show(new URLSearchParams(location.search).get('lang') === 'he' || (!location.search && navigator.language.startsWith('he')) ? 'he' : 'en');
+// English for everyone; Hebrew only through the button or ?lang=he.
+show(new URLSearchParams(location.search).get('lang') === 'he' ? 'he' : 'en');

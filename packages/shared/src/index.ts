@@ -140,8 +140,8 @@ export const AssetManifestSchema = z.object({
   tags: z.array(z.string()).default([]),
   version: z.string().default('1.0.0'),
   /** Model filename relative to the asset folder. GLB is the delivery format. */
-  model: z.string().default('model.glb'),
-  preview: z.string().optional(),
+  model: z.string().regex(/^[a-z0-9_-]+\.glb$/).default('model.glb'),
+  preview: z.string().regex(/^[a-z0-9_-]+\.(png|jpg|webp)$/).optional(),
   /** Point in local space that sits on the parent socket. Usually [0,0,0]. */
   anchor: Vec3Schema.default([0, 0, 0]),
   sockets: z.array(SocketSchema).default([]),
@@ -191,8 +191,8 @@ export const TransformSchema = z.object({
 export type Transform = z.infer<typeof TransformSchema>;
 
 export const PartInstanceSchema = z.object({
-  uid: z.string().min(1),
-  assetId: z.string().min(1),
+  uid: z.string().min(1).max(64),
+  assetId: z.string().min(1).max(64),
   name: z.string().max(80),
   /** Parent part. Transform is local to the parent (or world when null). */
   parentUid: z.string().nullable().default(null),
@@ -220,7 +220,7 @@ export type PrintSettings = z.infer<typeof PrintSettingsSchema>;
 export const MonsterDocumentSchema = z.object({
   schemaVersion: z.literal(1).default(1),
   parts: z.array(PartInstanceSchema).max(400),
-  print: PrintSettingsSchema.default({}),
+  print: PrintSettingsSchema.prefault({}),
 });
 export type MonsterDocument = z.infer<typeof MonsterDocumentSchema>;
 

@@ -44,7 +44,6 @@ export function cookieString(name: string, value: string, opts: { httpOnly: bool
   return parts.join('; ');
 }
 
-/** Security headers (helmet-equivalent, no dependency). */
 /**
  * Desktop app: answer only requests addressed to this computer. Stops a web page
  * from reaching the local server through a domain re-pointed at 127.0.0.1.
@@ -54,6 +53,19 @@ export const localHostOnly: RequestHandler = (req, res, next) => {
   res.status(403).json({ error: { code: 'forbidden_host', message: 'Local access only' } });
 };
 
+/**
+ * Desktop app: refuse requests that a web page in some browser sends to the local
+ * server. Browsers mark those with Sec-Fetch-Site and/or a foreign Origin.
+ */
+export const sameOriginOnly: RequestHandler = (req, res, next) => {
+  const site = req.headers['sec-fetch-site'];
+  const origin = req.headers.origin;
+  const foreign = (site !== undefined && site !== 'same-origin' && site !== 'none') || (origin !== undefined && origin !== `http://${req.headers.host}`);
+  if (!foreign) return next();
+  res.status(403).json({ error: { code: 'cross_site', message: 'Local access only' } });
+};
+
+/** Security headers (helmet-equivalent, no dependency). */
 export function securityHeaders(production: boolean): RequestHandler {
   return (_req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
@@ -61,6 +73,8 @@ export function securityHeaders(production: boolean): RequestHandler {
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), interest-cohort=()');
     res.setHeader('Cross-Origin-Opener-Policy', 'same-origin');
+    res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
+    res.setHeader('X-Permitted-Cross-Domain-Policies', 'none');
     res.setHeader(
       'Content-Security-Policy',
       [
@@ -72,6 +86,8 @@ export function securityHeaders(production: boolean): RequestHandler {
         "img-src 'self' data: blob:",
         "connect-src 'self' blob: data:",
         "worker-src 'self' blob:",
+        "object-src 'none'",
+        "frame-src 'none'",
         "frame-ancestors 'none'",
         "base-uri 'self'",
         "form-action 'self'",

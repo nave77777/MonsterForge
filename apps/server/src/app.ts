@@ -8,7 +8,7 @@ import { errorHandler, route } from './http.js';
 import { assetRoutes } from './routes/assets.js';
 import { projectRoutes } from './routes/projects.js';
 import { authRoutes } from './auth/routes.js';
-import { authenticate, csrf, localHostOnly, rateLimit, securityHeaders } from './auth/middleware.js';
+import { authenticate, csrf, localHostOnly, rateLimit, sameOriginOnly, securityHeaders } from './auth/middleware.js';
 import { privacyModule } from './privacy/index.js';
 
 export function createApp(ctx: AppContext, opts: { serveWeb?: boolean } = {}) {
@@ -16,10 +16,11 @@ export function createApp(ctx: AppContext, opts: { serveWeb?: boolean } = {}) {
   app.disable('x-powered-by');
   // Behind a reverse proxy / PaaS load balancer the client IP comes from X-Forwarded-For.
   if (config.production) app.set('trust proxy', 1);
-  if (config.desktop) app.use(localHostOnly);
+  if (config.desktop) app.use(localHostOnly, sameOriginOnly);
   app.use(securityHeaders(config.production));
-  app.use(express.json({ limit: '8mb' }));
+  // Before the body parser, so a flood of large requests is turned away unread.
   app.use('/api', rateLimit({ windowMs: 60_000, max: 600 }));
+  app.use(express.json({ limit: '8mb' }));
   app.use(authenticate(ctx.accounts, ctx.cookies));
   app.use('/api', csrf(ctx.cookies));
 

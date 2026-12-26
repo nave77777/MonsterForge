@@ -14,8 +14,8 @@ if (config.production && ctx.mailer.kind === 'outbox') {
 }
 
 const app = createApp(ctx);
-const server = app.listen(config.port, () => {
-  console.log(`MonsterForge API on http://localhost:${config.port}  (db: ${ctx.repo.kind}/${ctx.store.kind}, storage: ${config.storageDir})`);
+const server = app.listen(config.port, config.host, () => {
+  console.log(`MonsterForge API on http://${config.host}:${config.port}  (db: ${ctx.repo.kind}/${ctx.store.kind}, storage: ${config.storageDir})`);
 });
 
 const shutdown = async () => {

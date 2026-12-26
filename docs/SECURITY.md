@@ -18,6 +18,11 @@ Nothing here has been penetration-tested or audited.
 | Privacy in logs | Security events store an approximate network (/24 or /48), not full IP addresses |
 | Headers | CSP, HSTS (production), `X-Content-Type-Options`, `Referrer-Policy`, `frame-ancestors 'none'` |
 | Input validation | Zod schemas on every request body; upload size limits |
+| Desktop app | Server on 127.0.0.1 only; refuses other host names (DNS rebinding) and requests coming from web pages (`Sec-Fetch-Site` / `Origin`); window sandboxed, no outside requests, no webviews, no developer tools; Electron's run-as-Node, `NODE_OPTIONS` and inspector switches are turned off |
+| Self-hosting | Listens on this computer only unless `HOST` is set |
+| Uploads | GLB and image files are checked by their first bytes, not only by name; file names in manifests are restricted |
+| Website | Content Security Policy without inline code, no third-party files, no referrer |
+| Builds | GitHub Actions pinned to exact commits; only the publishing job can write; every build fails on a high-severity advisory in a shipped package; monthly Dependabot updates |
 | Secrets | `MF_SECRET_KEY` required in production; dev key auto-generated outside source control |
 
 ## Needs production security review
@@ -30,4 +35,5 @@ Nothing here has been penetration-tested or audited.
 - CSP still allows `'unsafe-inline'` styles (needed by the 3D UI); review it.
 - Key rotation for `MF_SECRET_KEY` is not implemented.
 - Backups, TLS termination, WAF and DDoS protection are hosting decisions, not yet made.
-- Dependency audit (`npm audit`) and a third-party penetration test have not been done.
+- `npm audit` (2026-12-26): no known problems in shipped packages. A few advisories remain in electron-builder's own dependencies, which only run while building the installer.
+- A third-party penetration test has not been done.

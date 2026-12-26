@@ -70,5 +70,7 @@ $('lang').onclick = () => {
   history.replaceState(null, '', next === 'he' ? '?lang=he' : location.pathname);
   show(next);
 };
+// GitHub Pages can't send anti-framing headers, so a page that puts this one in a frame gets nothing to click.
+if (window.top !== window.self) document.body.replaceChildren();
 // English for everyone; Hebrew only through the button or ?lang=he.
 show(new URLSearchParams(location.search).get('lang') === 'he' ? 'he' : 'en');

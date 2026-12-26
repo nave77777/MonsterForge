@@ -39,6 +39,8 @@ export const config = {
   /** True inside the installed Windows app: one person, one computer, no online service. */
   desktop: process.env.MF_EDITION === 'desktop',
   port: Number(process.env.PORT ?? 4400),
+  /** This computer only, unless HOST says otherwise. Production sits behind a proxy and listens on all interfaces. */
+  host: process.env.HOST || (production ? '0.0.0.0' : '127.0.0.1'),
   production,
   databaseUrl: process.env.DATABASE_URL || null,
   storageDir,
@@ -50,5 +52,5 @@ export const config = {
   /** Session lifetime: absolute 30 days, idle 7 days. */
   session: { absoluteMs: 30 * 86400_000, idleMs: 7 * 86400_000, cookie: production ? '__Host-mf_session' : 'mf_session' },
   csrfCookie: production ? '__Host-mf_csrf' : 'mf_csrf',
-  version: '0.4.0',
+  version: '0.4.1',
 };

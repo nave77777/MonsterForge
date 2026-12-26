@@ -16,10 +16,8 @@ export default defineConfig({
     chunkSizeWarningLimit: 1600,
     rollupOptions: {
       output: {
-        manualChunks: {
-          three: ['three'],
-          r3f: ['@react-three/fiber', '@react-three/drei'],
-        },
+        manualChunks: (id: string) =>
+          /node_modules[\\/]three[\\/]/.test(id) ? 'three' : /node_modules[\\/]@react-three[\\/]/.test(id) ? 'r3f' : undefined,
       },
     },
   },

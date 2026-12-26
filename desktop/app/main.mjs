@@ -60,6 +60,7 @@ if (!app.requestSingleInstanceLock()) {
       done({ cancel: !ok });
     });
     session.defaultSession.setPermissionRequestHandler((_wc, permission, done) => done(permission === 'fullscreen'));
+    session.defaultSession.setPermissionCheckHandler((_wc, permission) => permission === 'fullscreen');
 
     win = new BrowserWindow({
       width: 1440,
@@ -70,21 +71,23 @@ if (!app.requestSingleInstanceLock()) {
       title: 'MonsterForge',
       autoHideMenuBar: true,
       show: false,
-      webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false },
+      webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false, webviewTag: false, devTools: !app.isPackaged },
     });
     win.once('ready-to-show', () => win.show());
 
     // Anything outside the local app opens in the user's normal browser.
     win.webContents.setWindowOpenHandler(({ url }) => {
-      if (url.startsWith('http:') || url.startsWith('https:')) shell.openExternal(url);
+      if (url.startsWith('https:')) shell.openExternal(url);
       return { action: 'deny' };
     });
     win.webContents.on('will-navigate', (e, url) => {
       if (new URL(url).origin !== origin) {
         e.preventDefault();
-        if (url.startsWith('http:') || url.startsWith('https:')) shell.openExternal(url);
+        if (url.startsWith('https:')) shell.openExternal(url);
       }
     });
+
+    win.webContents.on('will-attach-webview', (e) => e.preventDefault());
 
     await win.loadURL(server.url);
   }

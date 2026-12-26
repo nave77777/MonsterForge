@@ -1,6 +1,7 @@
 # Builds the Windows installer on GitHub's own machines, so anyone can see that a
-# release comes from this source. Runs the checks on every push; attaches the
-# installer and its checksum to a public release when a tag like v0.4.0 is pushed.
+# release comes from this source. Runs the checks on every push; publishes the
+# installer and its checksum as a release when a tag like v0.4.1 is pushed.
+# Actions are pinned to exact commits, and only the publishing job may write.
 name: build
 on:
   push:
@@ -14,15 +15,16 @@ permissions:
 jobs:
   windows:
     runs-on: windows-latest
-    permissions:
-      contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm audit --omit=dev --audit-level=high
       - run: npm run db:generate
       - run: npm run typecheck
       - run: npm test -w @monsterforge/server
@@ -37,15 +39,27 @@ jobs:
       - name: Checksum
         shell: pwsh
         run: Get-ChildItem desktop/release/*.exe | ForEach-Object { "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)" } | Tee-Object desktop/release/SHA256SUMS.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: installer
           path: |
             desktop/release/*.exe
             desktop/release/SHA256SUMS.txt
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: windows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: installer
+          path: out
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/v')
-        shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create $env:GITHUB_REF_NAME (Get-ChildItem desktop/release/*.exe).FullName desktop/release/SHA256SUMS.txt --title "MonsterForge $($env:GITHUB_REF_NAME.TrimStart('v'))" --generate-notes
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create "$TAG" out/*.exe out/SHA256SUMS.txt --verify-tag --title "MonsterForge ${TAG#v}" --generate-notes

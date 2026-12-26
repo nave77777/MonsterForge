@@ -16,7 +16,7 @@ Download `MonsterForge-Setup-<version>.exe` from the project's download page and
 1. **Compare the checksum** with the one on the download page:
 
    ```powershell
-   Get-FileHash .\MonsterForge-Setup-0.4.0.exe -Algorithm SHA256
+   Get-FileHash .\MonsterForge-Setup-0.4.1.exe -Algorithm SHA256
    ```
 
 2. **Scan it** with your antivirus or on virustotal.com.

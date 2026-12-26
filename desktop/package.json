@@ -1,7 +1,7 @@
 {
   "name": "monsterforge-desktop",
   "productName": "MonsterForge",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "MonsterForge — modular 3D monster creator (desktop app)",
   "author": "MonsterForge contributors",
   "license": "MIT",
@@ -14,14 +14,20 @@
     "dist": "npm run bundle && electron-builder --win nsis --publish never"
   },
   "devDependencies": {
-    "electron": "33.2.1",
-    "electron-builder": "25.1.8",
-    "esbuild": "0.24.0"
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2"
   },
   "build": {
     "appId": "app.monsterforge.desktop",
     "productName": "MonsterForge",
     "asar": false,
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "grantFileProtocolExtraPrivileges": false
+    },
     "npmRebuild": false,
     "directories": {
       "output": "release",
@@ -57,7 +63,7 @@
     }
   },
   "allowScripts": {
-    "electron@33.2.1": true,
-    "esbuild@0.24.0": true
+    "electron@45.8.2": true,
+    "esbuild@0.28.2": true
   }
 }

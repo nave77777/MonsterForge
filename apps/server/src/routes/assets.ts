@@ -15,6 +15,13 @@ function isGlb(buf: Buffer) {
   return buf.length > 20 && buf.toString('ascii', 0, 4) === 'glTF' && buf.readUInt32LE(4) === 2;
 }
 
+/** The file's own first bytes must match the type the uploader claims. */
+function isImage(buf: Buffer, ext: string) {
+  if (ext === 'png') return buf.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
+  if (ext === 'jpg') return buf.length > 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff;
+  return buf.toString('latin1', 0, 4) === 'RIFF' && buf.toString('latin1', 8, 12) === 'WEBP';
+}
+
 export function assetRoutes(ctx: AppContext) {
   const r = Router();
 
@@ -92,11 +99,13 @@ export function assetRoutes(ctx: AppContext) {
       const preview = files.preview?.[0];
       if (preview) {
         const ext = IMAGE_TYPES[preview.mimetype];
-        if (!ext) throw new HttpError(400, 'invalid_preview', 'Preview must be PNG, JPEG or WebP');
+        if (!ext || !isImage(preview.buffer, ext)) throw new HttpError(400, 'invalid_preview', 'Preview must be PNG, JPEG or WebP');
         manifest.preview = `preview.${ext}`;
         await ctx.storage.put(`${folder}/${manifest.preview}`, preview.buffer);
       } else if (existing?.manifest.preview) {
         manifest.preview = existing.manifest.preview;
+      } else {
+        delete manifest.preview;
       }
 
       const row = await registerAsset(ctx, manifest);
@@ -110,10 +119,12 @@ export function assetRoutes(ctx: AppContext) {
     requirePermission('assets.manage'),
     route(async (req, res) => {
       const { image } = z.object({ image: z.string().startsWith('data:image/png;base64,').max(3_000_000) }).parse(req.body);
+      const png = Buffer.from(image.split(',')[1], 'base64');
+      if (!isImage(png, 'png')) throw new HttpError(400, 'invalid_preview', 'Preview must be a PNG image');
       const row = await ctx.repo.assets.get(req.params.id);
       if (!row) throw notFound('Asset');
       const manifest = { ...row.manifest, preview: 'preview.png' };
-      await ctx.storage.put(`${assetFolder(manifest)}/preview.png`, Buffer.from(image.split(',')[1], 'base64'));
+      await ctx.storage.put(`${assetFolder(manifest)}/preview.png`, png);
       res.json(toAssetRecord(ctx, await registerAsset(ctx, manifest)));
     }),
   );

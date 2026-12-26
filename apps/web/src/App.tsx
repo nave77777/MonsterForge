@@ -33,7 +33,7 @@ export function App() {
     void refresh();
   }, [refresh]);
   return (
-    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+    <BrowserRouter>
       <Suspense fallback={<Loading />}>
         <Routes>
           <Route path="/forge" element={<ForgePage />} />

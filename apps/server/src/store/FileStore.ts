@@ -1,19 +1,21 @@
 import fs from 'node:fs/promises';
-import path from 'node:path';
+import { JsonFile } from '../storage/JsonFile.js';
 import { COLLECTIONS, matches, type Collection, type CollectionName, type Store } from './Store.js';
 
 type Data = Record<CollectionName, Record<string, { id: string }>>;
 
 /**
- * JSON-file store for development and tests. Writes are serialized and atomic
- * (temp file + rename). Not for multi-instance production: use PrismaStore.
+ * JSON-file store for the desktop app, development and tests. Writes are
+ * serialized and atomic (see JsonFile). Not for multi-instance production: use PrismaStore.
  */
 export class FileStore implements Store {
   readonly kind = 'file' as const;
   private data = Object.fromEntries(COLLECTIONS.map((c) => [c, {}])) as Data;
-  private chain: Promise<void> = Promise.resolve();
+  private readonly json: JsonFile | null;
 
-  private constructor(private readonly file: string | null) {}
+  private constructor(file: string | null) {
+    this.json = file ? new JsonFile(file, () => JSON.stringify(this.data)) : null;
+  }
 
   /** file = null keeps everything in memory (tests). */
   static async open(file: string | null) {
@@ -29,15 +31,8 @@ export class FileStore implements Store {
     return s;
   }
 
-  private persist() {
-    if (!this.file) return Promise.resolve();
-    const file = this.file;
-    this.chain = this.chain.then(async () => {
-      await fs.mkdir(path.dirname(file), { recursive: true });
-      await fs.writeFile(`${file}.tmp`, JSON.stringify(this.data));
-      await fs.rename(`${file}.tmp`, file);
-    });
-    return this.chain;
+  private async persist() {
+    await this.json?.save();
   }
 
   collection<T extends { id: string }>(name: CollectionName): Collection<T> {
@@ -82,6 +77,6 @@ export class FileStore implements Store {
   }
 
   async close() {
-    await this.chain;
+    await this.json?.close();
   }
 }

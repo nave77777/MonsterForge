@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
-import path from 'node:path';
 import { randomUUID } from 'node:crypto';
+import { JsonFile } from '../storage/JsonFile.js';
 import type {
   AssetQuery,
   AssetRow,
@@ -24,16 +24,18 @@ const reviveDates = <T extends { createdAt: Date; updatedAt: Date }>(row: T): T 
 });
 
 /**
- * Zero-setup JSON database for local development and demos. Writes are
- * serialized and atomic (temp file + rename). Not meant for multi-instance
+ * Zero-setup JSON database for the desktop app, local development and demos.
+ * Writes are serialized and atomic (see JsonFile). Not meant for multi-instance
  * production — set DATABASE_URL to use PostgreSQL.
  */
 export class FileRepository implements Repository {
   readonly kind = 'file' as const;
   private data: DbFile = { assets: {}, projects: {} };
-  private writeChain: Promise<void> = Promise.resolve();
+  private readonly json: JsonFile | null;
 
-  private constructor(private readonly file: string | null) {}
+  private constructor(file: string | null) {
+    this.json = file ? new JsonFile(file, () => JSON.stringify(this.data, null, 1)) : null;
+  }
 
   /** file = null keeps everything in memory (tests). */
   static async open(file: string | null) {
@@ -52,16 +54,8 @@ export class FileRepository implements Repository {
     return repo;
   }
 
-  private persist() {
-    if (!this.file) return this.writeChain;
-    const file = this.file;
-    this.writeChain = this.writeChain.then(async () => {
-      await fs.mkdir(path.dirname(file), { recursive: true });
-      const tmp = `${file}.tmp`;
-      await fs.writeFile(tmp, JSON.stringify(this.data, null, 1));
-      await fs.rename(tmp, file);
-    });
-    return this.writeChain;
+  private async persist() {
+    await this.json?.save();
   }
 
   assets = {
@@ -118,6 +112,6 @@ export class FileRepository implements Repository {
   };
 
   async close() {
-    await this.writeChain;
+    await this.json?.close();
   }
 }

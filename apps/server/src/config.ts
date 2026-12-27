@@ -52,5 +52,5 @@ export const config = {
   /** Session lifetime: absolute 30 days, idle 7 days. */
   session: { absoluteMs: 30 * 86400_000, idleMs: 7 * 86400_000, cookie: production ? '__Host-mf_session' : 'mf_session' },
   csrfCookie: production ? '__Host-mf_csrf' : 'mf_csrf',
-  version: '0.4.1',
+  version: '0.4.2',
 };

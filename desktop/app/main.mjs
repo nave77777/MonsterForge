@@ -101,7 +101,8 @@ if (!app.requestSingleInstanceLock()) {
   );
 
   app.on('window-all-closed', async () => {
-    if (server) await server.close().catch(() => {});
+    // Finish saving, but never linger in the background: that would block the next launch.
+    if (server) await Promise.race([server.close().catch((err) => log(`closing: ${err}`)), new Promise((r) => setTimeout(r, 8000))]);
     app.quit();
   });
 }

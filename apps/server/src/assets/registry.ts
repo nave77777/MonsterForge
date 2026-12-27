@@ -17,6 +17,13 @@ export function toAssetRecord(ctx: AppContext, row: AssetRow): AssetRecord {
 
 /** Write a manifest to storage and index it in the database. */
 export async function registerAsset(ctx: AppContext, manifest: AssetManifest) {
+  const row = await indexAsset(ctx, manifest);
+  await ctx.storage.put(`${assetFolder(manifest)}/asset.json`, Buffer.from(JSON.stringify(manifest, null, 2)));
+  return row;
+}
+
+/** Index a manifest that is already in storage. */
+async function indexAsset(ctx: AppContext, manifest: AssetManifest) {
   const folder = assetFolder(manifest);
   const modelKey = `${folder}/${manifest.model}`;
   if (!(await ctx.storage.exists(modelKey))) {
@@ -24,7 +31,6 @@ export async function registerAsset(ctx: AppContext, manifest: AssetManifest) {
   }
   const previewKey = manifest.preview ? `${folder}/${manifest.preview}` : null;
   const hasPreview = previewKey ? await ctx.storage.exists(previewKey) : false;
-  await ctx.storage.put(`${folder}/asset.json`, Buffer.from(JSON.stringify(manifest, null, 2)));
   return ctx.repo.assets.upsert({
     id: manifest.id,
     name: manifest.name,
@@ -53,7 +59,7 @@ export async function syncAssetsFromStorage(ctx: AppContext): Promise<SyncReport
   const manifests = (await ctx.storage.list('assets')).filter((k) => k.endsWith('/asset.json'));
   const seen = new Set<string>();
 
-  for (const key of manifests) {
+  const register = async (key: string) => {
     try {
       const raw = JSON.parse((await ctx.storage.get(key))!.toString('utf8'));
       const manifest = AssetManifestSchema.parse(raw);
@@ -61,12 +67,14 @@ export async function syncAssetsFromStorage(ctx: AppContext): Promise<SyncReport
       if (expected !== key) throw new Error(`Folder must be ${expected} (category/id mismatch)`);
       if (seen.has(manifest.id)) throw new Error(`Duplicate asset id "${manifest.id}"`);
       seen.add(manifest.id);
-      await registerAsset(ctx, manifest);
+      await indexAsset(ctx, manifest);
       report.registered.push(manifest.id);
     } catch (err) {
       report.errors.push({ file: key, message: err instanceof Error ? err.message : String(err) });
     }
-  }
+  };
+  // In groups, so the file database writes itself a few times instead of once per part.
+  for (let i = 0; i < manifests.length; i += 100) await Promise.all(manifests.slice(i, i + 100).map(register));
 
   for (const id of await ctx.repo.assets.ids()) {
     if (!seen.has(id)) {

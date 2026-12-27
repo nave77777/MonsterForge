@@ -14,6 +14,7 @@ export async function startDesktopServer(preferredPorts: number[]) {
   const ctx = await createContext();
   const sync = await syncAssetsFromStorage(ctx);
   console.log(`[assets] ${sync.registered.length} registered, ${sync.errors.length} errors`);
+  for (const e of sync.errors.slice(0, 5)) console.warn(`[assets] ${e.file}: ${e.message}`);
   const app = createApp(ctx);
 
   // Bind to loopback only: the app's server is never reachable from the network.
@@ -40,9 +41,14 @@ export async function startDesktopServer(preferredPorts: number[]) {
   return {
     url: `http://127.0.0.1:${port}`,
     async close() {
-      await new Promise((r) => server!.close(r));
-      await ctx.repo.close();
-      await ctx.store.close();
+      const closed = new Promise((r) => server!.close(r));
+      // Let a request that is still saving finish, then drop whatever is left open.
+      server!.closeIdleConnections();
+      const cut = setTimeout(() => server!.closeAllConnections(), 2000);
+      await closed;
+      clearTimeout(cut);
+      const results = await Promise.allSettled([ctx.repo.close(), ctx.store.close()]);
+      for (const r of results) if (r.status === 'rejected') throw r.reason;
     },
   };
 }

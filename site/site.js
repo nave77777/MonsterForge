@@ -3,6 +3,16 @@ const r = window.MF_RELEASE;
 
 // [file in img/, English name, Hebrew name]
 const PARTS = [
+  ['mf_arm_076', 'Kraken Arm', 'זרוע קראקן'],
+  ['mf_head_113', 'Vampire Count Head', 'ראש הרוזן הערפד'],
+  ['mf_fin_062', 'Bonsai Garden Crest', 'רעמת גן בונסאי'],
+  ['mf_body_072', 'Chimera Body', 'גוף כימרה'],
+  ['mf_spike_060', 'Tomato Pin Cushion', 'כרית סיכות עגבנייה'],
+  ['mf_wing_062', 'Pirate Flag Wing', 'כנף דגל פיראטים'],
+  ['mf_leg_075', 'Grandfather Clock Leg', 'רגל שעון סבא'],
+  ['mf_ear_072', 'Tentacle Curl Ear', 'אוזן זרוע תמנון'],
+  ['mf_armor_082', 'Log Stump Pauldron', 'כתפיית גזע עץ'],
+  ['mf_tail_083', 'Chimera Serpent Goat Tail', 'זנב כימרה'],
   ['mf_eyes_001', 'Dragon Slit Eye', 'עין דרקון'],
   ['mf_horn_010', 'Coral Horn', 'קרן אלמוג'],
   ['mf_mouth_004', 'Shark Maw', 'לוע כריש'],

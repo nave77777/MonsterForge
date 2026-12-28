@@ -1,0 +1,41 @@
+{
+  "id": "mf_armor_078",
+  "name": "Screaming Skull Pauldron",
+  "category": "armor",
+  "description": "Horned beast skull clamped over the shoulder.",
+  "tags": [
+    "armor",
+    "skull",
+    "shoulder",
+    "bone",
+    "horned",
+    "mf_armor_078"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "front",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#dccfae",
+  "stats": {
+    "triangles": 20932,
+    "vertices": 10468,
+    "bounds": [
+      0.363,
+      0.356,
+      0.216
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

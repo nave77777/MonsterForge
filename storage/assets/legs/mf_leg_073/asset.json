@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_073",
+  "name": "Barber Pole Leg",
+  "category": "legs",
+  "description": "Red, white and blue candy-striped prosthetic.",
+  "tags": [
+    "legs",
+    "barber",
+    "pole",
+    "stripe",
+    "candy",
+    "vintage",
+    "mf_leg_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#f8f8f8",
+  "stats": {
+    "triangles": 21504,
+    "vertices": 10754,
+    "bounds": [
+      0.246,
+      1.003,
+      0.246
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,246 @@
+{
+  "id": "mf_body_069",
+  "name": "Centaur Body",
+  "category": "body",
+  "description": "Horse's barrel rising into a human waist.",
+  "tags": [
+    "body",
+    "centaur",
+    "horse",
+    "human",
+    "myth",
+    "greek",
+    "mf_body_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.78,
+        0.42
+      ],
+      "rotation": [
+        0.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.17,
+        -0.14,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.17,
+        -0.14,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.17,
+        -0.14,
+        -0.36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.17,
+        -0.14,
+        -0.36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        0.06,
+        -0.58
+      ],
+      "rotation": [
+        -0.15,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.17,
+        0.2,
+        0
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.17,
+        0.2,
+        0
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.2045,
+        -0.1418
+      ],
+      "rotation": [
+        0.0394,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        0.5143,
+        0.5578
+      ],
+      "rotation": [
+        1.1108,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "collar",
+      "position": [
+        0,
+        0.72,
+        0.42
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "armor",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a5a34",
+  "stats": {
+    "triangles": 20980,
+    "vertices": 10492,
+    "bounds": [
+      0.596,
+      1.009,
+      1.192
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

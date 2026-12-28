@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_049",
+  "name": "Scythe Claw Row",
+  "category": "spikes",
+  "description": "Raptor sickles hooked towards the tail.",
+  "tags": [
+    "spikes",
+    "claw",
+    "sickle",
+    "raptor",
+    "curved",
+    "mf_spike_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#4a5a4a",
+  "stats": {
+    "triangles": 20380,
+    "vertices": 10180,
+    "bounds": [
+      0.12,
+      0.27,
+      0.58
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

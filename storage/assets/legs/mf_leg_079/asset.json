@@ -1,0 +1,43 @@
+{
+  "id": "mf_leg_079",
+  "name": "Phoenix Ember Talon",
+  "category": "legs",
+  "description": "Blazing thigh plumes over a red-hot talon.",
+  "tags": [
+    "legs",
+    "phoenix",
+    "fire",
+    "talon",
+    "bird",
+    "myth",
+    "flame",
+    "mf_leg_079"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e85a1e",
+  "stats": {
+    "triangles": 20576,
+    "vertices": 10282,
+    "bounds": [
+      0.358,
+      1.049,
+      0.477
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

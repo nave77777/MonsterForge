@@ -1,0 +1,248 @@
+{
+  "id": "mf_body_058",
+  "name": "Cello Torso",
+  "category": "body",
+  "description": "Varnished cello with strings and scroll shoulders.",
+  "tags": [
+    "body",
+    "cello",
+    "violin",
+    "music",
+    "string",
+    "wood",
+    "mf_body_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.24,
+        0.26,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.3
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.24,
+        0.26,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.3
+      ],
+      "accepts": [
+        "arms",
+        "legs",
+        "special"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.17,
+        -0.44,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.17,
+        -0.44,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        -0.36,
+        -0.1
+      ],
+      "rotation": [
+        -0.25,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.13,
+        0.24,
+        -0.1
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.13,
+        0.24,
+        -0.1
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        -0.0024,
+        -0.081
+      ],
+      "rotation": [
+        -1.3787,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        0.1193,
+        0.1171
+      ],
+      "rotation": [
+        1.4639,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "collar",
+      "position": [
+        0,
+        0.42,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "armor",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#9a4a1e",
+  "stats": {
+    "triangles": 19724,
+    "vertices": 9868,
+    "bounds": [
+      0.588,
+      1.004,
+      0.237
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

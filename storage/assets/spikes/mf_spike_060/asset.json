@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_060",
+  "name": "Tomato Pin Cushion",
+  "category": "spikes",
+  "description": "Colourful ball-headed sewing pins and a tomato.",
+  "tags": [
+    "spikes",
+    "sewing",
+    "pin",
+    "cushion",
+    "needle",
+    "funny",
+    "mf_spike_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8342a",
+  "stats": {
+    "triangles": 20244,
+    "vertices": 10124,
+    "bounds": [
+      0.331,
+      0.33,
+      0.479
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

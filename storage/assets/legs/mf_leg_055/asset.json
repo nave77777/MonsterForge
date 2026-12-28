@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_055",
+  "name": "Hippo Stump",
+  "category": "legs",
+  "description": "Barrel-thick leg with four blunt toes.",
+  "tags": [
+    "legs",
+    "hippo",
+    "stump",
+    "thick",
+    "river",
+    "mf_leg_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a78",
+  "stats": {
+    "triangles": 20840,
+    "vertices": 10422,
+    "bounds": [
+      0.339,
+      1.057,
+      0.365
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

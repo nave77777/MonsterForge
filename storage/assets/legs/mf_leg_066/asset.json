@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_066",
+  "name": "Mammoth Fur Pillar",
+  "category": "legs",
+  "description": "Matted wool hanging over broad ivory toenails.",
+  "tags": [
+    "legs",
+    "mammoth",
+    "wool",
+    "ice",
+    "age",
+    "fur",
+    "mf_leg_066"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a3a1e",
+  "stats": {
+    "triangles": 20068,
+    "vertices": 10018,
+    "bounds": [
+      0.396,
+      1.083,
+      0.421
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

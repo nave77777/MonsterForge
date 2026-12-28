@@ -1,0 +1,271 @@
+{
+  "id": "mf_head_128",
+  "name": "Jack-o'-Lantern Head",
+  "category": "head",
+  "description": "Carved pumpkin glowing from the inside.",
+  "tags": [
+    "head",
+    "pumpkin",
+    "halloween",
+    "lantern",
+    "carved",
+    "mf_head_128"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0372,
+        0.2566,
+        0.0515
+      ],
+      "rotation": [
+        1.5087,
+        -0.1089,
+        -0.3681
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0372,
+        0.2566,
+        0.0515
+      ],
+      "rotation": [
+        1.5087,
+        0.1089,
+        0.3681
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0013,
+        0.4297,
+        0.0098
+      ],
+      "rotation": [
+        0.0132,
+        0.0006,
+        0.0837
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0839,
+        0.3537,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.3161
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0839,
+        0.3537,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.3161
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1143,
+        0.3234,
+        -0.0612
+      ],
+      "rotation": [
+        1.2119,
+        0.4487,
+        -1.5197
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1143,
+        0.3234,
+        -0.0612
+      ],
+      "rotation": [
+        1.2119,
+        -0.4487,
+        1.5197
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.2359,
+        0.0528
+      ],
+      "rotation": [
+        1.4785,
+        0,
+        0
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.1781,
+        0.1525
+      ],
+      "rotation": [
+        1.628,
+        -0.0008,
+        -0.002
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        -0.0001,
+        0.3131,
+        0.141
+      ],
+      "rotation": [
+        0.9546,
+        0.0016,
+        -0.0056
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0001,
+        0.302,
+        -0.1487
+      ],
+      "rotation": [
+        -1.0809,
+        0.0045,
+        -0.0076
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e87a1a",
+  "stats": {
+    "triangles": 20392,
+    "vertices": 10198,
+    "bounds": [
+      0.376,
+      0.582,
+      0.364
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

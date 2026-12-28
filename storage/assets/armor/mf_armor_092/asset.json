@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_092",
+  "name": "Steam Engineer Helm",
+  "category": "armor",
+  "description": "Brass boiler cap with gauges, valves and a stack.",
+  "tags": [
+    "armor",
+    "steampunk",
+    "brass",
+    "gauge",
+    "steam",
+    "helmet",
+    "mf_armor_092"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#b0803a",
+  "stats": {
+    "triangles": 20640,
+    "vertices": 10310,
+    "bounds": [
+      0.425,
+      0.352,
+      0.393
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

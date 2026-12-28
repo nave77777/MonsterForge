@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_061",
+  "name": "Walrus Hole Ear",
+  "category": "ears",
+  "description": "Barely an ear: a pinhole in a roll of blubber.",
+  "tags": [
+    "ears",
+    "walrus",
+    "seal",
+    "hole",
+    "blubber",
+    "mf_ear_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a8806a",
+  "stats": {
+    "triangles": 21040,
+    "vertices": 10522,
+    "bounds": [
+      0.176,
+      0.076,
+      0.137
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

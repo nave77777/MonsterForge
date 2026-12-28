@@ -1,0 +1,45 @@
+{
+  "id": "mf_armor_106",
+  "name": "Beekeeper Veil Hat",
+  "category": "armor",
+  "description": "Straw hat, mesh veil and a few angry visitors.",
+  "tags": [
+    "armor",
+    "beekeeper",
+    "bee",
+    "veil",
+    "straw",
+    "hat",
+    "garden",
+    "mf_armor_106"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e0c078",
+  "stats": {
+    "triangles": 14700,
+    "vertices": 7370,
+    "bounds": [
+      0.513,
+      0.437,
+      0.513
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

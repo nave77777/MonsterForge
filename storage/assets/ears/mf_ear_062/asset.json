@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_062",
+  "name": "Crocodile Slit Ear",
+  "category": "ears",
+  "description": "Armoured lid closes over a narrow slit.",
+  "tags": [
+    "ears",
+    "crocodile",
+    "slit",
+    "reptile",
+    "lid",
+    "mf_ear_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a6a38",
+  "stats": {
+    "triangles": 20848,
+    "vertices": 10426,
+    "bounds": [
+      0.24,
+      0.098,
+      0.111
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

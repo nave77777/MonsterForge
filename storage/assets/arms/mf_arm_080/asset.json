@@ -1,0 +1,63 @@
+{
+  "id": "mf_arm_080",
+  "name": "Hydra Head Arm",
+  "category": "arms",
+  "description": "Hissing serpent heads split from a single scaled arm.",
+  "tags": [
+    "arms",
+    "hydra",
+    "serpent",
+    "heads",
+    "myth",
+    "venom",
+    "mf_arm_080"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.033,
+        -0.9666,
+        0.2002
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "scales",
+  "defaultColor": "#2e7a4e",
+  "stats": {
+    "triangles": 20128,
+    "vertices": 10060,
+    "bounds": [
+      0.647,
+      1.177,
+      0.505
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

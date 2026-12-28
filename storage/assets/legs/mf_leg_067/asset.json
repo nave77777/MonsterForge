@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_067",
+  "name": "Sock and Sandal",
+  "category": "legs",
+  "description": "The most feared footwear of all.",
+  "tags": [
+    "legs",
+    "sock",
+    "sandal",
+    "funny",
+    "dad",
+    "summer",
+    "mf_leg_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8a888",
+  "stats": {
+    "triangles": 20804,
+    "vertices": 10384,
+    "bounds": [
+      0.224,
+      1.038,
+      0.43
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

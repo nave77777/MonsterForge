@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_069",
+  "name": "Armoured Stiletto",
+  "category": "legs",
+  "description": "Needle heel, plated greave and gold trim.",
+  "tags": [
+    "legs",
+    "stiletto",
+    "heel",
+    "armour",
+    "greave",
+    "elegant",
+    "mf_leg_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a2a3a",
+  "stats": {
+    "triangles": 20808,
+    "vertices": 10406,
+    "bounds": [
+      0.2,
+      1.015,
+      0.426
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

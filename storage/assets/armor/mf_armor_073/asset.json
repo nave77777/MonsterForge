@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_073",
+  "name": "Hedge Knight Topiary Mail",
+  "category": "armor",
+  "description": "Clipped green hedge in the shape of a heart.",
+  "tags": [
+    "armor",
+    "hedge",
+    "topiary",
+    "leaf",
+    "garden",
+    "heart",
+    "mf_armor_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a7a2e",
+  "stats": {
+    "triangles": 12592,
+    "vertices": 6298,
+    "bounds": [
+      0.464,
+      0.479,
+      0.194
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

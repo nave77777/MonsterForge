@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_053",
+  "name": "Hammerhead Snout Bar",
+  "category": "nose",
+  "description": "Wide flat bar with a nostril at each end.",
+  "tags": [
+    "nose",
+    "hammerhead",
+    "shark",
+    "wide",
+    "sea",
+    "mf_nose_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#7a8a94",
+  "stats": {
+    "triangles": 21136,
+    "vertices": 10570,
+    "bounds": [
+      0.417,
+      0.16,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

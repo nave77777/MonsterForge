@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_061",
+  "name": "Grasshopper Spring Leg",
+  "category": "legs",
+  "description": "Folded jumping leg, spined along the shin.",
+  "tags": [
+    "legs",
+    "grasshopper",
+    "cricket",
+    "jump",
+    "insect",
+    "mf_leg_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "chitin",
+  "defaultColor": "#7ab03a",
+  "stats": {
+    "triangles": 20576,
+    "vertices": 10288,
+    "bounds": [
+      0.2,
+      1.112,
+      0.657
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

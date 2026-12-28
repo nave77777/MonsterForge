@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_072",
+  "name": "Stained Glass Rose Plate",
+  "category": "armor",
+  "description": "Leaded rose window worn as a breastplate.",
+  "tags": [
+    "armor",
+    "stained",
+    "glass",
+    "cathedral",
+    "rose",
+    "window",
+    "mf_armor_072"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2c32",
+  "stats": {
+    "triangles": 20884,
+    "vertices": 10444,
+    "bounds": [
+      0.449,
+      0.45,
+      0.114
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

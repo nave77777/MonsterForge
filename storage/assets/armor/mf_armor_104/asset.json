@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_104",
+  "name": "Beetle Wing Case Mantle",
+  "category": "armor",
+  "description": "Split emerald shell that opens down the spine.",
+  "tags": [
+    "armor",
+    "beetle",
+    "shell",
+    "emerald",
+    "insect",
+    "back",
+    "mf_armor_104"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "chitin",
+  "defaultColor": "#1e8a4a",
+  "stats": {
+    "triangles": 20444,
+    "vertices": 10224,
+    "bounds": [
+      0.482,
+      0.172,
+      0.726
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

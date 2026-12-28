@@ -1,0 +1,245 @@
+{
+  "id": "mf_body_042",
+  "name": "Giraffe Slope Body",
+  "category": "body",
+  "description": "High shoulders sliding down to low hips.",
+  "tags": [
+    "body",
+    "giraffe",
+    "tall",
+    "savanna",
+    "pattern",
+    "mf_body_042"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "neck",
+      "position": [
+        0,
+        0.42,
+        0.48
+      ],
+      "rotation": [
+        0.25,
+        0,
+        0
+      ],
+      "accepts": [
+        "head",
+        "special"
+      ]
+    },
+    {
+      "name": "arm_l",
+      "position": [
+        0.15,
+        -0.12,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_r"
+    },
+    {
+      "name": "arm_r",
+      "position": [
+        -0.15,
+        -0.12,
+        0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs",
+        "arms"
+      ],
+      "mirror": "arm_l"
+    },
+    {
+      "name": "leg_l",
+      "position": [
+        0.16,
+        -0.16,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_r"
+    },
+    {
+      "name": "leg_r",
+      "position": [
+        -0.16,
+        -0.16,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "legs"
+      ],
+      "mirror": "leg_l"
+    },
+    {
+      "name": "tail",
+      "position": [
+        0,
+        0.02,
+        -0.52
+      ],
+      "rotation": [
+        -0.15,
+        0,
+        0
+      ],
+      "accepts": [
+        "tail",
+        "special"
+      ]
+    },
+    {
+      "name": "wing_l",
+      "position": [
+        0.17,
+        0.2,
+        0.12
+      ],
+      "rotation": [
+        0,
+        -0.35,
+        0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_r"
+    },
+    {
+      "name": "wing_r",
+      "position": [
+        -0.17,
+        0.2,
+        0.12
+      ],
+      "rotation": [
+        0,
+        0.35,
+        -0.2
+      ],
+      "accepts": [
+        "wings",
+        "special"
+      ],
+      "mirror": "wing_l"
+    },
+    {
+      "name": "spine",
+      "label": "Spine",
+      "position": [
+        0,
+        0.225,
+        0.0051
+      ],
+      "rotation": [
+        -0.3761,
+        0,
+        0
+      ],
+      "accepts": [
+        "spikes",
+        "special",
+        "armor",
+        "accessories",
+        "fins",
+        "eyes",
+        "mouth"
+      ]
+    },
+    {
+      "name": "chest",
+      "label": "Chest",
+      "position": [
+        0,
+        0.0587,
+        0.4732
+      ],
+      "rotation": [
+        1.8955,
+        0,
+        0
+      ],
+      "accepts": [
+        "armor",
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "collar",
+      "position": [
+        0,
+        0.36,
+        0.45
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "armor",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e8c078",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10412,
+    "bounds": [
+      0.508,
+      0.738,
+      1.134
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

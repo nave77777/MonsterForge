@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_060",
+  "name": "Robot Vent Nose",
+  "category": "nose",
+  "description": "Louvred intake with a red status lamp.",
+  "tags": [
+    "nose",
+    "robot",
+    "vent",
+    "grille",
+    "machine",
+    "mf_nose_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a929e",
+  "stats": {
+    "triangles": 21148,
+    "vertices": 10576,
+    "bounds": [
+      0.127,
+      0.089,
+      0.14
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_092",
+  "name": "Thunderbolt Fence",
+  "category": "spikes",
+  "description": "Zigzag bolts of solid lightning.",
+  "tags": [
+    "spikes",
+    "lightning",
+    "bolt",
+    "thunder",
+    "storm",
+    "electric",
+    "mf_spike_092"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "glow",
+  "defaultColor": "#ffe040",
+  "stats": {
+    "triangles": 20328,
+    "vertices": 10166,
+    "bounds": [
+      0.139,
+      0.319,
+      0.499
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

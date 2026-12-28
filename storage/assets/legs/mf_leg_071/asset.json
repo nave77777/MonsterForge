@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_071",
+  "name": "Unicycle Leg",
+  "category": "legs",
+  "description": "Saddle post, spinning pedals and one big wheel.",
+  "tags": [
+    "legs",
+    "unicycle",
+    "wheel",
+    "circus",
+    "pedal",
+    "mf_leg_071"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8202e",
+  "stats": {
+    "triangles": 19332,
+    "vertices": 9652,
+    "bounds": [
+      0.34,
+      1.002,
+      0.515
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

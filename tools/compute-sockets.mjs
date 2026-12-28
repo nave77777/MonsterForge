@@ -197,6 +197,7 @@ for (const cat of fs.readdirSync(assets)) {
     if (!m.mount && FRONT.test(id)) m.mount = 'front';
     // The curved chest plates are sculpted round a small chest: enlarge them and hold them clear of the body.
     if (/^mf_armor_0(3[1-9]|4[0-8])$/.test(id)) { m.defaultScale = 1.35; m.anchor = [0, 0, -0.06]; }
+    if (/^mf_armor_0(5[7-9]|6\d|7[0-6])$/.test(id)) { m.defaultScale = 1.1; m.anchor = [0, 0, -0.06]; }
     for (const [re, names] of PREFERS) if (re.test(id)) m.prefers = names;
     m.license = 'CC-BY-4.0';
     count[cat] = (count[cat] ?? 0) + m.sockets.length;

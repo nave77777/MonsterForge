@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_061",
+  "name": "Ankylosaur Wrecker",
+  "category": "tail",
+  "description": "Interlocked bone rods ending in a boulder club.",
+  "tags": [
+    "tail",
+    "ankylosaur",
+    "club",
+    "dinosaur",
+    "bone",
+    "mf_tail_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.019,
+        -0.0461,
+        -1.1244
+      ],
+      "rotation": [
+        -1.55,
+        0.0481,
+        -0.0491
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#7a6a48",
+  "stats": {
+    "triangles": 20352,
+    "vertices": 10178,
+    "bounds": [
+      0.464,
+      0.374,
+      1.305
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

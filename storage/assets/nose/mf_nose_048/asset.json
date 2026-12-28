@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_048",
+  "name": "Horse Velvet Nose",
+  "category": "nose",
+  "description": "Long soft muzzle with flared nostrils.",
+  "tags": [
+    "nose",
+    "horse",
+    "muzzle",
+    "soft",
+    "velvet",
+    "mf_nose_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a4a3a",
+  "stats": {
+    "triangles": 20980,
+    "vertices": 10492,
+    "bounds": [
+      0.149,
+      0.25,
+      0.175
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

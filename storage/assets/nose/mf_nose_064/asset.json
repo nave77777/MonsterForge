@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_064",
+  "name": "Teapot Spout Nose",
+  "category": "nose",
+  "description": "Porcelain spout with painted roses and a drip.",
+  "tags": [
+    "nose",
+    "teapot",
+    "spout",
+    "porcelain",
+    "tea",
+    "mf_nose_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#f4f0ea",
+  "stats": {
+    "triangles": 20888,
+    "vertices": 10446,
+    "bounds": [
+      0.126,
+      0.29,
+      0.191
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_083",
+  "name": "Chimera Serpent Goat Tail",
+  "category": "tail",
+  "description": "Half snake, half goat beard, fully confused.",
+  "tags": [
+    "tail",
+    "chimera",
+    "snake",
+    "goat",
+    "myth",
+    "hybrid",
+    "mf_tail_083"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0968,
+        0.4804,
+        -0.9026
+      ],
+      "rotation": [
+        -1.641,
+        0.5802,
+        -0.5428
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#6a8a2a",
+  "stats": {
+    "triangles": 20548,
+    "vertices": 10274,
+    "bounds": [
+      0.234,
+      0.73,
+      1.035
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

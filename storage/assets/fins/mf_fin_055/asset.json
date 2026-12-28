@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_055",
+  "name": "Venetian Mask Plume",
+  "category": "fins",
+  "description": "Ostrich plumes bursting from a jewelled clasp.",
+  "tags": [
+    "fins",
+    "carnival",
+    "plume",
+    "ostrich",
+    "feather",
+    "jewel",
+    "mf_fin_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a2a9a",
+  "stats": {
+    "triangles": 18912,
+    "vertices": 9328,
+    "bounds": [
+      0.125,
+      0.324,
+      0.552
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

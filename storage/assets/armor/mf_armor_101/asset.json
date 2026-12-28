@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_101",
+  "name": "Oak Round Shield Back",
+  "category": "armor",
+  "description": "Painted round shield slung over the back.",
+  "tags": [
+    "armor",
+    "round",
+    "shield",
+    "viking",
+    "wood",
+    "back",
+    "mf_armor_101"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a5a30",
+  "stats": {
+    "triangles": 21432,
+    "vertices": 10718,
+    "bounds": [
+      0.519,
+      0.127,
+      0.519
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_068",
+  "name": "Seahorse Coil Tail",
+  "category": "tail",
+  "description": "Square-ringed tail gripping a blade of kelp.",
+  "tags": [
+    "tail",
+    "seahorse",
+    "coil",
+    "ring",
+    "sea",
+    "kelp",
+    "mf_tail_068"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.001,
+        -0.5897,
+        -0.3421
+      ],
+      "rotation": [
+        -2.8381,
+        0.0735,
+        -0.0112
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#e8b04a",
+  "stats": {
+    "triangles": 20844,
+    "vertices": 10422,
+    "bounds": [
+      0.358,
+      0.725,
+      0.58
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

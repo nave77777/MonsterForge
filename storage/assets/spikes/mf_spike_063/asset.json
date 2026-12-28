@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_063",
+  "name": "Carrot Patch",
+  "category": "spikes",
+  "description": "Upside-down carrots poking tips to the sky.",
+  "tags": [
+    "spikes",
+    "carrot",
+    "vegetable",
+    "garden",
+    "funny",
+    "mf_spike_063"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f07a1e",
+  "stats": {
+    "triangles": 19992,
+    "vertices": 9974,
+    "bounds": [
+      0.18,
+      0.298,
+      0.515
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

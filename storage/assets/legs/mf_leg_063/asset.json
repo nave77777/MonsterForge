@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_063",
+  "name": "Starfish Sucker Leg",
+  "category": "legs",
+  "description": "Bumpy orange ray lined with tube feet.",
+  "tags": [
+    "legs",
+    "starfish",
+    "tube",
+    "feet",
+    "sea",
+    "sucker",
+    "mf_leg_063"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e87a2e",
+  "stats": {
+    "triangles": 20628,
+    "vertices": 10316,
+    "bounds": [
+      0.262,
+      1.054,
+      0.512
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

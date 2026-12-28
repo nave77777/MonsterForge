@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_053",
+  "name": "Hammerhead Twin Keel",
+  "category": "fins",
+  "description": "Two raked fins joined by a flat bridge.",
+  "tags": [
+    "fins",
+    "hammerhead",
+    "shark",
+    "twin",
+    "keel",
+    "mf_fin_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#6a7a86",
+  "stats": {
+    "triangles": 20856,
+    "vertices": 10428,
+    "bounds": [
+      0.275,
+      0.28,
+      0.338
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

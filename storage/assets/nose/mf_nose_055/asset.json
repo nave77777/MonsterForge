@@ -1,0 +1,44 @@
+{
+  "id": "mf_nose_055",
+  "name": "Vulture Beak Nose",
+  "category": "nose",
+  "description": "Bare red skin and a flesh-tearing hook.",
+  "tags": [
+    "nose",
+    "vulture",
+    "beak",
+    "hook",
+    "bird",
+    "scavenger",
+    "mf_nose_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#e0d0b0",
+  "stats": {
+    "triangles": 21012,
+    "vertices": 10508,
+    "bounds": [
+      0.13,
+      0.226,
+      0.158
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

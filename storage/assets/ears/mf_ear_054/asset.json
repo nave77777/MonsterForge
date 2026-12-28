@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_054",
+  "name": "Cow Tag Ear",
+  "category": "ears",
+  "description": "Sideways leaf ear wearing a yellow farm tag.",
+  "tags": [
+    "ears",
+    "cow",
+    "farm",
+    "tag",
+    "yellow",
+    "mf_ear_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a3a2a",
+  "stats": {
+    "triangles": 19084,
+    "vertices": 9544,
+    "bounds": [
+      0.158,
+      0.31,
+      0.099
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

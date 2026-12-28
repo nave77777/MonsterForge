@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_152",
+  "name": "Ringed Planet Head",
+  "category": "head",
+  "description": "Banded gas giant wearing its rings as a hat brim.",
+  "tags": [
+    "head",
+    "planet",
+    "space",
+    "ring",
+    "saturn",
+    "moon",
+    "mf_head_152"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0755,
+        0.2417,
+        0.2084
+      ],
+      "rotation": [
+        1.1959,
+        0.0067,
+        -0.1739
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0755,
+        0.2417,
+        0.2084
+      ],
+      "rotation": [
+        1.1959,
+        -0.0067,
+        0.1739
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0001,
+        0.3744,
+        0.0097
+      ],
+      "rotation": [
+        0.0168,
+        0,
+        0.0035
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0831,
+        0.3454,
+        0
+      ],
+      "rotation": [
+        -0.0027,
+        0.0005,
+        -0.3627
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0831,
+        0.3454,
+        0
+      ],
+      "rotation": [
+        -0.0027,
+        -0.0005,
+        0.3627
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1029,
+        0.291,
+        -0.0587
+      ],
+      "rotation": [
+        1.2678,
+        0.4028,
+        -1.6565
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1029,
+        0.291,
+        -0.0587
+      ],
+      "rotation": [
+        1.2678,
+        -0.4028,
+        1.6565
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0002,
+        0.2191,
+        0.2273
+      ],
+      "rotation": [
+        1.6214,
+        0.0069,
+        0.0168
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.1597,
+        0.0839
+      ],
+      "rotation": [
+        1.6319,
+        0.0005,
+        0.0012
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0001,
+        0.2857,
+        0.1227
+      ],
+      "rotation": [
+        1.1708,
+        -0.0006,
+        0.0088
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0.0001,
+        0.2652,
+        -0.127
+      ],
+      "rotation": [
+        -1.2749,
+        -0.0052,
+        0.007
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#d8a868",
+  "stats": {
+    "triangles": 20536,
+    "vertices": 10250,
+    "bounds": [
+      0.487,
+      0.56,
+      0.477
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

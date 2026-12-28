@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_065",
+  "name": "Platypus Paddle Tail",
+  "category": "tail",
+  "description": "Broad flat furry rudder.",
+  "tags": [
+    "tail",
+    "platypus",
+    "paddle",
+    "flat",
+    "swim",
+    "mf_tail_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0186,
+        -0.0831,
+        -0.6549
+      ],
+      "rotation": [
+        -1.8257,
+        0.3823,
+        -0.2969
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a3222",
+  "stats": {
+    "triangles": 15962,
+    "vertices": 7983,
+    "bounds": [
+      0.331,
+      0.227,
+      0.787
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

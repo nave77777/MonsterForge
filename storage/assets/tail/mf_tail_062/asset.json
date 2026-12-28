@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_062",
+  "name": "Stegosaur Thagomizer",
+  "category": "tail",
+  "description": "Swinging tail armed with four great spikes.",
+  "tags": [
+    "tail",
+    "stegosaurus",
+    "spike",
+    "dinosaur",
+    "plates",
+    "mf_tail_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0025,
+        0.0071,
+        -1.1039
+      ],
+      "rotation": [
+        -1.2002,
+        0.0048,
+        -0.007
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a7a3a",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10410,
+    "bounds": [
+      0.589,
+      0.415,
+      1.273
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_060",
+  "name": "Leopard Gecko Fat Tail",
+  "category": "tail",
+  "description": "Swollen turnip tail storing a winter's snacks.",
+  "tags": [
+    "tail",
+    "gecko",
+    "leopard",
+    "fat",
+    "reptile",
+    "spotted",
+    "mf_tail_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0014,
+        0.0309,
+        -0.7088
+      ],
+      "rotation": [
+        -1.1949,
+        0.0247,
+        -0.0363
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#f0d060",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10330,
+    "bounds": [
+      0.29,
+      0.295,
+      0.828
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

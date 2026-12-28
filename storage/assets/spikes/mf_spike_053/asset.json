@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_053",
+  "name": "Railroad Spike Row",
+  "category": "spikes",
+  "description": "Rusted square spikes driven in at odd angles.",
+  "tags": [
+    "spikes",
+    "railroad",
+    "iron",
+    "rust",
+    "nail",
+    "industrial",
+    "mf_spike_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a4a2a",
+  "stats": {
+    "triangles": 19396,
+    "vertices": 9698,
+    "bounds": [
+      0.237,
+      0.239,
+      0.521
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "mf_arm_078",
+  "name": "Yeti Arm",
+  "category": "arms",
+  "description": "Shaggy white arm with blue leathery fingers.",
+  "tags": [
+    "arms",
+    "yeti",
+    "snow",
+    "ape",
+    "myth",
+    "shaggy",
+    "ice",
+    "mf_arm_078"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0145,
+        -1.0298,
+        0.1017
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#eef4f8",
+  "stats": {
+    "triangles": 17452,
+    "vertices": 8718,
+    "bounds": [
+      0.418,
+      1.263,
+      0.436
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

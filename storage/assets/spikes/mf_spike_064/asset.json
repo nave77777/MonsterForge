@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_064",
+  "name": "Tuning Fork Array",
+  "category": "spikes",
+  "description": "Steel forks humming in rising pitch.",
+  "tags": [
+    "spikes",
+    "music",
+    "tuning",
+    "fork",
+    "sound",
+    "steel",
+    "mf_spike_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8c0cc",
+  "stats": {
+    "triangles": 21064,
+    "vertices": 10534,
+    "bounds": [
+      0.08,
+      0.337,
+      0.5
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

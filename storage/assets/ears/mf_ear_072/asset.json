@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_072",
+  "name": "Tentacle Curl Ear",
+  "category": "ears",
+  "description": "Two small tentacles curled into an ear shape.",
+  "tags": [
+    "ears",
+    "tentacle",
+    "curl",
+    "sucker",
+    "sea",
+    "mf_ear_072"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#7a3a8a",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10328,
+    "bounds": [
+      0.195,
+      0.298,
+      0.11
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

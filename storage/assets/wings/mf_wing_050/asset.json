@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_050",
+  "name": "Flying Squirrel Patagium",
+  "category": "wings",
+  "description": "Furry skin flap ending in a little paw.",
+  "tags": [
+    "wings",
+    "squirrel",
+    "glide",
+    "fur",
+    "flap",
+    "mf_wing_050"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a7a6a",
+  "stats": {
+    "triangles": 14760,
+    "vertices": 7382,
+    "bounds": [
+      0.804,
+      0.767,
+      0.139
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

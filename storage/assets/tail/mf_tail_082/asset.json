@@ -1,0 +1,68 @@
+{
+  "id": "mf_tail_082",
+  "name": "Leviathan Reef Tail",
+  "category": "tail",
+  "description": "Barnacled sea-serpent tail with a shredded fluke.",
+  "tags": [
+    "tail",
+    "leviathan",
+    "sea",
+    "serpent",
+    "myth",
+    "abyss",
+    "barnacle",
+    "mf_tail_082"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0018,
+        0.3383,
+        -1.3806
+      ],
+      "rotation": [
+        -0.5737,
+        0.0037,
+        -0.0124
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#1e4a5a",
+  "stats": {
+    "triangles": 20452,
+    "vertices": 10228,
+    "bounds": [
+      0.358,
+      0.637,
+      1.559
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

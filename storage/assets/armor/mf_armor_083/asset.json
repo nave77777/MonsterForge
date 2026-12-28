@@ -1,0 +1,42 @@
+{
+  "id": "mf_armor_083",
+  "name": "Exhaust Pipe Pauldron",
+  "category": "armor",
+  "description": "Engine block shoulder belching from three pipes.",
+  "tags": [
+    "armor",
+    "engine",
+    "exhaust",
+    "pipe",
+    "punk",
+    "machine",
+    "mf_armor_083"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "front",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a4a2a",
+  "stats": {
+    "triangles": 20636,
+    "vertices": 10308,
+    "bounds": [
+      0.242,
+      0.361,
+      0.164
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

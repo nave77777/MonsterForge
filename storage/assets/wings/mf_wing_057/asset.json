@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_057",
+  "name": "Fern Frond Wing",
+  "category": "wings",
+  "description": "Arching fronds laced with curled fiddleheads.",
+  "tags": [
+    "wings",
+    "fern",
+    "frond",
+    "plant",
+    "jungle",
+    "leaf",
+    "mf_wing_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a8a3a",
+  "stats": {
+    "triangles": 20460,
+    "vertices": 10180,
+    "bounds": [
+      0.935,
+      0.967,
+      0.088
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

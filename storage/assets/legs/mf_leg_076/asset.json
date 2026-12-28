@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_076",
+  "name": "Mushroom Stalk Leg",
+  "category": "legs",
+  "description": "Springy toadstool stem planted cap-down.",
+  "tags": [
+    "legs",
+    "mushroom",
+    "toadstool",
+    "forest",
+    "spotted",
+    "mf_leg_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0e4d0",
+  "stats": {
+    "triangles": 20508,
+    "vertices": 10256,
+    "bounds": [
+      0.446,
+      0.994,
+      0.45
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

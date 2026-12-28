@@ -1,0 +1,63 @@
+{
+  "id": "mf_arm_057",
+  "name": "Aye-Aye Finger Arm",
+  "category": "arms",
+  "description": "Wiry arm ending in one grotesquely long finger.",
+  "tags": [
+    "arms",
+    "aye-aye",
+    "lemur",
+    "long",
+    "finger",
+    "creepy",
+    "mf_arm_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0195,
+        -1.1528,
+        0.0802
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a3230",
+  "stats": {
+    "triangles": 21488,
+    "vertices": 10746,
+    "bounds": [
+      0.187,
+      1.334,
+      0.262
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

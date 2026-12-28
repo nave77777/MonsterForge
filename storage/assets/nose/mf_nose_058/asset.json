@@ -1,0 +1,43 @@
+{
+  "id": "mf_nose_058",
+  "name": "Elephant Seal Bulge",
+  "category": "nose",
+  "description": "Inflated trunk sagging over the lips.",
+  "tags": [
+    "nose",
+    "elephant",
+    "seal",
+    "bulge",
+    "blubber",
+    "mf_nose_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a7468",
+  "stats": {
+    "triangles": 20852,
+    "vertices": 10426,
+    "bounds": [
+      0.151,
+      0.183,
+      0.24
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

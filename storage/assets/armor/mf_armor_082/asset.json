@@ -1,0 +1,42 @@
+{
+  "id": "mf_armor_082",
+  "name": "Log Stump Pauldron",
+  "category": "armor",
+  "description": "Hollow log with rings, moss and a peeping owl.",
+  "tags": [
+    "armor",
+    "log",
+    "wood",
+    "stump",
+    "owl",
+    "forest",
+    "mf_armor_082"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "front",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a5a3a",
+  "stats": {
+    "triangles": 20152,
+    "vertices": 10080,
+    "bounds": [
+      0.209,
+      0.256,
+      0.192
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

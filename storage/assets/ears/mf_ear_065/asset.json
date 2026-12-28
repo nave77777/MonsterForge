@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_065",
+  "name": "Rolled Newspaper Ear",
+  "category": "ears",
+  "description": "Yesterday's news rolled into an ear trumpet.",
+  "tags": [
+    "ears",
+    "newspaper",
+    "paper",
+    "roll",
+    "listen",
+    "mf_ear_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e8e4d8",
+  "stats": {
+    "triangles": 20832,
+    "vertices": 10416,
+    "bounds": [
+      0.173,
+      0.302,
+      0.189
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

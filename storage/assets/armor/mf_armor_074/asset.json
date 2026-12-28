@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_074",
+  "name": "Vault Door Breastplate",
+  "category": "armor",
+  "description": "Bank-grade steel with a spoked wheel and bolts.",
+  "tags": [
+    "armor",
+    "vault",
+    "safe",
+    "bank",
+    "lock",
+    "steel",
+    "mf_armor_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a929c",
+  "stats": {
+    "triangles": 20588,
+    "vertices": 10286,
+    "bounds": [
+      0.5,
+      0.42,
+      0.199
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

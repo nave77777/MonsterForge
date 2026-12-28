@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_067",
+  "name": "Ship Porthole Ear",
+  "category": "ears",
+  "description": "Riveted brass porthole with a curious fish.",
+  "tags": [
+    "ears",
+    "porthole",
+    "ship",
+    "fish",
+    "sea",
+    "brass",
+    "mf_ear_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8963a",
+  "stats": {
+    "triangles": 21060,
+    "vertices": 10530,
+    "bounds": [
+      0.223,
+      0.251,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

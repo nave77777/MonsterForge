@@ -1,4 +1,4 @@
-"""The 950-asset MonsterForge catalog, assembled from the per-category modules."""
+"""The 1,368-asset MonsterForge catalog, assembled from the per-category modules."""
 import importlib
 
 ALL = []

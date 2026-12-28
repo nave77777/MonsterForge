@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_098",
+  "name": "Paper Party Crown",
+  "category": "armor",
+  "description": "Torn tissue crown out of a holiday cracker.",
+  "tags": [
+    "armor",
+    "party",
+    "paper",
+    "crown",
+    "holiday",
+    "funny",
+    "mf_armor_098"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e84a6a",
+  "stats": {
+    "triangles": 20272,
+    "vertices": 10118,
+    "bounds": [
+      0.387,
+      0.309,
+      0.377
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

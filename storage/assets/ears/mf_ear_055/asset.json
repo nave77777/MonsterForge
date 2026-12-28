@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_055",
+  "name": "Hippo Button Ear",
+  "category": "ears",
+  "description": "Comically small tube ear for a huge skull.",
+  "tags": [
+    "ears",
+    "hippo",
+    "small",
+    "tube",
+    "cute",
+    "mf_ear_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#8a6a78",
+  "stats": {
+    "triangles": 21016,
+    "vertices": 10510,
+    "bounds": [
+      0.1,
+      0.165,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

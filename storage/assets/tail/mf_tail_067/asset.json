@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_067",
+  "name": "Thresher Whip Tail",
+  "category": "tail",
+  "description": "Scythe-like shark lobe longer than the body.",
+  "tags": [
+    "tail",
+    "thresher",
+    "shark",
+    "scythe",
+    "whip",
+    "sea",
+    "mf_tail_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0017,
+        0.7189,
+        -1.2497
+      ],
+      "rotation": [
+        -1.1315,
+        -0.0041,
+        0.0064
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#4a6078",
+  "stats": {
+    "triangles": 23664,
+    "vertices": 11834,
+    "bounds": [
+      0.22,
+      0.908,
+      1.405
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

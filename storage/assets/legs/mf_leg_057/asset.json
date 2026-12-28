@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_057",
+  "name": "Camel Sand Pad",
+  "category": "legs",
+  "description": "Knobby-kneed leg on a broad two-toed cushion.",
+  "tags": [
+    "legs",
+    "camel",
+    "desert",
+    "sand",
+    "knee",
+    "mf_leg_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c89a62",
+  "stats": {
+    "triangles": 19612,
+    "vertices": 9806,
+    "bounds": [
+      0.243,
+      1.021,
+      0.309
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

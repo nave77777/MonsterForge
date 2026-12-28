@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_059",
+  "name": "Owl Horn Tuft Ear",
+  "category": "ears",
+  "description": "Stiff barred feathers forming a stern horn.",
+  "tags": [
+    "ears",
+    "owl",
+    "horned",
+    "tuft",
+    "feather",
+    "night",
+    "mf_ear_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#7a5634",
+  "stats": {
+    "triangles": 20780,
+    "vertices": 10392,
+    "bounds": [
+      0.192,
+      0.306,
+      0.1
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

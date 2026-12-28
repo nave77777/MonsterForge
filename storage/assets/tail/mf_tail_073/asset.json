@@ -1,0 +1,68 @@
+{
+  "id": "mf_tail_073",
+  "name": "Tin Can Trail",
+  "category": "tail",
+  "description": "Clattering cans tied on for a wedding getaway.",
+  "tags": [
+    "tail",
+    "tin",
+    "can",
+    "string",
+    "wedding",
+    "noisy",
+    "funny",
+    "mf_tail_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.0746,
+        -0.3538,
+        -0.9744
+      ],
+      "rotation": [
+        -2.2039,
+        0.226,
+        -0.1148
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8c0ca",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10410,
+    "bounds": [
+      0.744,
+      0.453,
+      1.067
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

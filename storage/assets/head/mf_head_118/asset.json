@@ -1,0 +1,271 @@
+{
+  "id": "mf_head_118",
+  "name": "Gargoyle Head",
+  "category": "head",
+  "description": "Weathered cathedral grotesque sticking out its tongue.",
+  "tags": [
+    "head",
+    "gargoyle",
+    "stone",
+    "cathedral",
+    "gothic",
+    "mf_head_118"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0382,
+        0.2896,
+        0.0581
+      ],
+      "rotation": [
+        1.3702,
+        -0.0439,
+        -0.3102
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0382,
+        0.2896,
+        0.0581
+      ],
+      "rotation": [
+        1.3702,
+        0.0439,
+        0.3102
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0,
+        0.368,
+        0.0094
+      ],
+      "rotation": [
+        0.0385,
+        0,
+        0.0023
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0911,
+        0.4241,
+        -0.0012
+      ],
+      "rotation": [
+        0.0815,
+        -0.0118,
+        -0.2878
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0911,
+        0.4241,
+        -0.0012
+      ],
+      "rotation": [
+        0.0815,
+        0.0118,
+        0.2878
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.0634,
+        0.3361,
+        -0.0541
+      ],
+      "rotation": [
+        1.2887,
+        0.4235,
+        -1.7029
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.0634,
+        0.3361,
+        -0.0541
+      ],
+      "rotation": [
+        1.2887,
+        -0.4235,
+        1.7029
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0001,
+        0.1556,
+        0.2035
+      ],
+      "rotation": [
+        1.345,
+        0.0013,
+        0.0119
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0.0011,
+        0.0983,
+        0.2052
+      ],
+      "rotation": [
+        1.5701,
+        0.0191,
+        0.0547
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0004,
+        0.3425,
+        0.0648
+      ],
+      "rotation": [
+        0.9518,
+        -0.0089,
+        0.0308
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0006,
+        0.3147,
+        -0.1111
+      ],
+      "rotation": [
+        -1.0901,
+        0.0281,
+        -0.0464
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8c8a",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10410,
+    "bounds": [
+      0.531,
+      0.607,
+      0.369
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

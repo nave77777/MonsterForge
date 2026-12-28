@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_069",
+  "name": "Stained Glass Ear",
+  "category": "ears",
+  "description": "Leaded pane shaped like a teardrop.",
+  "tags": [
+    "ears",
+    "stained",
+    "glass",
+    "window",
+    "teardrop",
+    "colour",
+    "mf_ear_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#2c2e36",
+  "stats": {
+    "triangles": 20896,
+    "vertices": 10450,
+    "bounds": [
+      0.2,
+      0.36,
+      0.09
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

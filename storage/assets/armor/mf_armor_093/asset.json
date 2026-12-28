@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_093",
+  "name": "Hoplite Bronze Helm",
+  "category": "armor",
+  "description": "Cheek guards, long nasal and a tall side crest.",
+  "tags": [
+    "armor",
+    "hoplite",
+    "greek",
+    "ancient",
+    "bronze",
+    "crest",
+    "mf_armor_093"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c08a40",
+  "stats": {
+    "triangles": 21428,
+    "vertices": 10710,
+    "bounds": [
+      0.32,
+      0.558,
+      0.464
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

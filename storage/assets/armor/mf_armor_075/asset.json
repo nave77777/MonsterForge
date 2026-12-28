@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_075",
+  "name": "Sunburst Aztec Pectoral",
+  "category": "armor",
+  "description": "Turquoise sun disc with stepped gold rays.",
+  "tags": [
+    "armor",
+    "aztec",
+    "sun",
+    "turquoise",
+    "gold",
+    "temple",
+    "mf_armor_075"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#d8a02e",
+  "stats": {
+    "triangles": 20500,
+    "vertices": 10252,
+    "bounds": [
+      0.462,
+      0.462,
+      0.168
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

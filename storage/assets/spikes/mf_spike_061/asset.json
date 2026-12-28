@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_061",
+  "name": "Marlin Fin Rays",
+  "category": "spikes",
+  "description": "Bare fin rays with shreds of blue membrane.",
+  "tags": [
+    "spikes",
+    "fin",
+    "ray",
+    "fish",
+    "marlin",
+    "torn",
+    "mf_spike_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#2a4a8a",
+  "stats": {
+    "triangles": 20328,
+    "vertices": 10148,
+    "bounds": [
+      0.071,
+      0.374,
+      0.543
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

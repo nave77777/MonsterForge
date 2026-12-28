@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_096",
+  "name": "Grand Piano Keys",
+  "category": "spikes",
+  "description": "Ivory and ebony keys flipped up like teeth.",
+  "tags": [
+    "spikes",
+    "piano",
+    "key",
+    "music",
+    "black",
+    "white",
+    "mf_spike_096"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#f4f0e4",
+  "stats": {
+    "triangles": 20960,
+    "vertices": 10482,
+    "bounds": [
+      0.132,
+      0.267,
+      0.5
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

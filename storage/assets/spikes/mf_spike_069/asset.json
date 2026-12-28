@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_069",
+  "name": "Ruined Column Row",
+  "category": "spikes",
+  "description": "Broken marble pillars from a lost temple.",
+  "tags": [
+    "spikes",
+    "column",
+    "marble",
+    "temple",
+    "ruin",
+    "greek",
+    "mf_spike_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#e8e4da",
+  "stats": {
+    "triangles": 19764,
+    "vertices": 9884,
+    "bounds": [
+      0.149,
+      0.313,
+      0.537
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

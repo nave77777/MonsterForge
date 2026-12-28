@@ -1,0 +1,64 @@
+{
+  "id": "mf_arm_065",
+  "name": "Fishing Rod Arm",
+  "category": "arms",
+  "description": "Bamboo rod with reel, line and a caught boot.",
+  "tags": [
+    "arms",
+    "fishing",
+    "rod",
+    "reel",
+    "hook",
+    "boot",
+    "funny",
+    "mf_arm_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0001,
+        -1.1216,
+        0.2309
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#c8a060",
+  "stats": {
+    "triangles": 19364,
+    "vertices": 9684,
+    "bounds": [
+      0.168,
+      1.261,
+      0.414
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

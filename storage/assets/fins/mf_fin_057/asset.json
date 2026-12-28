@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_057",
+  "name": "Medieval Portcullis Crest",
+  "category": "fins",
+  "description": "Spiked iron gate lowered along the spine.",
+  "tags": [
+    "fins",
+    "gate",
+    "portcullis",
+    "castle",
+    "iron",
+    "spike",
+    "mf_fin_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a4a50",
+  "stats": {
+    "triangles": 20740,
+    "vertices": 10332,
+    "bounds": [
+      0.104,
+      0.355,
+      0.546
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

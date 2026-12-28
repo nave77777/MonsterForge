@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_048",
+  "name": "Betta Crown Fin",
+  "category": "fins",
+  "description": "Spiky crowntail rays in royal purple.",
+  "tags": [
+    "fins",
+    "betta",
+    "crowntail",
+    "fighting",
+    "fish",
+    "purple",
+    "mf_fin_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#5a2ab0",
+  "stats": {
+    "triangles": 20952,
+    "vertices": 10466,
+    "bounds": [
+      0.08,
+      0.396,
+      0.65
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

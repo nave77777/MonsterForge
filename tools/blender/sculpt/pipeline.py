@@ -70,9 +70,9 @@ def scene():
     scn = bpy.data.scenes.get(SCENE) or bpy.data.scenes.new(SCENE)
     scn.unit_settings.system = "METRIC"
     scn.render.engine = "BLENDER_EEVEE"
-    scn.render.resolution_x = scn.render.resolution_y = 900
+    scn.render.resolution_x = scn.render.resolution_y = 450
     try:
-        scn.eevee.taa_render_samples = 24
+        scn.eevee.taa_render_samples = 12
     except Exception:
         pass
     scn.view_settings.view_transform = "AgX"

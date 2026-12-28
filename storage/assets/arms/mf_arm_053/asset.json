@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_053",
+  "name": "Bear Mauler Arm",
+  "category": "arms",
+  "description": "Massive furred foreleg with long digging claws.",
+  "tags": [
+    "arms",
+    "bear",
+    "paw",
+    "claw",
+    "heavy",
+    "mf_arm_053"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0001,
+        -0.8723,
+        0.1167
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a3a26",
+  "stats": {
+    "triangles": 18404,
+    "vertices": 9204,
+    "bounds": [
+      0.302,
+      1.097,
+      0.469
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

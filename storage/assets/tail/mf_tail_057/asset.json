@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_057",
+  "name": "Cow Tassel Tail",
+  "category": "tail",
+  "description": "Bare whip with a messy fly-swatting tuft.",
+  "tags": [
+    "tail",
+    "cow",
+    "tassel",
+    "farm",
+    "fly",
+    "mf_tail_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0148,
+        -0.899,
+        -0.3809
+      ],
+      "rotation": [
+        -2.0479,
+        -1.1223,
+        0.731
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8c0a8",
+  "stats": {
+    "triangles": 21028,
+    "vertices": 10516,
+    "bounds": [
+      0.149,
+      1.009,
+      0.485
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

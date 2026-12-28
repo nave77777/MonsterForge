@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_065",
+  "name": "Ruined Bridge Crest",
+  "category": "fins",
+  "description": "Crumbling stone arches overgrown with ivy.",
+  "tags": [
+    "fins",
+    "stone",
+    "bridge",
+    "arch",
+    "ruin",
+    "ivy",
+    "mf_fin_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8a80",
+  "stats": {
+    "triangles": 20824,
+    "vertices": 10404,
+    "bounds": [
+      0.123,
+      0.26,
+      0.528
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

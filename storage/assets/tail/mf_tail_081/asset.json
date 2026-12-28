@@ -1,0 +1,68 @@
+{
+  "id": "mf_tail_081",
+  "name": "Nine-Tailed Spirit Plume",
+  "category": "tail",
+  "description": "Fan of spirit-fox brushes tipped with foxfire.",
+  "tags": [
+    "tail",
+    "fox",
+    "spirit",
+    "nine",
+    "tails",
+    "myth",
+    "foxfire",
+    "mf_tail_081"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0.7154,
+        0.3785,
+        -0.4835
+      ],
+      "rotation": [
+        0.2068,
+        -0.0872,
+        -0.7961
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f8f4f0",
+  "stats": {
+    "triangles": 20688,
+    "vertices": 10344,
+    "bounds": [
+      1.701,
+      0.953,
+      0.64
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

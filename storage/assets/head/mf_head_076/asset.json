@@ -1,0 +1,147 @@
+{
+  "id": "mf_head_076",
+  "name": "Garden Snail Head",
+  "category": "head",
+  "description": "Slow soft face with four tentacles.",
+  "tags": [
+    "head",
+    "snail",
+    "slug",
+    "garden",
+    "slow",
+    "mf_head_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.1044,
+        0.512,
+        0.1508
+      ],
+      "rotation": [
+        1.4527,
+        -0.1086,
+        -0.4541
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.1044,
+        0.512,
+        0.1508
+      ],
+      "rotation": [
+        1.4527,
+        0.1086,
+        0.4541
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        -0.0001,
+        0.2965,
+        0.0115
+      ],
+      "rotation": [
+        -0.098,
+        0.0004,
+        -0.0075
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.013,
+        0.2917,
+        0.0013
+      ],
+      "rotation": [
+        -0.0887,
+        0.0124,
+        -0.2777
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.013,
+        0.2917,
+        0.0013
+      ],
+      "rotation": [
+        -0.0887,
+        -0.0124,
+        0.2777
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#b89868",
+  "stats": {
+    "triangles": 20852,
+    "vertices": 10428,
+    "bounds": [
+      0.305,
+      0.691,
+      0.434
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

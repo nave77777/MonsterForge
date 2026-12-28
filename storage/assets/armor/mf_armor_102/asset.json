@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_102",
+  "name": "Standing Stone Backplate",
+  "category": "armor",
+  "description": "Row of mossy standing stones on armoured hide.",
+  "tags": [
+    "armor",
+    "stone",
+    "slab",
+    "moss",
+    "dorsal",
+    "back",
+    "mf_armor_102"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#7a7a72",
+  "stats": {
+    "triangles": 20788,
+    "vertices": 10396,
+    "bounds": [
+      0.261,
+      0.314,
+      0.562
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

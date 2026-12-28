@@ -1,0 +1,63 @@
+{
+  "id": "mf_arm_062",
+  "name": "Plague Bandage Arm",
+  "category": "arms",
+  "description": "Sleeved arm holding a smoking lantern censer.",
+  "tags": [
+    "arms",
+    "plague",
+    "doctor",
+    "censer",
+    "smoke",
+    "gothic",
+    "mf_arm_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0012,
+        -1.1424,
+        0.1099
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2a2622",
+  "stats": {
+    "triangles": 20732,
+    "vertices": 10366,
+    "bounds": [
+      0.372,
+      1.374,
+      0.361
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

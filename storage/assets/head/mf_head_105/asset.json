@@ -1,0 +1,271 @@
+{
+  "id": "mf_head_105",
+  "name": "Minotaur Head",
+  "category": "head",
+  "description": "Labyrinth bull with a nose ring and forward horns.",
+  "tags": [
+    "head",
+    "minotaur",
+    "bull",
+    "myth",
+    "labyrinth",
+    "mf_head_105"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0546,
+        0.3165,
+        0.075
+      ],
+      "rotation": [
+        1.4156,
+        -0.0902,
+        -0.4564
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0546,
+        0.3165,
+        0.075
+      ],
+      "rotation": [
+        1.4156,
+        0.0902,
+        0.4564
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0002,
+        0.405,
+        0.0126
+      ],
+      "rotation": [
+        -0.1714,
+        -0.0012,
+        0.0138
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0772,
+        0.3909,
+        -0.0004
+      ],
+      "rotation": [
+        0.0244,
+        -0.0028,
+        -0.2296
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0772,
+        0.3909,
+        -0.0004
+      ],
+      "rotation": [
+        0.0244,
+        0.0028,
+        0.2296
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1454,
+        0.3884,
+        -0.0598
+      ],
+      "rotation": [
+        1.4114,
+        0.5577,
+        -1.8972
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1454,
+        0.3884,
+        -0.0598
+      ],
+      "rotation": [
+        1.4114,
+        -0.5577,
+        1.8972
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0001,
+        0.1826,
+        0.2554
+      ],
+      "rotation": [
+        1.5717,
+        0.0031,
+        0.0088
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0001,
+        0.1267,
+        0.1622
+      ],
+      "rotation": [
+        1.7792,
+        -0.0018,
+        -0.0029
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0,
+        0.3685,
+        0.1144
+      ],
+      "rotation": [
+        0.9997,
+        0.0004,
+        -0.0017
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0.0043,
+        0.347,
+        -0.1195
+      ],
+      "rotation": [
+        -1.2219,
+        -0.2672,
+        0.3792
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a2c20",
+  "stats": {
+    "triangles": 18928,
+    "vertices": 9464,
+    "bounds": [
+      0.61,
+      0.706,
+      0.467
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

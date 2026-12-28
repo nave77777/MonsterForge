@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_070",
+  "name": "Silk Folding Fan Wing",
+  "category": "wings",
+  "description": "Festival fan of folded paper and red silk.",
+  "tags": [
+    "wings",
+    "folding",
+    "fan",
+    "paper",
+    "silk",
+    "festival",
+    "mf_wing_070"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d8262e",
+  "stats": {
+    "triangles": 16996,
+    "vertices": 8302,
+    "bounds": [
+      0.82,
+      1.395,
+      0.085
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

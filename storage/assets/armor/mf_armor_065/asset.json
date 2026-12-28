@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_065",
+  "name": "Reactor Core Harness",
+  "category": "armor",
+  "description": "Glowing power core held by hazard-striped struts.",
+  "tags": [
+    "armor",
+    "reactor",
+    "energy",
+    "core",
+    "scifi",
+    "glow",
+    "mf_armor_065"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#4a5058",
+  "stats": {
+    "triangles": 20344,
+    "vertices": 10150,
+    "bounds": [
+      0.44,
+      0.44,
+      0.186
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

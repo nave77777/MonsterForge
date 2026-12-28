@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_153",
+  "name": "Disco Ball Head",
+  "category": "head",
+  "description": "Mirror-tiled party orb that never stops spinning.",
+  "tags": [
+    "head",
+    "disco",
+    "mirror",
+    "party",
+    "ball",
+    "dance",
+    "mf_head_153"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0573,
+        0.2791,
+        0.121
+      ],
+      "rotation": [
+        1.4506,
+        -0.0675,
+        -0.2975
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0573,
+        0.2791,
+        0.121
+      ],
+      "rotation": [
+        1.4506,
+        0.0675,
+        0.2975
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        -0.0001,
+        0.417,
+        0.0089
+      ],
+      "rotation": [
+        0.0727,
+        -0.0002,
+        -0.0063
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0751,
+        0.3678,
+        -0.0001
+      ],
+      "rotation": [
+        0.0048,
+        -0.0009,
+        -0.3769
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0751,
+        0.3678,
+        -0.0001
+      ],
+      "rotation": [
+        0.0048,
+        0.0009,
+        0.3769
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.094,
+        0.3311,
+        -0.0594
+      ],
+      "rotation": [
+        1.2026,
+        0.4555,
+        -1.4993
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.094,
+        0.3311,
+        -0.0594
+      ],
+      "rotation": [
+        1.2026,
+        -0.4555,
+        1.4993
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.2463,
+        0.1375
+      ],
+      "rotation": [
+        1.3976,
+        0,
+        0
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.1904,
+        0.1214
+      ],
+      "rotation": [
+        1.6711,
+        0.0005,
+        0.0011
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0003,
+        0.3308,
+        0.1167
+      ],
+      "rotation": [
+        1.2145,
+        -0.0005,
+        0.0261
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0,
+        0.3085,
+        -0.1298
+      ],
+      "rotation": [
+        -1.0821,
+        0,
+        0
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8d4e8",
+  "stats": {
+    "triangles": 18640,
+    "vertices": 9320,
+    "bounds": [
+      0.307,
+      0.572,
+      0.307
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

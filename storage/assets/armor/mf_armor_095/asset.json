@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_095",
+  "name": "Viking Spectacle Helm",
+  "category": "armor",
+  "description": "Iron cap with ringed eye guards and mail curtain.",
+  "tags": [
+    "armor",
+    "viking",
+    "norse",
+    "helmet",
+    "raider",
+    "mail",
+    "mf_armor_095"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#7a8088",
+  "stats": {
+    "triangles": 19768,
+    "vertices": 9796,
+    "bounds": [
+      0.379,
+      0.44,
+      0.424
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

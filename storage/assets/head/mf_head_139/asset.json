@@ -1,0 +1,226 @@
+{
+  "id": "mf_head_139",
+  "name": "Sunflower Head",
+  "category": "head",
+  "description": "Cheerful bloom that always turns to the light.",
+  "tags": [
+    "head",
+    "sunflower",
+    "flower",
+    "plant",
+    "garden",
+    "sun",
+    "mf_head_139"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0299,
+        0.3023,
+        0.0117
+      ],
+      "rotation": [
+        1.312,
+        -0.0379,
+        -0.4526
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0299,
+        0.3023,
+        0.0117
+      ],
+      "rotation": [
+        1.312,
+        0.0379,
+        0.4526
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0005,
+        0.5124,
+        0.0101
+      ],
+      "rotation": [
+        -0.0058,
+        -0.0001,
+        0.0315
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0854,
+        0.4343,
+        0.0002
+      ],
+      "rotation": [
+        -0.0147,
+        0.0042,
+        -0.556
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0854,
+        0.4343,
+        0.0002
+      ],
+      "rotation": [
+        -0.0147,
+        -0.0042,
+        0.556
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0002,
+        0.2767,
+        0.0404
+      ],
+      "rotation": [
+        1.3891,
+        0.0024,
+        0.0156
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0002,
+        0.2193,
+        0.0259
+      ],
+      "rotation": [
+        1.5894,
+        -0.003,
+        -0.008
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0,
+        0.3601,
+        0.0321
+      ],
+      "rotation": [
+        1.2309,
+        0,
+        0.0016
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0.0005,
+        0.2983,
+        -0.0449
+      ],
+      "rotation": [
+        -0.9946,
+        -0.0235,
+        0.0433
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a9a34",
+  "stats": {
+    "triangles": 18772,
+    "vertices": 9348,
+    "bounds": [
+      0.494,
+      0.597,
+      0.145
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

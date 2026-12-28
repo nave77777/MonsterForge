@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_068",
+  "name": "Dreadnought Tank Plate",
+  "category": "armor",
+  "description": "Riveted hull front with a hatch and gun port.",
+  "tags": [
+    "armor",
+    "tank",
+    "war",
+    "military",
+    "hull",
+    "heavy",
+    "mf_armor_068"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#5a6648",
+  "stats": {
+    "triangles": 17964,
+    "vertices": 8980,
+    "bounds": [
+      0.4,
+      0.43,
+      0.325
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

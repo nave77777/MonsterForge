@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_086",
+  "name": "Corkscrew Vine Tendrils",
+  "category": "spikes",
+  "description": "Springy green coils reaching for the light.",
+  "tags": [
+    "spikes",
+    "vine",
+    "tendril",
+    "coil",
+    "plant",
+    "spring",
+    "mf_spike_086"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6ab03a",
+  "stats": {
+    "triangles": 20576,
+    "vertices": 10284,
+    "bounds": [
+      0.216,
+      0.321,
+      0.475
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

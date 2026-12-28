@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_074",
+  "name": "Scarecrow Straw Leg",
+  "category": "legs",
+  "description": "Patched trouser leg stuffed with straw.",
+  "tags": [
+    "legs",
+    "scarecrow",
+    "straw",
+    "patch",
+    "farm",
+    "autumn",
+    "mf_leg_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#3a5a8a",
+  "stats": {
+    "triangles": 20448,
+    "vertices": 10220,
+    "bounds": [
+      0.332,
+      1.038,
+      0.332
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

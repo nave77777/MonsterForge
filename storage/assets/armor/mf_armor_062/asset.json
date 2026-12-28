@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_062",
+  "name": "Coral Reef Breastplate",
+  "category": "armor",
+  "description": "Living reef of corals, anemones and a clam.",
+  "tags": [
+    "armor",
+    "coral",
+    "reef",
+    "sea",
+    "ocean",
+    "alive",
+    "mf_armor_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#d86a6a",
+  "stats": {
+    "triangles": 20100,
+    "vertices": 10040,
+    "bounds": [
+      0.504,
+      0.573,
+      0.204
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

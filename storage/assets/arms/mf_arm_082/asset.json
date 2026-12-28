@@ -1,0 +1,64 @@
+{
+  "id": "mf_arm_082",
+  "name": "Merfolk Siren Arm",
+  "category": "arms",
+  "description": "Pearled arm with webbed hand and trailing fin.",
+  "tags": [
+    "arms",
+    "mermaid",
+    "siren",
+    "webbed",
+    "fin",
+    "pearl",
+    "myth",
+    "mf_arm_082"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0054,
+        -0.9741,
+        0.0769
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "scales",
+  "defaultColor": "#3aa098",
+  "stats": {
+    "triangles": 21012,
+    "vertices": 10508,
+    "bounds": [
+      0.264,
+      1.157,
+      0.358
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

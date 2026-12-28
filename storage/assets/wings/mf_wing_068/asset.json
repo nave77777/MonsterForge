@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_068",
+  "name": "Smoke Raven Wing",
+  "category": "wings",
+  "description": "Shadow plumes dissolving into curling smoke.",
+  "tags": [
+    "wings",
+    "smoke",
+    "shadow",
+    "ghost",
+    "raven",
+    "dark",
+    "mf_wing_068"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#2e2838",
+  "stats": {
+    "triangles": 20992,
+    "vertices": 10486,
+    "bounds": [
+      0.867,
+      1.072,
+      0.165
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_059",
+  "name": "Chainmail Hauberk Bib",
+  "category": "armor",
+  "description": "Interlinked rings with a dagged lower edge.",
+  "tags": [
+    "armor",
+    "chainmail",
+    "rings",
+    "medieval",
+    "knight",
+    "mf_armor_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#8a9098",
+  "stats": {
+    "triangles": 18516,
+    "vertices": 9228,
+    "bounds": [
+      0.43,
+      0.526,
+      0.129
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

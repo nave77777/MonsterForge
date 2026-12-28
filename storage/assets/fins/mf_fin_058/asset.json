@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_058",
+  "name": "Surfboard Fin",
+  "category": "fins",
+  "description": "Glossy board planted nose up with hibiscus art.",
+  "tags": [
+    "fins",
+    "surf",
+    "board",
+    "beach",
+    "summer",
+    "hibiscus",
+    "mf_fin_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#2ac0c0",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10330,
+    "bounds": [
+      0.11,
+      0.398,
+      0.279
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

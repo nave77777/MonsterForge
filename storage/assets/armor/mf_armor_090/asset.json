@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_090",
+  "name": "Antlered Druid Hood",
+  "category": "armor",
+  "description": "Mossy hood with branching antlers and berries.",
+  "tags": [
+    "armor",
+    "druid",
+    "antler",
+    "hood",
+    "forest",
+    "moss",
+    "mf_armor_090"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#4a5a34",
+  "stats": {
+    "triangles": 20716,
+    "vertices": 10360,
+    "bounds": [
+      0.619,
+      0.643,
+      0.423
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

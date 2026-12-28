@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_052",
+  "name": "Mosquito Hum Wing",
+  "category": "wings",
+  "description": "Narrow smoky wing with fringed scales.",
+  "tags": [
+    "wings",
+    "mosquito",
+    "fly",
+    "insect",
+    "thin",
+    "mf_wing_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "chitin",
+  "defaultColor": "#8a8a98",
+  "stats": {
+    "triangles": 21568,
+    "vertices": 10786,
+    "bounds": [
+      1.003,
+      0.24,
+      0.071
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_051",
+  "name": "Cicada Veined Wing",
+  "category": "wings",
+  "description": "Amber glass panes framed by thick green veins.",
+  "tags": [
+    "wings",
+    "cicada",
+    "insect",
+    "vein",
+    "glass",
+    "amber",
+    "mf_wing_051"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "chitin",
+  "defaultColor": "#d8b060",
+  "stats": {
+    "triangles": 21676,
+    "vertices": 10840,
+    "bounds": [
+      1.166,
+      0.7,
+      0.089
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_059",
+  "name": "Chameleon Spiral Tail",
+  "category": "tail",
+  "description": "Tight watch-spring curl of banded scales.",
+  "tags": [
+    "tail",
+    "chameleon",
+    "spiral",
+    "lizard",
+    "colour",
+    "mf_tail_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0004,
+        -0.2036,
+        -0.6209
+      ],
+      "rotation": [
+        -1.9064,
+        0.0071,
+        -0.0051
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#3ab06a",
+  "stats": {
+    "triangles": 20384,
+    "vertices": 10192,
+    "bounds": [
+      0.172,
+      0.46,
+      0.776
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

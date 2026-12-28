@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_049",
+  "name": "Sturgeon Scute Fin",
+  "category": "fins",
+  "description": "Row of keeled bony diamonds, each one hooked.",
+  "tags": [
+    "fins",
+    "sturgeon",
+    "scute",
+    "fish",
+    "ancient",
+    "bony",
+    "mf_fin_049"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a8a7a",
+  "stats": {
+    "triangles": 15400,
+    "vertices": 7702,
+    "bounds": [
+      0.109,
+      0.215,
+      0.539
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

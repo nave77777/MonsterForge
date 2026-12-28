@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_099",
+  "name": "Lobster Tail Helmet",
+  "category": "armor",
+  "description": "Cavalry pot with a jointed neck guard and bars.",
+  "tags": [
+    "armor",
+    "cavalry",
+    "helmet",
+    "articulated",
+    "soldier",
+    "mf_armor_099"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#6a727e",
+  "stats": {
+    "triangles": 20156,
+    "vertices": 10076,
+    "bounds": [
+      0.344,
+      0.447,
+      0.577
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

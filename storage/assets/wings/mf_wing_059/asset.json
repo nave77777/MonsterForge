@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_059",
+  "name": "Peacock Butterfly Eye Wing",
+  "category": "wings",
+  "description": "Two huge staring eyes glare from crimson scales.",
+  "tags": [
+    "wings",
+    "butterfly",
+    "eye",
+    "peacock",
+    "red",
+    "scare",
+    "mf_wing_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a82a24",
+  "stats": {
+    "triangles": 20892,
+    "vertices": 10448,
+    "bounds": [
+      0.872,
+      0.84,
+      0.105
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

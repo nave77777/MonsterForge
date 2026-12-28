@@ -1,0 +1,44 @@
+{
+  "id": "mf_nose_056",
+  "name": "Parrot Cere Nose",
+  "category": "nose",
+  "description": "Curved black beak under a powdery blue cere.",
+  "tags": [
+    "nose",
+    "parrot",
+    "beak",
+    "bird",
+    "cere",
+    "tropical",
+    "mf_nose_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#26262c",
+  "stats": {
+    "triangles": 20840,
+    "vertices": 10422,
+    "bounds": [
+      0.1,
+      0.181,
+      0.175
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

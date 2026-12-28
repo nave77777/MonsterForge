@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_058",
+  "name": "Otter Nub Ear",
+  "category": "ears",
+  "description": "Little folded valve that seals underwater.",
+  "tags": [
+    "ears",
+    "otter",
+    "small",
+    "water",
+    "river",
+    "mf_ear_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a4a34",
+  "stats": {
+    "triangles": 20564,
+    "vertices": 10284,
+    "bounds": [
+      0.101,
+      0.108,
+      0.101
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

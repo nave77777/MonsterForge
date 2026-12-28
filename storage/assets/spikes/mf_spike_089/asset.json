@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_089",
+  "name": "Venus Trap Teeth Row",
+  "category": "spikes",
+  "description": "Toothed traps gaping open along the back.",
+  "tags": [
+    "spikes",
+    "flytrap",
+    "plant",
+    "carnivorous",
+    "teeth",
+    "mf_spike_089"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6aa03a",
+  "stats": {
+    "triangles": 20136,
+    "vertices": 10040,
+    "bounds": [
+      0.159,
+      0.256,
+      0.495
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

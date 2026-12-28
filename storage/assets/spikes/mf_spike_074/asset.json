@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_074",
+  "name": "Pharaoh Obelisk Line",
+  "category": "spikes",
+  "description": "Gold-capped obelisks carved with symbols.",
+  "tags": [
+    "spikes",
+    "obelisk",
+    "egypt",
+    "pharaoh",
+    "gold",
+    "desert",
+    "mf_spike_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8b878",
+  "stats": {
+    "triangles": 21160,
+    "vertices": 10582,
+    "bounds": [
+      0.139,
+      0.304,
+      0.517
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

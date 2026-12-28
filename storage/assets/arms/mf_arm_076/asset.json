@@ -1,0 +1,65 @@
+{
+  "id": "mf_arm_076",
+  "name": "Kraken Arm",
+  "category": "arms",
+  "description": "Colossal suckered tentacle hauling a ship's anchor.",
+  "tags": [
+    "arms",
+    "kraken",
+    "tentacle",
+    "anchor",
+    "sea",
+    "monster",
+    "myth",
+    "sucker",
+    "mf_arm_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0032,
+        -1.3537,
+        0.161
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#8a2436",
+  "stats": {
+    "triangles": 20512,
+    "vertices": 10256,
+    "bounds": [
+      0.514,
+      1.602,
+      0.704
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

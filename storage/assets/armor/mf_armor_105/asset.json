@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_105",
+  "name": "Bone Ribcage Mantle",
+  "category": "armor",
+  "description": "Beast's ribs curl forward around the wearer.",
+  "tags": [
+    "armor",
+    "ribs",
+    "bone",
+    "skeleton",
+    "mantle",
+    "back",
+    "mf_armor_105"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#e0d4b4",
+  "stats": {
+    "triangles": 11764,
+    "vertices": 5882,
+    "bounds": [
+      0.531,
+      0.278,
+      0.601
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

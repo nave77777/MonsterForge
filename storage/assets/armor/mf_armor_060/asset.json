@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_060",
+  "name": "Wolf Pelt Mantle",
+  "category": "armor",
+  "description": "Snarling wolf skin draped over the chest.",
+  "tags": [
+    "armor",
+    "wolf",
+    "fur",
+    "pelt",
+    "barbarian",
+    "mf_armor_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a625c",
+  "stats": {
+    "triangles": 16572,
+    "vertices": 8288,
+    "bounds": [
+      0.479,
+      0.555,
+      0.289
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

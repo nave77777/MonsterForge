@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_047",
+  "name": "Goldfish Fantail Fin",
+  "category": "fins",
+  "description": "Double flowing veil in orange and white.",
+  "tags": [
+    "fins",
+    "goldfish",
+    "veil",
+    "fancy",
+    "orange",
+    "mf_fin_047"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#f0822a",
+  "stats": {
+    "triangles": 20520,
+    "vertices": 10258,
+    "bounds": [
+      0.274,
+      0.366,
+      0.486
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

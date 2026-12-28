@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_067",
+  "name": "Snowflake Lattice Wing",
+  "category": "wings",
+  "description": "Half of a giant six-pointed snowflake.",
+  "tags": [
+    "wings",
+    "snowflake",
+    "ice",
+    "winter",
+    "lattice",
+    "mf_wing_067"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#d0ecfa",
+  "stats": {
+    "triangles": 15256,
+    "vertices": 7614,
+    "bounds": [
+      0.907,
+      1.57,
+      0.105
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

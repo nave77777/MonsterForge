@@ -1,0 +1,62 @@
+{
+  "id": "mf_arm_070",
+  "name": "Bagpipe Arm",
+  "category": "arms",
+  "description": "Tartan windbag with droning pipes for fingers.",
+  "tags": [
+    "arms",
+    "bagpipe",
+    "tartan",
+    "music",
+    "scottish",
+    "mf_arm_070"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0004,
+        -0.8732,
+        0.0314
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b8242e",
+  "stats": {
+    "triangles": 21156,
+    "vertices": 10580,
+    "bounds": [
+      0.26,
+      1.04,
+      0.258
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_072",
+  "name": "Feather Quill Pen Tail",
+  "category": "tail",
+  "description": "Giant writing quill dripping midnight ink.",
+  "tags": [
+    "tail",
+    "quill",
+    "pen",
+    "ink",
+    "feather",
+    "writer",
+    "mf_tail_072"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0018,
+        -0.1309,
+        -0.98
+      ],
+      "rotation": [
+        -2.3505,
+        -0.0607,
+        0.0253
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f4f0e8",
+  "stats": {
+    "triangles": 16988,
+    "vertices": 8496,
+    "bounds": [
+      0.144,
+      0.269,
+      1.068
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

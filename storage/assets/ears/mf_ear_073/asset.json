@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_073",
+  "name": "Clam Shell Ear",
+  "category": "ears",
+  "description": "Giant clam lips glowing electric blue.",
+  "tags": [
+    "ears",
+    "giant",
+    "clam",
+    "shell",
+    "sea",
+    "glow",
+    "mf_ear_073"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8d0c0",
+  "stats": {
+    "triangles": 20372,
+    "vertices": 10182,
+    "bounds": [
+      0.245,
+      0.312,
+      0.158
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

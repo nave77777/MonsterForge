@@ -124,8 +124,25 @@ def _bbox(shapes, pad=0.0):
     return lo, hi
 
 
+def _near(shapes, P):
+    """The shapes whose culling box reaches this batch of points; the others would only return FAR."""
+    if len(shapes) < 3 or not len(P):
+        return shapes
+    lo, hi = P.min(0) - CULL, P.max(0) + CULL
+    return [s for s in shapes if (s.lo <= hi).all() and (s.hi >= lo).all()]
+
+
 def union(*shapes):
-    return Shape(lambda P: np.min([s(P) for s in shapes], 0), *_bbox(shapes))
+    def fn(P):
+        live = _near(shapes, P)
+        if not live:
+            return np.full(len(P), FAR, F)
+        d = live[0](P)
+        for s in live[1:]:
+            d = np.minimum(d, s(P))
+        return d
+
+    return Shape(fn, *_bbox(shapes))
 
 
 def smin(a, b, k):
@@ -137,8 +154,11 @@ def blend(k, *shapes):
     """Smooth union: masses flow into each other with a fillet of size ~k."""
 
     def fn(P):
-        d = shapes[0](P, k)
-        for s in shapes[1:]:
+        live = _near(shapes, P)
+        if not live:
+            return np.full(len(P), FAR, F)
+        d = live[0](P, k)
+        for s in live[1:]:
             d = smin(d, s(P, k), k)
         return d
 
@@ -432,7 +452,10 @@ def sample_sparse(shape, lo, hi, voxel, block=8):
         grid[i * block:(i + 1) * block + 1, j * block:(j + 1) * block + 1, k * block:(k + 1) * block + 1] = s
     off = np.stack(np.meshgrid(*[np.arange(block + 1)] * 3, indexing="ij"), -1).reshape(-1, 3)
     act = bi[active]
-    chunk = max(1, 100_000 // len(off))
+    # Neighbouring blocks go in the same chunk, so shapes made of many small pieces can skip most of them.
+    c = act // 4
+    act = act[np.lexsort((c[:, 2], c[:, 1], c[:, 0]))]
+    chunk = max(1, 24_000 // len(off))
 
     def fill(s):
         idx = (act[s:s + chunk, None, :] * block + off[None]).reshape(-1, 3)

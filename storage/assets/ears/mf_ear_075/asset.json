@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_075",
+  "name": "Satyr Vine Ear",
+  "category": "ears",
+  "description": "Pointed ear draped in grapes and vine leaves.",
+  "tags": [
+    "ears",
+    "satyr",
+    "grape",
+    "vine",
+    "myth",
+    "forest",
+    "mf_ear_075"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c08a60",
+  "stats": {
+    "triangles": 20600,
+    "vertices": 10298,
+    "bounds": [
+      0.211,
+      0.318,
+      0.118
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

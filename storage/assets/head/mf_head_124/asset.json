@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_124",
+  "name": "Leviathan Head",
+  "category": "head",
+  "description": "Armoured sea wyrm with fan gills and lure whiskers.",
+  "tags": [
+    "head",
+    "leviathan",
+    "sea",
+    "serpent",
+    "wyrm",
+    "ocean",
+    "mf_head_124"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0625,
+        0.3596,
+        0.071
+      ],
+      "rotation": [
+        1.3591,
+        -0.0627,
+        -0.4624
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0625,
+        0.3596,
+        0.071
+      ],
+      "rotation": [
+        1.3591,
+        0.0627,
+        0.4624
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0005,
+        0.4012,
+        0.0103
+      ],
+      "rotation": [
+        -0.0202,
+        -0.0003,
+        0.0314
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0758,
+        0.4071,
+        -0.0004
+      ],
+      "rotation": [
+        0.0283,
+        -0.0025,
+        -0.1758
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0758,
+        0.4071,
+        -0.0004
+      ],
+      "rotation": [
+        0.0283,
+        0.0025,
+        0.1758
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.0257,
+        0.3897,
+        -0.0516
+      ],
+      "rotation": [
+        1.2093,
+        0.5699,
+        -1.5249
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.0257,
+        0.3897,
+        -0.0516
+      ],
+      "rotation": [
+        1.2093,
+        -0.5699,
+        1.5249
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.3277,
+        0.3605
+      ],
+      "rotation": [
+        1.3866,
+        0.0005,
+        0.0032
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0001,
+        0.2656,
+        0.0761
+      ],
+      "rotation": [
+        1.3543,
+        -0.0003,
+        -0.0027
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        -0.0002,
+        0.3751,
+        0.242
+      ],
+      "rotation": [
+        0.7251,
+        0.0114,
+        -0.0205
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0003,
+        0.3703,
+        -0.0853
+      ],
+      "rotation": [
+        -0.9023,
+        0.0124,
+        -0.0256
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "scales",
+  "defaultColor": "#1e5a6a",
+  "stats": {
+    "triangles": 19836,
+    "vertices": 9904,
+    "bounds": [
+      0.455,
+      0.601,
+      0.603
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

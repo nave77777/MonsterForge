@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_071",
+  "name": "Weathered Tombstones",
+  "category": "spikes",
+  "description": "Crooked graves with a skeletal hand between.",
+  "tags": [
+    "spikes",
+    "tombstone",
+    "grave",
+    "cemetery",
+    "spooky",
+    "mf_spike_071"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a9088",
+  "stats": {
+    "triangles": 20972,
+    "vertices": 10484,
+    "bounds": [
+      0.187,
+      0.208,
+      0.544
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

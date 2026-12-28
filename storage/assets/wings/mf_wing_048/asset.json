@@ -1,0 +1,41 @@
+{
+  "id": "mf_wing_048",
+  "name": "Penguin Paddle Wing",
+  "category": "wings",
+  "description": "Stiff waterproof flipper, black over white.",
+  "tags": [
+    "wings",
+    "penguin",
+    "flipper",
+    "swim",
+    "ice",
+    "mf_wing_048"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#1e2430",
+  "stats": {
+    "triangles": 20980,
+    "vertices": 10492,
+    "bounds": [
+      0.939,
+      0.406,
+      0.12
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

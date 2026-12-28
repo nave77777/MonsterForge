@@ -1,0 +1,43 @@
+{
+  "id": "mf_wing_071",
+  "name": "Phoenix Flame Wing",
+  "category": "wings",
+  "description": "Burning plumes fade from white heat to ember red.",
+  "tags": [
+    "wings",
+    "phoenix",
+    "fire",
+    "bird",
+    "myth",
+    "flame",
+    "rebirth",
+    "mf_wing_071"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e8401a",
+  "stats": {
+    "triangles": 19824,
+    "vertices": 9914,
+    "bounds": [
+      1.29,
+      0.773,
+      0.149
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

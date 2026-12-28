@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_085",
+  "name": "Kabuto War Helmet",
+  "category": "armor",
+  "description": "Ridged bowl, flared neck guard and gold crescent.",
+  "tags": [
+    "armor",
+    "samurai",
+    "kabuto",
+    "helmet",
+    "crescent",
+    "warrior",
+    "mf_armor_085"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#2a2c3a",
+  "stats": {
+    "triangles": 20192,
+    "vertices": 10100,
+    "bounds": [
+      0.513,
+      0.337,
+      0.479
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

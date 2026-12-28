@@ -1,0 +1,273 @@
+{
+  "id": "mf_head_145",
+  "name": "Sock Puppet Head",
+  "category": "head",
+  "description": "Striped sock with button eyes and yarn hair.",
+  "tags": [
+    "head",
+    "sock",
+    "puppet",
+    "toy",
+    "yarn",
+    "button",
+    "funny",
+    "mf_head_145"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0496,
+        0.3407,
+        0.0895
+      ],
+      "rotation": [
+        1.18,
+        0.026,
+        -0.4473
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0496,
+        0.3407,
+        0.0895
+      ],
+      "rotation": [
+        1.18,
+        -0.026,
+        0.4473
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0001,
+        0.3696,
+        0.0095
+      ],
+      "rotation": [
+        0.0301,
+        0.0001,
+        0.0083
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0458,
+        0.351,
+        0.0006
+      ],
+      "rotation": [
+        -0.0422,
+        0.009,
+        -0.4191
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0458,
+        0.351,
+        0.0006
+      ],
+      "rotation": [
+        -0.0422,
+        -0.009,
+        0.4191
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.099,
+        0.3997,
+        -0.0621
+      ],
+      "rotation": [
+        1.1843,
+        0.2884,
+        -1.3973
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.099,
+        0.3997,
+        -0.0621
+      ],
+      "rotation": [
+        1.1843,
+        -0.2884,
+        1.3973
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0001,
+        0.2789,
+        0.2478
+      ],
+      "rotation": [
+        1.4273,
+        0.0014,
+        0.0074
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.2161,
+        0.1753
+      ],
+      "rotation": [
+        1.3416,
+        0,
+        0
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        -0.001,
+        0.3961,
+        -0.0546
+      ],
+      "rotation": [
+        1.2415,
+        -0.0006,
+        -0.0844
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0.0001,
+        0.3431,
+        -0.065
+      ],
+      "rotation": [
+        -0.9876,
+        -0.0036,
+        0.0067
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#d84a4a",
+  "stats": {
+    "triangles": 19720,
+    "vertices": 9852,
+    "bounds": [
+      0.385,
+      0.569,
+      0.407
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

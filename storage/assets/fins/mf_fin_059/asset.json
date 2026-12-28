@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_059",
+  "name": "Skateboard Half Pipe Crest",
+  "category": "fins",
+  "description": "Curved ramp with a tiny board dropping in.",
+  "tags": [
+    "fins",
+    "skateboard",
+    "ramp",
+    "sport",
+    "street",
+    "mf_fin_059"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#c89a5a",
+  "stats": {
+    "triangles": 20816,
+    "vertices": 10406,
+    "bounds": [
+      0.12,
+      0.221,
+      0.48
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

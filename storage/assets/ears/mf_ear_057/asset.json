@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_057",
+  "name": "Hyena Ragged Ear",
+  "category": "ears",
+  "description": "Round spotted ear bitten along the edge.",
+  "tags": [
+    "ears",
+    "hyena",
+    "round",
+    "spotted",
+    "torn",
+    "mf_ear_057"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#a88a60",
+  "stats": {
+    "triangles": 19296,
+    "vertices": 9650,
+    "bounds": [
+      0.2,
+      0.25,
+      0.12
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

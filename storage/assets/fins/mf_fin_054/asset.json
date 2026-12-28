@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_054",
+  "name": "Axolotl Frill Crest",
+  "category": "fins",
+  "description": "Feathery pink gills waving in a row.",
+  "tags": [
+    "fins",
+    "axolotl",
+    "gill",
+    "frill",
+    "cute",
+    "feathery",
+    "mf_fin_054"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f8b0c0",
+  "stats": {
+    "triangles": 20432,
+    "vertices": 10200,
+    "bounds": [
+      0.113,
+      0.288,
+      0.528
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

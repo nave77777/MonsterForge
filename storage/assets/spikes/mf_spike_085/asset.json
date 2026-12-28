@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_085",
+  "name": "Shark Fin School",
+  "category": "spikes",
+  "description": "Grey fins cutting through a strip of water.",
+  "tags": [
+    "spikes",
+    "shark",
+    "fin",
+    "school",
+    "sea",
+    "water",
+    "mf_spike_085"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "slime",
+  "defaultColor": "#5a6a7a",
+  "stats": {
+    "triangles": 20756,
+    "vertices": 10378,
+    "bounds": [
+      0.249,
+      0.211,
+      0.58
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mf_fin_052",
+  "name": "Hoopoe Fan Crest",
+  "category": "fins",
+  "description": "Cinnamon fan of feathers with black tips.",
+  "tags": [
+    "fins",
+    "hoopoe",
+    "bird",
+    "fan",
+    "crest",
+    "mf_fin_052"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#e09a5a",
+  "stats": {
+    "triangles": 20440,
+    "vertices": 10202,
+    "bounds": [
+      0.072,
+      0.319,
+      0.656
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_064",
+  "name": "Mantis Shrimp Paddle Ear",
+  "category": "ears",
+  "description": "Oval sensor plate in signal colours.",
+  "tags": [
+    "ears",
+    "mantis",
+    "shrimp",
+    "antenna",
+    "colour",
+    "paddle",
+    "mf_ear_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "chitin",
+  "defaultColor": "#1e8a6a",
+  "stats": {
+    "triangles": 20516,
+    "vertices": 10260,
+    "bounds": [
+      0.165,
+      0.342,
+      0.089
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

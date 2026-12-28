@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_096",
+  "name": "Cauldron Helmet",
+  "category": "armor",
+  "description": "Witch's pot worn upside down, still dripping.",
+  "tags": [
+    "armor",
+    "witch",
+    "cauldron",
+    "potion",
+    "funny",
+    "helmet",
+    "mf_armor_096"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#2e3034",
+  "stats": {
+    "triangles": 20552,
+    "vertices": 10276,
+    "bounds": [
+      0.489,
+      0.473,
+      0.451
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

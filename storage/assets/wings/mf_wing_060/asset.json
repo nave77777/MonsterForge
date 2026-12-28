@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_060",
+  "name": "Windmill Sail Wing",
+  "category": "wings",
+  "description": "Lattice mill sail with patched canvas.",
+  "tags": [
+    "wings",
+    "windmill",
+    "sail",
+    "lattice",
+    "wood",
+    "farm",
+    "mf_wing_060"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a6238",
+  "stats": {
+    "triangles": 21124,
+    "vertices": 10560,
+    "bounds": [
+      1.135,
+      0.42,
+      0.12
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

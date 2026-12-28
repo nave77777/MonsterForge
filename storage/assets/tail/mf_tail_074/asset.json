@@ -1,0 +1,67 @@
+{
+  "id": "mf_tail_074",
+  "name": "Fire Hose Tail",
+  "category": "tail",
+  "description": "Canvas hose with a brass nozzle mid-spray.",
+  "tags": [
+    "tail",
+    "fire",
+    "hose",
+    "water",
+    "brass",
+    "nozzle",
+    "mf_tail_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        -0.0403,
+        0.3499,
+        -1.3108
+      ],
+      "rotation": [
+        -0.9849,
+        0.0494,
+        -0.092
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8302a",
+  "stats": {
+    "triangles": 20636,
+    "vertices": 10320,
+    "bounds": [
+      0.399,
+      0.684,
+      1.402
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

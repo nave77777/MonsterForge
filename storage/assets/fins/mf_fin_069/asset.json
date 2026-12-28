@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_069",
+  "name": "Popcorn Bucket Crest",
+  "category": "fins",
+  "description": "Striped tub spilling buttery popcorn.",
+  "tags": [
+    "fins",
+    "popcorn",
+    "cinema",
+    "snack",
+    "funny",
+    "food",
+    "mf_fin_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f4ecd8",
+  "stats": {
+    "triangles": 20192,
+    "vertices": 10066,
+    "bounds": [
+      0.358,
+      0.292,
+      0.438
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

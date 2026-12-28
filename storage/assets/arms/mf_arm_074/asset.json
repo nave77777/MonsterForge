@@ -1,0 +1,63 @@
+{
+  "id": "mf_arm_074",
+  "name": "Lava Fist Arm",
+  "category": "arms",
+  "description": "Boulder fist dripping with molten rock.",
+  "tags": [
+    "arms",
+    "lava",
+    "magma",
+    "fist",
+    "rock",
+    "fire",
+    "mf_arm_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        0.0085,
+        -0.9837,
+        0.0382
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#2e2624",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10404,
+    "bounds": [
+      0.369,
+      1.236,
+      0.334
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

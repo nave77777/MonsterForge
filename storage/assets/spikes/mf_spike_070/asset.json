@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_070",
+  "name": "Rocket Battery",
+  "category": "spikes",
+  "description": "Red-nosed missiles racked and ready.",
+  "tags": [
+    "spikes",
+    "rocket",
+    "missile",
+    "military",
+    "launcher",
+    "mf_spike_070"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#e8eaee",
+  "stats": {
+    "triangles": 20916,
+    "vertices": 10432,
+    "bounds": [
+      0.15,
+      0.244,
+      0.48
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

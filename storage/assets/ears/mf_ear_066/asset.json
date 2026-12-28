@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_066",
+  "name": "Satellite Array Ear",
+  "category": "ears",
+  "description": "Trio of tiny dishes scanning the sky.",
+  "tags": [
+    "ears",
+    "satellite",
+    "array",
+    "dish",
+    "scanner",
+    "tech",
+    "mf_ear_066"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8ccd4",
+  "stats": {
+    "triangles": 20600,
+    "vertices": 10302,
+    "bounds": [
+      0.228,
+      0.327,
+      0.111
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

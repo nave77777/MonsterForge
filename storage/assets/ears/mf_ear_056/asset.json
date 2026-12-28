@@ -1,0 +1,44 @@
+{
+  "id": "mf_ear_056",
+  "name": "Kangaroo Swivel Ear",
+  "category": "ears",
+  "description": "Tall rounded spoon turned towards every sound.",
+  "tags": [
+    "ears",
+    "kangaroo",
+    "tall",
+    "spoon",
+    "outback",
+    "mf_ear_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b07a50",
+  "stats": {
+    "triangles": 19604,
+    "vertices": 9804,
+    "bounds": [
+      0.143,
+      0.357,
+      0.116
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

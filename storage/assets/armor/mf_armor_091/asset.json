@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_091",
+  "name": "Bear Hood Headdress",
+  "category": "armor",
+  "description": "Roaring bear's upper jaw frames the wearer.",
+  "tags": [
+    "armor",
+    "bear",
+    "hood",
+    "barbarian",
+    "fur",
+    "shaman",
+    "mf_armor_091"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#5a3a24",
+  "stats": {
+    "triangles": 18544,
+    "vertices": 9274,
+    "bounds": [
+      0.389,
+      0.549,
+      0.451
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

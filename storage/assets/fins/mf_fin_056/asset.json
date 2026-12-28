@@ -1,0 +1,45 @@
+{
+  "id": "mf_fin_056",
+  "name": "Tesla Coil Crest",
+  "category": "fins",
+  "description": "Copper-wound mast throwing sparks both ways.",
+  "tags": [
+    "fins",
+    "tesla",
+    "electric",
+    "coil",
+    "spark",
+    "science",
+    "mf_fin_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine",
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#b8703a",
+  "stats": {
+    "triangles": 20556,
+    "vertices": 10280,
+    "bounds": [
+      0.184,
+      0.463,
+      0.507
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

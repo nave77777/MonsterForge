@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_058",
+  "name": "Coral Fan Wing",
+  "category": "wings",
+  "description": "Lacy branching sea coral in the shape of a wing.",
+  "tags": [
+    "wings",
+    "coral",
+    "reef",
+    "sea",
+    "lace",
+    "branch",
+    "mf_wing_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#e85a7a",
+  "stats": {
+    "triangles": 13918,
+    "vertices": 6915,
+    "bounds": [
+      1.15,
+      1.699,
+      0.115
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

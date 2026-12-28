@@ -1,0 +1,42 @@
+{
+  "id": "mf_wing_055",
+  "name": "Fairy Dew Wing",
+  "category": "wings",
+  "description": "Teardrop petals of light rimmed with dewdrops.",
+  "tags": [
+    "wings",
+    "fairy",
+    "magic",
+    "light",
+    "dew",
+    "sparkle",
+    "mf_wing_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#c8a8f8",
+  "stats": {
+    "triangles": 19988,
+    "vertices": 9996,
+    "bounds": [
+      0.652,
+      0.863,
+      0.099
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mf_tail_058",
+  "name": "Kangaroo Balance Tail",
+  "category": "tail",
+  "description": "Heavy muscular prop, thick as a leg.",
+  "tags": [
+    "tail",
+    "kangaroo",
+    "thick",
+    "muscular",
+    "balance",
+    "mf_tail_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "tip",
+      "label": "Tail tip",
+      "position": [
+        0,
+        -0.4285,
+        -1.0967
+      ],
+      "rotation": [
+        -1.6378,
+        0.0067,
+        -0.0063
+      ],
+      "accepts": [
+        "special",
+        "spikes",
+        "eyes",
+        "mouth",
+        "accessories",
+        "fins"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "tail"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#b0784a",
+  "stats": {
+    "triangles": 20416,
+    "vertices": 10210,
+    "bounds": [
+      0.343,
+      0.642,
+      1.323
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

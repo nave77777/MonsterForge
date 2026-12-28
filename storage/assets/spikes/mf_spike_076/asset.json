@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_076",
+  "name": "Wind-Up Key Row",
+  "category": "spikes",
+  "description": "Brass clockwork keys turning in a line.",
+  "tags": [
+    "spikes",
+    "clockwork",
+    "key",
+    "brass",
+    "toy",
+    "windup",
+    "mf_spike_076"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c89a3a",
+  "stats": {
+    "triangles": 20688,
+    "vertices": 10326,
+    "bounds": [
+      0.147,
+      0.262,
+      0.497
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

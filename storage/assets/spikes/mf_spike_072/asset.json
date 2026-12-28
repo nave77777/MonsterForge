@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_072",
+  "name": "Cathedral Organ Pipes",
+  "category": "spikes",
+  "description": "Golden pipes stepping up and down the back.",
+  "tags": [
+    "spikes",
+    "organ",
+    "pipe",
+    "music",
+    "church",
+    "gold",
+    "mf_spike_072"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#d0a040",
+  "stats": {
+    "triangles": 19744,
+    "vertices": 9844,
+    "bounds": [
+      0.1,
+      0.315,
+      0.5
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

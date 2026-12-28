@@ -1,0 +1,271 @@
+{
+  "id": "mf_head_069",
+  "name": "Anglerfish Head",
+  "category": "head",
+  "description": "Needle-toothed gape beneath a glowing lure.",
+  "tags": [
+    "head",
+    "anglerfish",
+    "deepsea",
+    "lure",
+    "teeth",
+    "mf_head_069"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0709,
+        0.3144,
+        0.0833
+      ],
+      "rotation": [
+        1.3753,
+        -0.0949,
+        -0.5881
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0709,
+        0.3144,
+        0.0833
+      ],
+      "rotation": [
+        1.3753,
+        0.0949,
+        0.5881
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0006,
+        0.3831,
+        0.0097
+      ],
+      "rotation": [
+        0.0198,
+        0.0004,
+        0.0426
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0821,
+        0.3647,
+        0.0001
+      ],
+      "rotation": [
+        -0.0045,
+        0.0008,
+        -0.3558
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0821,
+        0.3647,
+        0.0001
+      ],
+      "rotation": [
+        -0.0045,
+        -0.0008,
+        0.3558
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.0871,
+        0.3697,
+        -0.0555
+      ],
+      "rotation": [
+        1.3109,
+        0.3333,
+        -1.8017
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.0871,
+        0.3697,
+        -0.0555
+      ],
+      "rotation": [
+        1.3109,
+        -0.3333,
+        1.8017
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0003,
+        0.3747,
+        0.3248
+      ],
+      "rotation": [
+        1.6539,
+        0.0114,
+        0.0255
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0001,
+        0.3119,
+        0.1318
+      ],
+      "rotation": [
+        1.4788,
+        -0.001,
+        -0.0042
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0005,
+        0.3739,
+        0.3239
+      ],
+      "rotation": [
+        1.6392,
+        0.0162,
+        0.0377
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0.0002,
+        0.3416,
+        -0.12
+      ],
+      "rotation": [
+        -1.0382,
+        -0.0093,
+        0.0163
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#3a3040",
+  "stats": {
+    "triangles": 20428,
+    "vertices": 10206,
+    "bounds": [
+      0.384,
+      0.677,
+      0.544
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

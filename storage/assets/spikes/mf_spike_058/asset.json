@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_058",
+  "name": "Porcelain Shard Mosaic",
+  "category": "spikes",
+  "description": "Broken blue-and-white plates set edge up.",
+  "tags": [
+    "spikes",
+    "porcelain",
+    "plate",
+    "broken",
+    "ceramic",
+    "mf_spike_058"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#f0f2f4",
+  "stats": {
+    "triangles": 20820,
+    "vertices": 10412,
+    "bounds": [
+      0.17,
+      0.156,
+      0.517
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

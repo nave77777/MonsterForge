@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_130",
+  "name": "Toaster Head",
+  "category": "head",
+  "description": "Chrome fifties toaster with burnt slices popping up.",
+  "tags": [
+    "head",
+    "toaster",
+    "kitchen",
+    "chrome",
+    "robot",
+    "funny",
+    "mf_head_130"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0589,
+        0.2259,
+        0.0755
+      ],
+      "rotation": [
+        1.4126,
+        -0.0898,
+        -0.4612
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0589,
+        0.2259,
+        0.0755
+      ],
+      "rotation": [
+        1.4126,
+        0.0898,
+        0.4612
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0,
+        0.3135,
+        0.0093
+      ],
+      "rotation": [
+        0.0446,
+        0,
+        0
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0872,
+        0.3155,
+        0
+      ],
+      "rotation": [
+        -0.0009,
+        0.0001,
+        -0.27
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0872,
+        0.3155,
+        0
+      ],
+      "rotation": [
+        -0.0009,
+        -0.0001,
+        0.27
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1457,
+        0.2997,
+        -0.0644
+      ],
+      "rotation": [
+        1.2161,
+        0.4308,
+        -1.5277
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1457,
+        0.2997,
+        -0.0644
+      ],
+      "rotation": [
+        1.2161,
+        -0.4308,
+        1.5277
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0,
+        0.1844,
+        0.1032
+      ],
+      "rotation": [
+        1.3991,
+        0,
+        0
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.1265,
+        0.0896
+      ],
+      "rotation": [
+        1.5708,
+        0,
+        0
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0,
+        0.2809,
+        0.1024
+      ],
+      "rotation": [
+        1.2254,
+        0,
+        0
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        0,
+        0.2497,
+        -0.1034
+      ],
+      "rotation": [
+        -1.3165,
+        0,
+        0
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#c8ccd4",
+  "stats": {
+    "triangles": 19200,
+    "vertices": 9600,
+    "bounds": [
+      0.385,
+      0.527,
+      0.329
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

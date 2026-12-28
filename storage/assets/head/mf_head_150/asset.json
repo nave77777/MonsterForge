@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_150",
+  "name": "Beehive Head",
+  "category": "head",
+  "description": "Woven skep oozing honey, bees included.",
+  "tags": [
+    "head",
+    "beehive",
+    "bee",
+    "honey",
+    "skep",
+    "cute",
+    "mf_head_150"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.0508,
+        0.2349,
+        0.0958
+      ],
+      "rotation": [
+        1.4645,
+        -0.0601,
+        -0.2508
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.0508,
+        0.2349,
+        0.0958
+      ],
+      "rotation": [
+        1.4645,
+        0.0601,
+        0.2508
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0,
+        0.4224,
+        0.0093
+      ],
+      "rotation": [
+        0.0461,
+        0,
+        -0.0018
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0889,
+        0.3597,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.2912
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0889,
+        0.3597,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0.2912
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1018,
+        0.2952,
+        -0.0571
+      ],
+      "rotation": [
+        1.307,
+        0.3232,
+        -1.7967
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1018,
+        0.2952,
+        -0.0571
+      ],
+      "rotation": [
+        1.307,
+        -0.3232,
+        1.7967
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        -0.0015,
+        0.2614,
+        0.1357
+      ],
+      "rotation": [
+        1.5534,
+        -0.0407,
+        -0.1224
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        -0.0002,
+        0.2007,
+        0.1291
+      ],
+      "rotation": [
+        1.5282,
+        -0.0028,
+        -0.0091
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        -0.0038,
+        0.2885,
+        0.1267
+      ],
+      "rotation": [
+        1.1489,
+        0.0285,
+        -0.3221
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0002,
+        0.2683,
+        -0.13
+      ],
+      "rotation": [
+        -1.1873,
+        0.0123,
+        -0.0182
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "bone",
+  "defaultColor": "#d8a84a",
+  "stats": {
+    "triangles": 17072,
+    "vertices": 8450,
+    "bounds": [
+      0.329,
+      0.553,
+      0.329
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

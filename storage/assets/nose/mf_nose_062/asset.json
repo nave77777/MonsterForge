@@ -1,0 +1,44 @@
+{
+  "id": "mf_nose_062",
+  "name": "Gemstone Bridge Nose",
+  "category": "nose",
+  "description": "Aquiline nose cut from one faceted ruby.",
+  "tags": [
+    "nose",
+    "ruby",
+    "gem",
+    "facet",
+    "crystal",
+    "elegant",
+    "mf_nose_062"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "nose"
+  ],
+  "defaultMaterial": "obsidian",
+  "defaultColor": "#d81e48",
+  "stats": {
+    "triangles": 20804,
+    "vertices": 10404,
+    "bounds": [
+      0.151,
+      0.111,
+      0.197
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

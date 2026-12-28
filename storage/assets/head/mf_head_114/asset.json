@@ -1,0 +1,272 @@
+{
+  "id": "mf_head_114",
+  "name": "Yeti Head",
+  "category": "head",
+  "description": "Frost-blue face lost in a blizzard of white fur.",
+  "tags": [
+    "head",
+    "yeti",
+    "snow",
+    "mountain",
+    "ice",
+    "fur",
+    "mf_head_114"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "eye_l",
+      "label": "Eye (left)",
+      "position": [
+        0.035,
+        0.2923,
+        0.0765
+      ],
+      "rotation": [
+        1.526,
+        -0.0686,
+        -0.2244
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_r"
+    },
+    {
+      "name": "eye_r",
+      "label": "Eye (right)",
+      "position": [
+        -0.035,
+        0.2923,
+        0.0765
+      ],
+      "rotation": [
+        1.526,
+        0.0686,
+        0.2244
+      ],
+      "accepts": [
+        "eyes"
+      ],
+      "upright": true,
+      "mirror": "eye_l"
+    },
+    {
+      "name": "crown",
+      "label": "Crown",
+      "position": [
+        0.0013,
+        0.429,
+        0.0086
+      ],
+      "rotation": [
+        0.0965,
+        0.0042,
+        0.0876
+      ],
+      "accepts": [
+        "horns",
+        "fins",
+        "armor",
+        "accessories",
+        "spikes",
+        "special",
+        "eyes"
+      ]
+    },
+    {
+      "name": "horn_l",
+      "label": "Horn (left)",
+      "position": [
+        0.0823,
+        0.4002,
+        -0.0008
+      ],
+      "rotation": [
+        0.0567,
+        -0.0089,
+        -0.3121
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_r"
+    },
+    {
+      "name": "horn_r",
+      "label": "Horn (right)",
+      "position": [
+        -0.0823,
+        0.4002,
+        -0.0008
+      ],
+      "rotation": [
+        0.0567,
+        0.0089,
+        0.3121
+      ],
+      "accepts": [
+        "horns",
+        "ears",
+        "spikes",
+        "eyes",
+        "special"
+      ],
+      "mirror": "horn_l"
+    },
+    {
+      "name": "ear_l",
+      "label": "Ear (left)",
+      "position": [
+        0.1525,
+        0.3677,
+        -0.0649
+      ],
+      "rotation": [
+        1.2322,
+        0.3775,
+        -1.5656
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_r"
+    },
+    {
+      "name": "ear_r",
+      "label": "Ear (right)",
+      "position": [
+        -0.1525,
+        0.3677,
+        -0.0649
+      ],
+      "rotation": [
+        1.2322,
+        -0.3775,
+        1.5656
+      ],
+      "accepts": [
+        "ears",
+        "fins",
+        "special",
+        "horns",
+        "spikes"
+      ],
+      "upright": true,
+      "mirror": "ear_l"
+    },
+    {
+      "name": "nose",
+      "label": "Nose",
+      "position": [
+        0.0006,
+        0.3028,
+        0.1588
+      ],
+      "rotation": [
+        1.3058,
+        0.0035,
+        0.0483
+      ],
+      "accepts": [
+        "nose",
+        "horns",
+        "eyes"
+      ],
+      "upright": true
+    },
+    {
+      "name": "mouth",
+      "label": "Mouth",
+      "position": [
+        0,
+        0.2463,
+        0.1448
+      ],
+      "rotation": [
+        1.5895,
+        0,
+        0
+      ],
+      "accepts": [
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "brow",
+      "label": "Forehead",
+      "position": [
+        0.0015,
+        0.3414,
+        0.1191
+      ],
+      "rotation": [
+        0.8085,
+        -0.0587,
+        0.1288
+      ],
+      "accepts": [
+        "eyes",
+        "horns",
+        "special",
+        "mouth"
+      ],
+      "upright": true
+    },
+    {
+      "name": "nape",
+      "label": "Nape",
+      "position": [
+        -0.0009,
+        0.3295,
+        -0.1503
+      ],
+      "rotation": [
+        -0.847,
+        0.0357,
+        -0.0793
+      ],
+      "accepts": [
+        "fins",
+        "spikes",
+        "special"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0f4f8",
+  "stats": {
+    "triangles": 18248,
+    "vertices": 9112,
+    "bounds": [
+      0.417,
+      0.628,
+      0.405
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

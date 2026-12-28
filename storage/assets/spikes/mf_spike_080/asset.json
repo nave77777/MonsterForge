@@ -1,0 +1,44 @@
+{
+  "id": "mf_spike_080",
+  "name": "Ski Slope Pines",
+  "category": "spikes",
+  "description": "Snowy firs marching along a white ridge.",
+  "tags": [
+    "spikes",
+    "snow",
+    "pine",
+    "tree",
+    "winter",
+    "forest",
+    "mf_spike_080"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#2e6a44",
+  "stats": {
+    "triangles": 19560,
+    "vertices": 9774,
+    "bounds": [
+      0.181,
+      0.311,
+      0.537
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

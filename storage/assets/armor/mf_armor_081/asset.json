@@ -1,0 +1,42 @@
+{
+  "id": "mf_armor_081",
+  "name": "Falcon Wing Pauldron",
+  "category": "armor",
+  "description": "Steel feathers sweep up from the shoulder.",
+  "tags": [
+    "armor",
+    "wing",
+    "falcon",
+    "shoulder",
+    "feather",
+    "steel",
+    "mf_armor_081"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "front",
+  "prefers": [],
+  "defaultMaterial": "metal",
+  "defaultColor": "#a8b0bc",
+  "stats": {
+    "triangles": 20656,
+    "vertices": 10326,
+    "bounds": [
+      0.4,
+      0.298,
+      0.189
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

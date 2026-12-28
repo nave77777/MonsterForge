@@ -1,0 +1,43 @@
+{
+  "id": "mf_spike_055",
+  "name": "Sawtooth Croc Ridge",
+  "category": "spikes",
+  "description": "Twin keels of leathery scutes merging at the tail.",
+  "tags": [
+    "spikes",
+    "crocodile",
+    "scute",
+    "ridge",
+    "reptile",
+    "mf_spike_055"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "spine"
+  ],
+  "defaultMaterial": "scales",
+  "defaultColor": "#5a6a34",
+  "stats": {
+    "triangles": 13672,
+    "vertices": 6830,
+    "bounds": [
+      0.175,
+      0.148,
+      0.559
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

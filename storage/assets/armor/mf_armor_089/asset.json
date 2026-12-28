@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_089",
+  "name": "Aviator Leather Cap",
+  "category": "armor",
+  "description": "Flying cap with goggles pushed up on the brow.",
+  "tags": [
+    "armor",
+    "pilot",
+    "aviator",
+    "goggles",
+    "leather",
+    "vintage",
+    "mf_armor_089"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a4024",
+  "stats": {
+    "triangles": 20480,
+    "vertices": 10240,
+    "bounds": [
+      0.376,
+      0.408,
+      0.356
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

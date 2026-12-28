@@ -1,0 +1,63 @@
+{
+  "id": "mf_arm_061",
+  "name": "Ostrich Boa Diva Arm",
+  "category": "arms",
+  "description": "Slender gloved arm with rings and feather cuff.",
+  "tags": [
+    "arms",
+    "glove",
+    "diva",
+    "ring",
+    "feather",
+    "elegant",
+    "mf_arm_061"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [
+    {
+      "name": "hand",
+      "label": "Hand",
+      "position": [
+        -0.0013,
+        -1.1468,
+        0.112
+      ],
+      "rotation": [
+        1.05,
+        0,
+        0
+      ],
+      "accepts": [
+        "accessories",
+        "special",
+        "eyes",
+        "mouth"
+      ]
+    }
+  ],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#6a1e6a",
+  "stats": {
+    "triangles": 20900,
+    "vertices": 10452,
+    "bounds": [
+      0.392,
+      1.33,
+      0.416
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

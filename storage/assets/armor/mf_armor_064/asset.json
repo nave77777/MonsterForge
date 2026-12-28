@@ -1,0 +1,43 @@
+{
+  "id": "mf_armor_064",
+  "name": "Royal Peacock Vest",
+  "category": "armor",
+  "description": "Iridescent plumes fan across the breast.",
+  "tags": [
+    "armor",
+    "peacock",
+    "feather",
+    "royal",
+    "bird",
+    "mf_armor_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    -0.06
+  ],
+  "sockets": [],
+  "defaultScale": 1.1,
+  "mirrorable": false,
+  "mount": "front",
+  "prefers": [
+    "chest"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#1e5a8a",
+  "stats": {
+    "triangles": 15584,
+    "vertices": 7790,
+    "bounds": [
+      0.501,
+      0.57,
+      0.157
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_074",
+  "name": "Candle Wax Ear",
+  "category": "ears",
+  "description": "Half-melted ear with a burning wick.",
+  "tags": [
+    "ears",
+    "candle",
+    "wax",
+    "melt",
+    "flame",
+    "gothic",
+    "mf_ear_074"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#f0e4c0",
+  "stats": {
+    "triangles": 20900,
+    "vertices": 10452,
+    "bounds": [
+      0.185,
+      0.293,
+      0.17
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

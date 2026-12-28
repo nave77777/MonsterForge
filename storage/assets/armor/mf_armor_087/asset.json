@@ -1,0 +1,44 @@
+{
+  "id": "mf_armor_087",
+  "name": "Sallet and Bevor",
+  "category": "armor",
+  "description": "Sleek swept steel with a single eye slot.",
+  "tags": [
+    "armor",
+    "sallet",
+    "knight",
+    "helmet",
+    "medieval",
+    "steel",
+    "mf_armor_087"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
+  "mount": "up",
+  "prefers": [
+    "crown"
+  ],
+  "defaultMaterial": "metal",
+  "defaultColor": "#b0b8c2",
+  "stats": {
+    "triangles": 20412,
+    "vertices": 10200,
+    "bounds": [
+      0.353,
+      0.398,
+      0.499
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

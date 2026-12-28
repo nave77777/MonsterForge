@@ -1,0 +1,45 @@
+{
+  "id": "mf_ear_068",
+  "name": "Violin Scroll Ear",
+  "category": "ears",
+  "description": "Carved scroll and pegs from a fine violin.",
+  "tags": [
+    "ears",
+    "violin",
+    "scroll",
+    "music",
+    "wood",
+    "carved",
+    "mf_ear_068"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [
+    "ear_l",
+    "ear_r"
+  ],
+  "defaultMaterial": "bone",
+  "defaultColor": "#8a3e1a",
+  "stats": {
+    "triangles": 20824,
+    "vertices": 10414,
+    "bounds": [
+      0.141,
+      0.3,
+      0.135
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

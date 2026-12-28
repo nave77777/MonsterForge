@@ -1,0 +1,42 @@
+{
+  "id": "mf_leg_064",
+  "name": "Pelican Splay Foot",
+  "category": "legs",
+  "description": "Stout orange shank with four fully webbed toes.",
+  "tags": [
+    "legs",
+    "pelican",
+    "web",
+    "bird",
+    "sea",
+    "splay",
+    "mf_leg_064"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "slime",
+  "defaultColor": "#f0a03a",
+  "stats": {
+    "triangles": 21012,
+    "vertices": 10508,
+    "bounds": [
+      0.41,
+      0.896,
+      0.484
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

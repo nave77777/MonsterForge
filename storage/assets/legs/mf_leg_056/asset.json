@@ -1,0 +1,41 @@
+{
+  "id": "mf_leg_056",
+  "name": "Rabbit Thumper",
+  "category": "legs",
+  "description": "Coiled haunch and an oversized padded foot.",
+  "tags": [
+    "legs",
+    "rabbit",
+    "bunny",
+    "jump",
+    "cute",
+    "mf_leg_056"
+  ],
+  "version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.jpg",
+  "anchor": [
+    0,
+    0,
+    0
+  ],
+  "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
+  "defaultMaterial": "flesh",
+  "defaultColor": "#c8a888",
+  "stats": {
+    "triangles": 19548,
+    "vertices": 9776,
+    "bounds": [
+      0.261,
+      0.979,
+      0.566
+    ]
+  },
+  "author": "MonsterForge contributors",
+  "license": "CC-BY-4.0",
+  "source": "blender"
+}

@@ -172,7 +172,7 @@
         -0.2763
       ],
       "rotation": [
-        -1.3726,
+        -1.3715,
         0,
         0
       ],
@@ -195,7 +195,7 @@
         0.2766
       ],
       "rotation": [
-        1.3817,
+        1.3835,
         0,
         0
       ],
@@ -227,15 +227,15 @@
       ]
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "flesh",
   "defaultColor": "#b8824a",
   "stats": {
-    "triangles": 18220,
-    "vertices": 9106,
+    "triangles": 18216,
+    "vertices": 9102,
     "bounds": [
       0.739,
       0.943,

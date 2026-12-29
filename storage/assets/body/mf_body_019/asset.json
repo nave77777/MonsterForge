@@ -164,11 +164,11 @@
       "label": "Spine",
       "position": [
         0,
-        0.1672,
-        -0.2082
+        0.1658,
+        -0.2153
       ],
       "rotation": [
-        -2.1346,
+        -2.2004,
         0,
         0
       ],
@@ -187,11 +187,11 @@
       "label": "Chest",
       "position": [
         0,
-        0.1469,
+        0.1468,
         0.2497
       ],
       "rotation": [
-        1.3099,
+        1.2984,
         0,
         0
       ],
@@ -223,15 +223,15 @@
       ]
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "bone",
   "defaultColor": "#d9cfb6",
   "stats": {
-    "triangles": 12890,
-    "vertices": 6457,
+    "triangles": 13094,
+    "vertices": 6549,
     "bounds": [
       0.633,
       1.203,

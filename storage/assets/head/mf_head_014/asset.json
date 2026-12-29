@@ -247,15 +247,15 @@
       ]
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "flesh",
   "defaultColor": "#3d3230",
   "stats": {
-    "triangles": 15472,
-    "vertices": 7736,
+    "triangles": 15516,
+    "vertices": 7756,
     "bounds": [
       0.387,
       0.636,

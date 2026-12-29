@@ -24,9 +24,9 @@
       "name": "hand",
       "label": "Hand",
       "position": [
-        0.0079,
-        -0.9462,
-        0.0591
+        0.0075,
+        -0.9467,
+        0.0595
       ],
       "rotation": [
         1.05,
@@ -41,15 +41,15 @@
       ]
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "metal",
   "defaultColor": "#e8ecf0",
   "stats": {
-    "triangles": 20772,
-    "vertices": 10380,
+    "triangles": 20828,
+    "vertices": 10408,
     "bounds": [
       0.242,
       1.141,

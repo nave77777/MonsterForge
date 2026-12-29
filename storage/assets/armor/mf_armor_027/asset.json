@@ -15,19 +15,19 @@
     0
   ],
   "sockets": [],
-  "mount": "front",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "front",
+  "prefers": [],
   "defaultMaterial": "metal",
   "defaultColor": "#8d939c",
   "stats": {
-    "triangles": 13732,
-    "vertices": 6868,
+    "triangles": 13648,
+    "vertices": 6826,
     "bounds": [
       0.607,
-      0.679,
-      0.151
+      0.711,
+      0.155
     ]
   },
   "author": "MonsterForge contributors",

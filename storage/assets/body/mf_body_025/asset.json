@@ -98,11 +98,11 @@
       "label": "Chest",
       "position": [
         0,
-        0.0012,
+        0.0008,
         0.3677
       ],
       "rotation": [
-        1.4878,
+        1.508,
         0,
         0
       ],
@@ -116,15 +116,15 @@
       "upright": true
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "flesh",
   "defaultColor": "#4f7a3a",
   "stats": {
-    "triangles": 15558,
-    "vertices": 7791,
+    "triangles": 15704,
+    "vertices": 7846,
     "bounds": [
       1.629,
       1.105,

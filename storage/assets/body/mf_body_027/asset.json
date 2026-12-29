@@ -163,11 +163,11 @@
       "label": "Spine",
       "position": [
         0,
-        0.148,
-        -0.3067
+        0.1484,
+        -0.3057
       ],
       "rotation": [
-        -1.5811,
+        -1.5838,
         0,
         0
       ],
@@ -222,15 +222,15 @@
       ]
     }
   ],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "flesh",
   "defaultColor": "#6a3a3a",
   "stats": {
-    "triangles": 15440,
-    "vertices": 7722,
+    "triangles": 15572,
+    "vertices": 7780,
     "bounds": [
       1.171,
       1.384,

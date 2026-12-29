@@ -19,17 +19,17 @@
     0
   ],
   "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "up",
   "prefers": [
     "mouth"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "metal",
   "defaultColor": "#8d939c",
   "stats": {
-    "triangles": 20788,
-    "vertices": 10402,
+    "triangles": 20796,
+    "vertices": 10394,
     "bounds": [
       0.338,
       0.074,

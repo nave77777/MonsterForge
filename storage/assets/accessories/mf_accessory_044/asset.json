@@ -20,17 +20,17 @@
     0
   ],
   "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "up",
   "prefers": [
     "hand"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "bone",
   "defaultColor": "#b08a52",
   "stats": {
-    "triangles": 21268,
-    "vertices": 10632,
+    "triangles": 21232,
+    "vertices": 10612,
     "bounds": [
       0.112,
       0.938,

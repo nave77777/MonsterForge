@@ -20,10 +20,10 @@
     0
   ],
   "sockets": [],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": true,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "flesh",
   "defaultColor": "#2f6a3a",
   "stats": {
@@ -31,7 +31,7 @@
     "vertices": 9874,
     "bounds": [
       0.172,
-      0.415,
+      0.417,
       0.17
     ]
   },

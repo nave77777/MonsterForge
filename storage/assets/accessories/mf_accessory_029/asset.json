@@ -2,7 +2,7 @@
   "id": "mf_accessory_029",
   "name": "Monster Harness",
   "category": "accessories",
-  "description": "Crossed leather chest straps joined by a riveted ring plate.",
+  "description": "Crossed leather chest straps joined by riveted ring plates.",
   "tags": [
     "harness",
     "mf_accessory_029"
@@ -16,21 +16,21 @@
     0
   ],
   "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "up",
   "prefers": [
     "chest"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "flesh",
   "defaultColor": "#4a3a2a",
   "stats": {
-    "triangles": 11330,
-    "vertices": 5663,
+    "triangles": 11292,
+    "vertices": 5642,
     "bounds": [
-      0.84,
-      0.732,
-      0.712
+      0.923,
+      0.737,
+      0.48
     ]
   },
   "author": "MonsterForge contributors",

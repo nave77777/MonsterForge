@@ -19,14 +19,14 @@
     0
   ],
   "sockets": [],
-  "mount": "up",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "up",
+  "prefers": [],
   "defaultMaterial": "slime",
   "defaultColor": "#c98a6a",
   "stats": {
-    "triangles": 20988,
+    "triangles": 21008,
     "vertices": 10506,
     "bounds": [
       0.46,

@@ -112,10 +112,10 @@ acc(27, "Alien Sensor Device", "Organic-metal sensor dish with antennae and lens
 acc(28, "Mechanical Backpack", "Armoured backpack with twin tanks, vents and cable ports.", "pack", "metal", "#6d6f73",
     lambda s: W(union(box((0, 0.08, 0.2), (0.17, 0.08, 0.2), round_r=0.03), tank((0.12, 0.17, 0.05), (0.12, 0.17, 0.38), 0.055, bands=2), tank((-0.12, 0.17, 0.05), (-0.12, 0.17, 0.38), 0.055, bands=2),
                       *[box((0, 0.165, 0.1 + i * 0.05), (0.06, 0.008, 0.01), round_r=0.004) for i in range(4)], pipe([(0.1, 0.0, 0.38), (0.0, -0.05, 0.45), (-0.1, 0.0, 0.38)], 0.015)), "Back face at origin"), 928, ("backpack",))
-acc(29, "Monster Harness", "Crossed leather chest straps joined by a riveted ring plate.", "harness", "flesh", "#4a3a2a",
+acc(29, "Monster Harness", "Crossed leather chest straps joined by riveted ring plates.", "harness", "flesh", "#4a3a2a",
     lambda s: W(union(*[transform(carve(cylinder((0, 0, -0.03), (0, 0, 0.03), 0.42, round_r=0.008), 0.003, cylinder((0, 0, -0.1), (0, 0, 0.1), 0.39)), (0, 0, 0), (math.pi / 2 + a, 0, 0)) for a in (-0.55, 0.55)],
-                      cylinder((0, -0.43, 0), (0, -0.46, 0), 0.07, round_r=0.01), rivets([(math.cos(a) * 0.05, -0.465, math.sin(a) * 0.05) for a in np.linspace(0, 2 * math.pi, 6, endpoint=False)], 0.01)), "Fits a torso ~0.8 u wide"), 929, ("harness",))
+                      *[cylinder((sg * 0.405, 0, 0), (sg * 0.45, 0, 0), 0.07, round_r=0.01) for sg in (-1, 1)], rivets([(sg * 0.452, math.cos(a) * 0.05, math.sin(a) * 0.05) for sg in (-1, 1) for a in np.linspace(0, 2 * math.pi, 6, endpoint=False)], 0.01)), "Fits a torso ~0.8 u wide"), 929, ("harness",))
 acc(30, "Reinforced Shoulder Harness", "Single-shoulder harness with an armoured pauldron and strap buckles.", "harness", "metal", "#5a5f66",
     lambda s: W(union(transform(armor_plate(dict(curve=(0.3, 0.22, 0.3), size=(0.18, 0.16), t=0.035, rim=0.01, rivets=6), s)[0], (0, 0, 0.1), (-1.2, 0, 0)),
                       transform(carve(cylinder((0, 0, -0.03), (0, 0, 0.03), 0.38, round_r=0.008), 0.003, cylinder((0, 0, -0.1), (0, 0, 0.1), 0.35)), (0, 0.0, -0.3), (math.pi / 2, 0.6, 0)),
-                      box((0.1, -0.33, -0.2), (0.04, 0.02, 0.04), round_r=0.008)), "Over one shoulder"), 930, ("harness", "pauldron"))
+                      box((0.33, -0.03, -0.142), (0.04, 0.02, 0.04), round_r=0.008)), "Over one shoulder"), 930, ("harness", "pauldron"))

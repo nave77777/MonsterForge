@@ -15,15 +15,15 @@
     0
   ],
   "sockets": [],
-  "mount": "front",
-  "prefers": [],
   "defaultScale": 1,
   "mirrorable": false,
+  "mount": "front",
+  "prefers": [],
   "defaultMaterial": "glow",
   "defaultColor": "#7fd6ff",
   "stats": {
-    "triangles": 12714,
-    "vertices": 6363,
+    "triangles": 12710,
+    "vertices": 6357,
     "bounds": [
       0.56,
       0.6,

@@ -21,17 +21,17 @@
     0
   ],
   "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "up",
   "prefers": [
     "spine"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "glow",
   "defaultColor": "#bfe8f0",
   "stats": {
-    "triangles": 20684,
-    "vertices": 10336,
+    "triangles": 20708,
+    "vertices": 10348,
     "bounds": [
       0.27,
       0.235,

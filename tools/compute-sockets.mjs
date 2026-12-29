@@ -196,6 +196,8 @@ for (const cat of fs.readdirSync(assets)) {
     else if (cat === 'body') m.sockets = bodySockets(mesh(), m.sockets);
     if (!m.mount && FRONT.test(id)) m.mount = 'front';
     // The curved chest plates are sculpted round a small chest: enlarge them and hold them clear of the body.
+    // Older parts that look along +Z; sculpting them again resets this.
+    if (/^mf_(accessory_028|armor_0(01|12|14|17|18|24|27|29)|special_01[67])$/.test(id)) m.mount = 'front';
     if (/^mf_armor_0(3[1-9]|4[0-8])$/.test(id)) { m.defaultScale = 1.35; m.anchor = [0, 0, -0.06]; }
     if (/^mf_armor_0(5[7-9]|6\d|7[0-6])$/.test(id)) { m.defaultScale = 1.1; m.anchor = [0, 0, -0.06]; }
     for (const [re, names] of PREFERS) if (re.test(id)) m.prefers = names;

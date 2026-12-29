@@ -20,21 +20,21 @@
     -0.06
   ],
   "sockets": [],
+  "defaultScale": 1.35,
+  "mirrorable": false,
   "mount": "front",
   "prefers": [
     "chest"
   ],
-  "defaultScale": 1.35,
-  "mirrorable": false,
   "defaultMaterial": "flesh",
   "defaultColor": "#5a8f3a",
   "stats": {
-    "triangles": 19060,
-    "vertices": 9532,
+    "triangles": 19040,
+    "vertices": 9518,
     "bounds": [
       0.488,
       0.358,
-      0.159
+      0.157
     ]
   },
   "author": "MonsterForge contributors",

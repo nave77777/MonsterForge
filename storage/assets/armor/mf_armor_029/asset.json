@@ -15,17 +15,17 @@
     0
   ],
   "sockets": [],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "front",
   "prefers": [
     "chest"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "metal",
   "defaultColor": "#5a5f66",
   "stats": {
-    "triangles": 11684,
-    "vertices": 5850,
+    "triangles": 11792,
+    "vertices": 5902,
     "bounds": [
       0.673,
       0.753,

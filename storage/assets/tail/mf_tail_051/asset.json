@@ -24,14 +24,14 @@
       "name": "tip",
       "label": "Tail tip",
       "position": [
-        0.0483,
-        0.335,
-        -1.026
+        0.048,
+        0.3349,
+        -1.0262
       ],
       "rotation": [
-        -1.0226,
-        -0.0061,
-        0.0108
+        -1.027,
+        -0.002,
+        0.0036
       ],
       "accepts": [
         "special",
@@ -43,16 +43,16 @@
       ]
     }
   ],
+  "defaultScale": 1,
+  "mirrorable": false,
   "mount": "up",
   "prefers": [
     "tail"
   ],
-  "defaultScale": 1,
-  "mirrorable": false,
   "defaultMaterial": "flesh",
   "defaultColor": "#5a8a3a",
   "stats": {
-    "triangles": 20852,
+    "triangles": 20856,
     "vertices": 10428,
     "bounds": [
       0.313,
